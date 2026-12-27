@@ -9,6 +9,7 @@ Esta documentación cubre http-response-client 3.x.
 
 | Versión | Fecha | Qué aporta |
 | --- | --- | --- |
+| 3.0.2 | 2026-12-27 | Los enlaces del README llevan a este sitio. |
 | 3.0.1 | 2026-12-27 | `schemaErrors` lee los errores de ArkType 3. Un `Error` pasado como params de un error del catálogo es su `cause`. |
 | 3.0.0 | 2026-12-27 | Sin dependencias en ejecución. Elimina la exportación por defecto, `errorCatcher`, `DefaultError` y otros restos de las primeras versiones. Cambia el nombre de los errores 418, 426 y 429. Un `Error` pasado como opciones pasa a ser la `cause`. La compilación está en `dist/esm` y `dist/cjs`. |
 

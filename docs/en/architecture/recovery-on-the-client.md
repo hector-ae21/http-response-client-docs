@@ -91,10 +91,10 @@ use [`forward`](../guides/forwarding.md).
 
 ## Evidence { #evidence }
 
-- Code: [`src/client/index.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/client/index.ts),
-  [`src/client/body.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/client/body.ts),
-  [`src/client/parse.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/client/parse.ts)
-- [`test/client.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/client.test.mjs): "reads a stream only up to the limit and
+- Code: [`src/client/index.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/client/index.ts),
+  [`src/client/body.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/client/body.ts),
+  [`src/client/parse.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/client/parse.ts)
+- [`test/client.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/client.test.mjs): "reads a stream only up to the limit and
   cancels it", "does not let a hostile body pollute prototypes or throw"
-- [`test/end-to-end.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/end-to-end.test.mjs): "recovers in the client what the
+- [`test/end-to-end.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/end-to-end.test.mjs): "recovers in the client what the
   server threw", "works with an axios interceptor"
