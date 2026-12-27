@@ -6,7 +6,7 @@ description: "Cómo está construido http-response-client: sus partes, el recorr
 # Arquitectura
 
 Estas páginas explican cómo http-response-client `3.x` convierte un valor lanzado en
-una respuesta, y esa respuesta de nuevo en un error. Describen la versión `3.0.1` y se
+una respuesta, y esa respuesta de nuevo en un error. Describen la versión `3.0.2` y se
 han escrito a partir de su código y de sus pruebas. Los enlaces al código abren los
 ficheros de esa versión.
 
@@ -41,7 +41,7 @@ No las necesitas para usar el paquete. Para empezar, lee
 ## Propiedades que se cumplen siempre { #properties-that-hold-everywhere }
 
 - Todos los adaptadores construyen su respuesta con la misma función,
-  [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/render.ts).
+  [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/render.ts).
 - Un valor que no se reconoce como error HTTP se responde con un 500 que no dice nada
   de él.
 - Los formatos incluidos nunca envían una pila ni una causa.

@@ -5,7 +5,7 @@ description: "What each folder of http-response-client is responsible for, and t
 
 # Components
 
-Each folder of [`src`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src) is one component. All of them except `core` and `types`
+Each folder of [`src`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src) is one component. All of them except `core` and `types`
 are also an entry point of the package, with the same name.
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML component diagram" tabindex="0" markdown>
@@ -25,35 +25,35 @@ run on it, and `testing` uses `client`.
 
 | Component | Responsibility | Uses, besides `core` |
 | --- | --- | --- |
-| [`core`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/core) | Error classes, catalog, conversion of thrown values, problem document and rendering | |
-| [`client`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/client) | Read a response with limits and build its error | |
-| [`node`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/node) | Wrap a `node:http` listener, and write a rendered error on a Node.js response | |
-| [`fetch`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/fetch) | Wrap a fetch handler, and turn a rendered error into headers of the fetch API | |
-| [`express`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/express) | Error middleware | `node` |
-| [`fastify`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/fastify) | Error handler, and conversion of the errors of Fastify | `node` |
-| [`nest`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/nest) | Exception filter and module, and conversion of `HttpException` | `node`, `fastify` |
-| [`hono`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/hono) | Error handler, and conversion of `HTTPException` | `fetch` |
-| [`elysia`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/elysia) | Error hook, and conversion of the errors of Elysia | `fetch` |
-| [`sveltekit`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/sveltekit) | Wrapper of `+server` handlers | `fetch` |
-| [`h3`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/h3) | Error handler and wrapper for h3 1 and 2 | `node`, `fetch` |
-| [`koa`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/koa) | Error middleware that keeps the `error` event of Koa | |
-| [`hapi`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/hapi) | Plugin, and conversion of failed validations | |
-| [`lambda`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/lambda) | Wrapper that answers in the shape of each event | |
-| [`validation`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/validation) | Validate with a Standard Schema, and convert the errors of schema libraries | |
-| [`prisma`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/prisma) | Convert the errors of Prisma Client | |
-| [`i18n`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/i18n) | Choose a language and look up the texts | |
-| [`openapi`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/openapi) | Describe the problem document and the errors of a catalog | |
-| [`testing`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/testing) | Assert that a response is the expected problem | `client` |
-| [`types`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/types) | Types shared by the others. It has no code at run time | |
+| [`core`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/core) | Error classes, catalog, conversion of thrown values, problem document and rendering | |
+| [`client`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/client) | Read a response with limits and build its error | |
+| [`node`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/node) | Wrap a `node:http` listener, and write a rendered error on a Node.js response | |
+| [`fetch`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/fetch) | Wrap a fetch handler, and turn a rendered error into headers of the fetch API | |
+| [`express`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/express) | Error middleware | `node` |
+| [`fastify`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/fastify) | Error handler, and conversion of the errors of Fastify | `node` |
+| [`nest`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/nest) | Exception filter and module, and conversion of `HttpException` | `node`, `fastify` |
+| [`hono`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/hono) | Error handler, and conversion of `HTTPException` | `fetch` |
+| [`elysia`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/elysia) | Error hook, and conversion of the errors of Elysia | `fetch` |
+| [`sveltekit`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/sveltekit) | Wrapper of `+server` handlers | `fetch` |
+| [`h3`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/h3) | Error handler and wrapper for h3 1 and 2 | `node`, `fetch` |
+| [`koa`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/koa) | Error middleware that keeps the `error` event of Koa | |
+| [`hapi`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/hapi) | Plugin, and conversion of failed validations | |
+| [`lambda`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/lambda) | Wrapper that answers in the shape of each event | |
+| [`validation`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/validation) | Validate with a Standard Schema, and convert the errors of schema libraries | |
+| [`prisma`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/prisma) | Convert the errors of Prisma Client | |
+| [`i18n`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/i18n) | Choose a language and look up the texts | |
+| [`openapi`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/openapi) | Describe the problem document and the errors of a catalog | |
+| [`testing`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/testing) | Assert that a response is the expected problem | `client` |
+| [`types`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/types) | Types shared by the others. It has no code at run time | |
 
 ## Dependency rules { #dependency-rules }
 
 | Rule | How it is checked |
 | --- | --- |
 | `core` imports only itself and types | By review |
-| `core` and `client` import no Node.js module | [`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/core.test.mjs), "uses no Node module in the core" |
-| `core`, `client`, `fetch`, `hono`, `elysia`, `sveltekit`, `lambda`, `openapi`, `testing` and `validation` compile with the types of the web, without those of Node.js | [`tsconfig.browser.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/tsconfig.browser.json), run by `npm run typecheck` |
-| Only `nest` imports a framework, and its declarations name no other one | [`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/package.test.mjs), "declares no framework types, except those of Nest" |
+| `core` and `client` import no Node.js module | [`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/core.test.mjs), "uses no Node module in the core" |
+| `core`, `client`, `fetch`, `hono`, `elysia`, `sveltekit`, `lambda`, `openapi`, `testing` and `validation` compile with the types of the web, without those of Node.js | [`tsconfig.browser.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/tsconfig.browser.json), run by `npm run typecheck` |
+| Only `nest` imports a framework, and its declarations name no other one | [`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/package.test.mjs), "declares no framework types, except those of Nest" |
 | No component imports an adapter, except `nest`, which uses `fastify`, and those that share `node` or `fetch` | By review |
 
 ## Why an adapter is thin { #why-an-adapter-is-thin }
@@ -68,7 +68,7 @@ in every framework.
    removing the headers of the response that no longer describe it.
 
 It describes the few members of the framework that it uses with
-[types of its own](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/src/types). This is why you can install the package without the
+[types of its own](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/src/types). This is why you can install the package without the
 frameworks that you do not use.
 
 ## Next { #next }

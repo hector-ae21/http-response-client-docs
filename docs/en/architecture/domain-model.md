@@ -26,14 +26,14 @@ document.
 
 | Concept | Meaning | Defined in |
 | --- | --- | --- |
-| `HttpError` | An error that describes an HTTP response | [`src/core/http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/http-error.ts) |
-| `StatusError` | The class of one status, exported with a name of its own, such as `NotFound` | [`src/core/error-class.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/error-class.ts) |
-| `ErrorCatalog` | The errors of an application, declared once | [`src/core/catalog.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/catalog.ts) |
-| `ErrorDefinition` | Status, message and optional members of one code | [`src/types/catalog.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/types/catalog.ts) |
-| `ErrorFactory` | The function of one code, with its `is` method | [`src/types/catalog.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/types/catalog.ts) |
-| `ProblemDocument` | The public JSON of an error, as in RFC 9457 | [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/problem.ts) |
-| `RemoteResponse` | What another service answered | [`src/types/client.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/types/client.ts) |
-| `RenderedError` | Status, headers and body, ready to be written | [`src/types/handler.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/types/handler.ts) |
+| `HttpError` | An error that describes an HTTP response | [`src/core/http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/http-error.ts) |
+| `StatusError` | The class of one status, exported with a name of its own, such as `NotFound` | [`src/core/error-class.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/error-class.ts) |
+| `ErrorCatalog` | The errors of an application, declared once | [`src/core/catalog.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/catalog.ts) |
+| `ErrorDefinition` | Status, message and optional members of one code | [`src/types/catalog.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/types/catalog.ts) |
+| `ErrorFactory` | The function of one code, with its `is` method | [`src/types/catalog.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/types/catalog.ts) |
+| `ProblemDocument` | The public JSON of an error, as in RFC 9457 | [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/problem.ts) |
+| `RemoteResponse` | What another service answered | [`src/types/client.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/types/client.ts) |
+| `RenderedError` | Status, headers and body, ready to be written | [`src/types/handler.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/types/handler.ts) |
 
 ## Three groups of members { #three-groups-of-members }
 

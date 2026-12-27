@@ -5,22 +5,22 @@ description: "Which tests of http-response-client cover what, how other versions
 
 # Verification and limits
 
-The tests are in [`test`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/test). They use the test runner of Node.js and run against the
+The tests are in [`test`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/test). They use the test runner of Node.js and run against the
 built package, not against the source.
 
 ## What each group covers { #what-each-group-covers }
 
 | Group | What it checks |
 | --- | --- |
-| [Core](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/core.test.mjs), [errors](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/errors.test.mjs) and [catalog](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/catalog.test.mjs) | Classes, options, conversion, exposing rules, formats and headers |
-| [Client](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/client.test.mjs) | Bodies understood, limits and hostile bodies |
-| [Contract](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/test/contract) | The same cases in every adapter, over HTTP |
-| One file for each adapter, such as [Express](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/express.test.mjs) | What is particular to that framework |
-| [Validation](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/validation.test.mjs), [Prisma](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/prisma.test.mjs), [translations](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/i18n.test.mjs), [OpenAPI](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/openapi.test.mjs) and [testing](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/testing.test.mjs) | Each tool |
-| [End to end](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/end-to-end.test.mjs) | Two services and a client, with fetch and axios |
-| [Package](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/package.test.mjs) | Installs the packed file, and checks `import`, `require`, the exports and the types |
-| [Bundle](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/bundle.test.mjs) | The root and `/client` can be bundled for a browser with no other package |
-| [Examples](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/examples.test.mjs) | The programs of the [`examples`](https://github.com/hector-ae21/http-response-client/tree/v3.0.1/examples) folder run |
+| [Core](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/core.test.mjs), [errors](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/errors.test.mjs) and [catalog](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/catalog.test.mjs) | Classes, options, conversion, exposing rules, formats and headers |
+| [Client](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/client.test.mjs) | Bodies understood, limits and hostile bodies |
+| [Contract](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/test/contract) | The same cases in every adapter, over HTTP |
+| One file for each adapter, such as [Express](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/express.test.mjs) | What is particular to that framework |
+| [Validation](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/validation.test.mjs), [Prisma](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/prisma.test.mjs), [translations](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/i18n.test.mjs), [OpenAPI](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/openapi.test.mjs) and [testing](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/testing.test.mjs) | Each tool |
+| [End to end](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/end-to-end.test.mjs) | Two services and a client, with fetch and axios |
+| [Package](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/package.test.mjs) | Installs the packed file, and checks `import`, `require`, the exports and the types |
+| [Bundle](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/bundle.test.mjs) | The root and `/client` can be bundled for a browser with no other package |
+| [Examples](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/examples.test.mjs) | The programs of the [`examples`](https://github.com/hector-ae21/http-response-client/tree/v3.0.2/examples) folder run |
 
 ## The contract { #the-contract }
 
@@ -38,8 +38,8 @@ prepared headers to check.
 ## Other versions { #other-versions }
 
 The main tests use the versions in the development dependencies. A second suite,
-[`npm run test:compat`](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/compat/run.mjs), packs the package, installs it in a temporary
-folder with [exact versions](https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/compat/versions.json) of the others and runs the same
+[`npm run test:compat`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/compat/run.mjs), packs the package, installs it in a temporary
+folder with [exact versions](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/compat/versions.json) of the others and runs the same
 tests there:
 
 | Target | What runs |
