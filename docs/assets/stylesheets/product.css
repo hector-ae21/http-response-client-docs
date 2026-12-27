@@ -1,0 +1,29 @@
+/* What only this product needs. Its name is too long for one line of the header of a phone. */
+
+@media screen and (min-width: 22.5em) and (max-width: 44.9844em) {
+  .site-head .site-wordmark b {
+    display: block;
+    font-size: 0.6rem;
+    max-width: 8.4em;
+    white-space: normal;
+  }
+}
+
+/* Home preview: the server throws, the response travels, the client catches. */
+
+.md-typeset .site-hero__copy > .highlight {
+  margin: 1.2rem 0 0;
+}
+
+.md-typeset .site-flow p {
+  margin: 0.8rem 0 0.35rem;
+}
+
+.md-typeset .site-flow > p:first-child {
+  margin-top: 0;
+}
+
+.md-typeset .site-flow .filename {
+  font-size: 0.6rem;
+  padding: 0.35rem 0.8rem;
+}

@@ -1,0 +1,258 @@
+site_name: http-response-client
+site_description: Typed, safe HTTP errors for any Node.js framework
+site_author: Hector Arrechea
+site_url: https://hector-ae21.github.io/http-response-client-docs/
+repo_name: hector-ae21/http-response-client-docs
+repo_url: https://github.com/hector-ae21/http-response-client-docs
+edit_uri: edit/v3.x/docs/
+copyright: Copyright &copy; 2026 Hector Arrechea
+strict: true
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  logo: assets/brand/http-response-client-mark.png
+  favicon: assets/brand/http-response-client-favicon.png
+  font: false
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - content.code.annotate
+    - content.code.copy
+    - content.tabs.link
+    - navigation.footer
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - search.suggest
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Use dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Use light mode
+
+plugins:
+  - privacy
+  - search
+  - i18n:
+      docs_structure: folder
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: es
+          name: Español
+          build: true
+          site_description: Errores HTTP tipados y seguros para cualquier framework de Node.js
+          nav_translations:
+            "Home": "Inicio"
+            "Get started": "Primeros pasos"
+            "Get started overview": "Introducción"
+            "Install": "Instalación"
+            "First error": "Primer error"
+            "First client": "Primer cliente"
+            "Guides": "Guías"
+            "Guides overview": "Introducción a las guías"
+            "Error catalog": "Catálogo de errores"
+            "Validation": "Validación"
+            "Databases": "Bases de datos"
+            "Translations": "Traducciones"
+            "Forwarding between services": "Reenvío entre servicios"
+            "Logging": "Registro de errores"
+            "Response formats": "Formatos de respuesta"
+            "OpenAPI": "OpenAPI"
+            "Testing": "Pruebas"
+            "Frameworks": "Frameworks"
+            "Frameworks overview": "Introducción a los frameworks"
+            "Express": "Express"
+            "Fastify": "Fastify"
+            "NestJS": "NestJS"
+            "Hono": "Hono"
+            "Next.js and fetch": "Next.js y fetch"
+            "Node.js http": "http de Node.js"
+            "Koa": "Koa"
+            "hapi": "hapi"
+            "h3": "h3"
+            "Elysia": "Elysia"
+            "SvelteKit": "SvelteKit"
+            "AWS Lambda": "AWS Lambda"
+            "Reference": "Referencia"
+            "Reference overview": "Introducción a la referencia"
+            "Errors": "Errores"
+            "Options": "Opciones"
+            "Problem document": "Documento de problema"
+            "Create and convert": "Crear y convertir"
+            "Client": "Cliente"
+            "Exposing rules": "Reglas de exposición"
+            "Entry points": "Puntos de entrada"
+            "Examples": "Ejemplos"
+            "Examples overview": "Introducción a los ejemplos"
+            "Shared catalog": "Catálogo compartido"
+            "Gateway": "Pasarela"
+            "Validation and OpenAPI": "Validación y OpenAPI"
+            "Architecture": "Arquitectura"
+            "Architecture overview": "Introducción a la arquitectura"
+            "Vision and scope": "Visión y alcance"
+            "Actors and use cases": "Actores y casos de uso"
+            "Components": "Componentes"
+            "Domain model": "Modelo de dominio"
+            "Life of an error": "Vida de un error"
+            "Recovery on the client": "Recuperación en el cliente"
+            "Trust and data flow": "Confianza y flujo de datos"
+            "Package and release": "Paquete y publicación"
+            "Decisions": "Decisiones"
+            "Verification and limits": "Verificación y límites"
+            "Security": "Seguridad"
+            "Security overview": "Resumen de seguridad"
+            "Releases": "Versiones"
+            "Releases overview": "Introducción a las versiones"
+            "Upgrade from 2.x to 3.0": "Actualizar de 2.x a 3.0"
+            "Compatibility": "Compatibilidad"
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_css:
+  - assets/stylesheets/tokens.css
+  - assets/stylesheets/layout.css
+  - assets/stylesheets/components.css
+  - assets/stylesheets/home.css
+  - assets/stylesheets/product.css
+
+extra_javascript:
+  - assets/javascripts/navigation.js
+
+extra:
+  documentation_root: https://hector-ae21.github.io/http-response-client-docs/
+  author:
+    name: Hector Arrechea
+    url: https://github.com/hector-ae21
+    avatar: assets/brand/author.jpg
+  funding:
+    url: https://ko-fi.com/hectorae21
+  product:
+    source: https://github.com/hector-ae21/http-response-client
+    npm: https://www.npmjs.com/package/http-response-client
+    security: https://github.com/hector-ae21/http-response-client/security/advisories/new
+    first_plan: getting-started/first-error/
+    reference:
+      - { text: errors, url: reference/errors/ }
+      - { text: options, url: reference/options/ }
+      - { text: client, url: reference/client/ }
+      - { text: architecture, url: architecture/ }
+    sister:
+      name: Octoform
+      platform: GitHub
+      url: https://hector-ae21.github.io/octoform-docs/
+  section_icons:
+    getting-started: material/rocket-launch-outline
+    guides: material/compass-outline
+    frameworks: material/puzzle-outline
+    reference: material/book-open-variant-outline
+    examples: material/flask-outline
+    architecture: material/sitemap-outline
+    security: material/shield-lock-outline
+    releases: material/tag-outline
+  version:
+    provider: mike
+    default: latest
+
+nav:
+  - Home: index.md
+  - Get started:
+      - Get started overview: getting-started/index.md
+      - Install: getting-started/install.md
+      - First error: getting-started/first-error.md
+      - First client: getting-started/first-client.md
+  - Guides:
+      - Guides overview: guides/index.md
+      - Error catalog: guides/error-catalog.md
+      - Validation: guides/validation.md
+      - Databases: guides/databases.md
+      - Translations: guides/translations.md
+      - Forwarding between services: guides/forwarding.md
+      - Logging: guides/logging.md
+      - Response formats: guides/formats.md
+      - OpenAPI: guides/openapi.md
+      - Testing: guides/testing.md
+  - Frameworks:
+      - Frameworks overview: frameworks/index.md
+      - Express: frameworks/express.md
+      - Fastify: frameworks/fastify.md
+      - NestJS: frameworks/nestjs.md
+      - Hono: frameworks/hono.md
+      - Next.js and fetch: frameworks/nextjs-and-fetch.md
+      - Node.js http: frameworks/node-http.md
+      - Koa: frameworks/koa.md
+      - hapi: frameworks/hapi.md
+      - h3: frameworks/h3.md
+      - Elysia: frameworks/elysia.md
+      - SvelteKit: frameworks/sveltekit.md
+      - AWS Lambda: frameworks/aws-lambda.md
+  - Reference:
+      - Reference overview: reference/index.md
+      - Errors: reference/errors.md
+      - Options: reference/options.md
+      - Problem document: reference/problem-document.md
+      - Create and convert: reference/create-and-convert.md
+      - Client: reference/client.md
+      - Exposing rules: reference/exposing-rules.md
+      - Entry points: reference/entry-points.md
+  - Examples:
+      - Examples overview: examples/index.md
+      - Shared catalog: examples/shared-catalog.md
+      - Gateway: examples/gateway.md
+      - Validation and OpenAPI: examples/validation-openapi.md
+  - Architecture:
+      - Architecture overview: architecture/index.md
+      - Vision and scope: architecture/vision-and-scope.md
+      - Actors and use cases: architecture/actors-and-use-cases.md
+      - Components: architecture/components.md
+      - Domain model: architecture/domain-model.md
+      - Life of an error: architecture/life-of-an-error.md
+      - Recovery on the client: architecture/recovery-on-the-client.md
+      - Trust and data flow: architecture/trust-and-data-flow.md
+      - Package and release: architecture/package-and-release.md
+      - Decisions: architecture/decisions.md
+      - Verification and limits: architecture/verification-and-limits.md
+  - Security:
+      - Security overview: security/index.md
+  - Releases:
+      - Releases overview: releases/index.md
+      - Upgrade from 2.x to 3.0: releases/upgrading.md
+      - Compatibility: releases/compatibility.md

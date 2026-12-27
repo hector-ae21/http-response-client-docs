@@ -1,0 +1,21 @@
+---
+title: "Versiones"
+description: "Las versiones que cubre esta documentación."
+---
+
+# Versiones
+
+Esta documentación cubre http-response-client 3.x.
+
+| Versión | Fecha | Qué aporta |
+| --- | --- | --- |
+| 3.0.1 | 2026-12-27 | `schemaErrors` lee los errores de ArkType 3. Un `Error` pasado como params de un error del catálogo es su `cause`. |
+| 3.0.0 | 2026-12-27 | Sin dependencias en ejecución. Elimina la exportación por defecto, `errorCatcher`, `DefaultError` y otros restos de las primeras versiones. Cambia el nombre de los errores 418, 426 y 429. Un `Error` pasado como opciones pasa a ser la `cause`. La compilación está en `dist/esm` y `dist/cjs`. |
+
+Para pasar de 2.x, sigue la [actualización](upgrading.md). Consulta la
+[compatibilidad](compatibility.md) para ver los entornos admitidos.
+
+El historial completo está en el
+[registro de cambios](https://github.com/hector-ae21/http-response-client/blob/main/CHANGELOG.md).
+Consulta también las [versiones publicadas](https://github.com/hector-ae21/http-response-client/releases)
+y las [etiquetas](https://github.com/hector-ae21/http-response-client/tags) en GitHub.
