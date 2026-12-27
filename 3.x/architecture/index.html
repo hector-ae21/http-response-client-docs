@@ -2696,7 +2696,7 @@
 
 <h1 id="architecture">Architecture<a class="headerlink" href="#architecture" title="Permanent link">&para;</a></h1>
 <p>These pages explain how http-response-client <code>3.x</code> turns a thrown value into a
-response, and that response back into an error. They describe version <code>3.0.1</code> and
+response, and that response back into an error. They describe version <code>3.0.2</code> and
 were written from its code and its tests. Links to the code open the files of that
 version.</p>
 <p>You do not need them to use the package. To start, read
@@ -2786,7 +2786,7 @@ version.</p>
 <h2 id="properties-that-hold-everywhere">Properties that hold everywhere<a class="headerlink" href="#properties-that-hold-everywhere" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Every adapter builds its response with the same function,
-  <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/render.ts"><code>src/core/render.ts</code></a>.</li>
+  <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/render.ts"><code>src/core/render.ts</code></a>.</li>
 <li>A value that is not recognized as an HTTP error is answered as a 500 that says
   nothing about it.</li>
 <li>The built-in formats never send a stack or a cause.</li>

@@ -2832,7 +2832,7 @@
 
 <h1 id="decisions">Decisions<a class="headerlink" href="#decisions" title="Permanent link">&para;</a></h1>
 <p>Each record says what the situation is, what was decided, what follows from it and where you
-can see it. All of them are in force in <code>3.0.1</code>.</p>
+can see it. All of them are in force in <code>3.0.2</code>.</p>
 <table>
 <thead>
 <tr>
@@ -2880,8 +2880,8 @@ a format of your own are options.</p>
 <li>The added members have reserved names: <code>extensions</code> cannot replace them.</li>
 <li>An API with another published shape has to set the <code>format</code> option.</li>
 </ul>
-<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/problem.ts"><code>src/core/problem.ts</code></a>;
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "renders the problem format by default".</p>
+<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/problem.ts"><code>src/core/problem.ts</code></a>;
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "renders the problem format by default".</p>
 <h2 id="brand-instead-of-instanceof">Recognize errors by a brand<a class="headerlink" href="#brand-instead-of-instanceof" title="Permanent link">&para;</a></h2>
 <p><strong>Context.</strong> A process can hold more than one copy of the package: its two builds, or two
 installed versions. Each copy has its own classes, and <code>instanceof</code> is false between them.</p>
@@ -2894,8 +2894,8 @@ installed versions. Each copy has its own classes, and <code>instanceof</code> i
   catalog.</li>
 <li>JSON cannot carry a symbol, so a parsed object never passes for an error.</li>
 </ul>
-<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/http-error.ts"><code>src/core/http-error.ts</code></a>;
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "recognises errors by brand", "recognises the
+<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/http-error.ts"><code>src/core/http-error.ts</code></a>;
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "recognises errors by brand", "recognises the
 errors of a 2.x copy by their brand".</p>
 <h2 id="hidden-from-500">Hide the message from 500<a class="headerlink" href="#hidden-from-500" title="Permanent link">&para;</a></h2>
 <p><strong>Context.</strong> The message of an unexpected error is written for the developer. It can name a
@@ -2911,8 +2911,8 @@ read.</p>
 <li>The message of a 4xx error is public. It must not hold private data.</li>
 <li><code>expose</code>, on an error or on the handler, changes the rule.</li>
 </ul>
-<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/render.ts"><code>src/core/render.ts</code></a>;
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "exposes errors below 500 only by default",
+<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/render.ts"><code>src/core/render.ts</code></a>;
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "exposes errors below 500 only by default",
 "never leaks the internals of unknown and server errors".</p>
 <h2 id="upstream-errors-as-502">Answer 502 for the errors of other services<a class="headerlink" href="#upstream-errors-as-502" title="Permanent link">&para;</a></h2>
 <p><strong>Context.</strong> A recovered error is a normal <code>HttpError</code>. If it were answered as it is, the 404 of
@@ -2926,9 +2926,9 @@ listed, because the credentials that failed are those of your service.</p>
 <li>Passing an error on takes one more line, which can be read in a review.</li>
 <li>A 5xx error is never forwarded, even when it is listed.</li>
 </ul>
-<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/to-http-error.ts"><code>src/core/to-http-error.ts</code></a>,
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/src/core/forward.ts"><code>src/core/forward.ts</code></a>;
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/catalog.test.mjs"><code>test/catalog.test.mjs</code></a>, "answers 502 for an error of another
+<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/to-http-error.ts"><code>src/core/to-http-error.ts</code></a>,
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/forward.ts"><code>src/core/forward.ts</code></a>;
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/catalog.test.mjs"><code>test/catalog.test.mjs</code></a>, "answers 502 for an error of another
 service", "forwards only what is listed".</p>
 <h2 id="no-runtime-dependencies">Have no runtime dependencies<a class="headerlink" href="#no-runtime-dependencies" title="Permanent link">&para;</a></h2>
 <p><strong>Context.</strong> An application uses one or two of the frameworks that the package supports. Up to
@@ -2943,8 +2943,8 @@ dependency.</p>
 <li>A change in the types of a framework is not seen when the source is compiled. A separate test
   compiles each handler against the real types.</li>
 </ul>
-<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/package.json"><code>package.json</code></a>;
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/package.test.mjs"><code>test/package.test.mjs</code></a>, "installs no dependency of its own",
+<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/package.json"><code>package.json</code></a>;
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/package.test.mjs"><code>test/package.test.mjs</code></a>, "installs no dependency of its own",
 "accepts its handlers in the types of each framework".</p>
 <h2 id="one-contract-for-every-adapter">Check every adapter with one contract<a class="headerlink" href="#one-contract-for-every-adapter" title="Permanent link">&para;</a></h2>
 <p><strong>Context.</strong> Twelve adapters promise the same answer, but each one meets a framework with its own
@@ -2954,13 +2954,13 @@ cannot meet a case has to declare it, with the reason.</p>
 <p><strong>Consequences.</strong></p>
 <ul>
 <li>A new case is checked in every adapter at once.</li>
-<li>A difference between adapters is written down. In <code>3.0.1</code>, hapi declares two cases that it
+<li>A difference between adapters is written down. In <code>3.0.2</code>, hapi declares two cases that it
   replaces before the adapter can act.</li>
 <li>What is particular to a framework still needs its own test file.</li>
 </ul>
-<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/contract/cases.mjs"><code>test/contract/cases.mjs</code></a>,
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/contract/run.mjs"><code>test/contract/run.mjs</code></a>,
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/contract/hapi.test.mjs"><code>test/contract/hapi.test.mjs</code></a>.</p>
+<p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/contract/cases.mjs"><code>test/contract/cases.mjs</code></a>,
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/contract/run.mjs"><code>test/contract/run.mjs</code></a>,
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/contract/hapi.test.mjs"><code>test/contract/hapi.test.mjs</code></a>.</p>
 
 
 

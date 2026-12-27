@@ -2809,7 +2809,7 @@
 
 
 <h1 id="verification-and-limits">Verification and limits<a class="headerlink" href="#verification-and-limits" title="Permanent link">&para;</a></h1>
-<p>The tests are in <a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.1/test"><code>test</code></a>. They use the test runner of Node.js and run against the
+<p>The tests are in <a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.2/test"><code>test</code></a>. They use the test runner of Node.js and run against the
 built package, not against the source.</p>
 <h2 id="what-each-group-covers">What each group covers<a class="headerlink" href="#what-each-group-covers" title="Permanent link">&para;</a></h2>
 <table>
@@ -2821,40 +2821,40 @@ built package, not against the source.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/core.test.mjs">Core</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/errors.test.mjs">errors</a> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/catalog.test.mjs">catalog</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/core.test.mjs">Core</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/errors.test.mjs">errors</a> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/catalog.test.mjs">catalog</a></td>
 <td>Classes, options, conversion, exposing rules, formats and headers</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/client.test.mjs">Client</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/client.test.mjs">Client</a></td>
 <td>Bodies understood, limits and hostile bodies</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.1/test/contract">Contract</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.2/test/contract">Contract</a></td>
 <td>The same cases in every adapter, over HTTP</td>
 </tr>
 <tr>
-<td>One file for each adapter, such as <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/express.test.mjs">Express</a></td>
+<td>One file for each adapter, such as <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/express.test.mjs">Express</a></td>
 <td>What is particular to that framework</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/validation.test.mjs">Validation</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/prisma.test.mjs">Prisma</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/i18n.test.mjs">translations</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/openapi.test.mjs">OpenAPI</a> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/testing.test.mjs">testing</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/validation.test.mjs">Validation</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/prisma.test.mjs">Prisma</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/i18n.test.mjs">translations</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/openapi.test.mjs">OpenAPI</a> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/testing.test.mjs">testing</a></td>
 <td>Each tool</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/end-to-end.test.mjs">End to end</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/end-to-end.test.mjs">End to end</a></td>
 <td>Two services and a client, with fetch and axios</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/package.test.mjs">Package</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/package.test.mjs">Package</a></td>
 <td>Installs the packed file, and checks <code>import</code>, <code>require</code>, the exports and the types</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/bundle.test.mjs">Bundle</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/bundle.test.mjs">Bundle</a></td>
 <td>The root and <code>/client</code> can be bundled for a browser with no other package</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/examples.test.mjs">Examples</a></td>
-<td>The programs of the <a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.1/examples"><code>examples</code></a> folder run</td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/examples.test.mjs">Examples</a></td>
+<td>The programs of the <a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.2/examples"><code>examples</code></a> folder run</td>
 </tr>
 </tbody>
 </table>
@@ -2871,8 +2871,8 @@ error of another realm. An adapter that builds a new response, such as <code>/la
 prepared headers to check.</p>
 <h2 id="other-versions">Other versions<a class="headerlink" href="#other-versions" title="Permanent link">&para;</a></h2>
 <p>The main tests use the versions in the development dependencies. A second suite,
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/compat/run.mjs"><code>npm run test:compat</code></a>, packs the package, installs it in a temporary
-folder with <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.1/test/compat/versions.json">exact versions</a> of the others and runs the same
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/compat/run.mjs"><code>npm run test:compat</code></a>, packs the package, installs it in a temporary
+folder with <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.2/test/compat/versions.json">exact versions</a> of the others and runs the same
 tests there:</p>
 <table>
 <thead>
