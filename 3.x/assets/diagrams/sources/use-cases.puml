@@ -1,0 +1,32 @@
+@startuml use-cases
+!include _theme.iuml
+left to right direction
+
+actor "API developer" as Api
+actor "Client developer" as Client
+actor "API caller" as Caller
+actor "Operator" as Operator
+
+rectangle "http-response-client" {
+  usecase "UC-01\nDeclare a catalog" as UC01
+  usecase "UC-02\nThrow an error" as UC02
+  usecase "UC-06\nValidate a request" as UC06
+  usecase "UC-07\nDescribe the errors\nin OpenAPI" as UC07
+  usecase "UC-08\nTest a response" as UC08
+  usecase "UC-05\nForward an error" as UC05
+  usecase "UC-04\nRecover an error" as UC04
+  usecase "UC-03\nAnswer with a problem" as UC03
+}
+
+Api --> UC01
+Api --> UC02
+Api --> UC06
+Api --> UC07
+Api --> UC08
+Api --> UC05
+UC04 <-- Client
+UC03 <-- Caller
+UC03 <-- Operator
+UC05 ..> UC04 : <<include>>
+UC08 ..> UC04 : <<include>>
+@enduml

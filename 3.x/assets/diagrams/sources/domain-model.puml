@@ -1,0 +1,58 @@
+@startuml domain-model
+!include _theme.iuml
+top to bottom direction
+hide methods
+hide circle
+
+class ErrorCatalog {
+  one entry for each code
+}
+class ErrorDefinition {
+  status
+  message
+  title, type, headers
+  params: guard
+}
+class ErrorFactory {
+  code
+  status
+  definition
+}
+class HttpError {
+  status, statusCode
+  message, code
+  details, params, extensions
+  type, title, instance
+  headers
+  expose
+  cause
+}
+class StatusError {
+  one class for each status,\n  such as NotFound
+}
+class RemoteResponse {
+  status, url
+  headers, body
+  retryAfter, requestId
+}
+class RenderedError {
+  status
+  headers
+  body
+}
+class ProblemDocument {
+  type, title, status
+  detail, instance
+  code, requestId
+  details, params
+  other members
+}
+
+ErrorCatalog *-- "*" ErrorFactory
+ErrorFactory *-- ErrorDefinition
+ErrorFactory ..> HttpError : creates and\nrecognizes
+StatusError -left-|> HttpError
+HttpError o-- "0..1" RemoteResponse : remote
+HttpError <-- RenderedError : error
+RenderedError ..> ProblemDocument : carries, by default
+@enduml
