@@ -74,6 +74,41 @@ El tipo de `request` es el de tu framework. Arriba es un `Request` de fetch, par
 `http-response-client/fetch`. En Express, da al manejador el tipo `Request` de
 Express y lee la cabecera con `request.get('x-request-id')`.
 
+## Informa a Sentry u OpenTelemetry { #tracing }
+
+`onError` también sirve para enviar los errores del servidor a otras
+herramientas. Deja fuera los estados inferiores a 500, que son respuestas para
+quien llama y no fallos tuyos.
+
+Con Sentry:
+
+```text
+import * as Sentry from '@sentry/node';
+
+errorHandler({
+  onError: (original, { error, requestId }) => {
+    if (error.status < 500) return;
+    Sentry.captureException(original, { tags: { status: error.status, requestId } });
+  },
+});
+```
+
+Con OpenTelemetry, en el span activo:
+
+```ts title="tracing.ts"
+import { SpanStatusCode, trace } from '@opentelemetry/api';
+import type { ErrorHandlerOptions } from 'http-response-client';
+
+export const tracing: ErrorHandlerOptions = {
+  onError: (original, { error }) => {
+    const span = trace.getActiveSpan();
+    if (!span || error.status < 500) return;
+    span.recordException(original instanceof Error ? original : String(original));
+    span.setStatus({ code: SpanStatusCode.ERROR });
+  },
+};
+```
+
 ## Ten cuidado { #watch-out }
 
 - La respuesta no espera a `onError`, y sus fallos se ignoran. Vacía tu logger al
