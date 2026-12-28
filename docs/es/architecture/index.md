@@ -6,7 +6,7 @@ description: "Cómo está construido http-response-client: sus partes, el recorr
 # Arquitectura
 
 Estas páginas explican cómo http-response-client `3.x` convierte un valor lanzado en
-una respuesta, y esa respuesta de nuevo en un error. Describen la versión `3.0.2` y se
+una respuesta, y esa respuesta de nuevo en un error. Describen la versión `3.0.3` y se
 han escrito a partir de su código y de sus pruebas. Los enlaces al código abren los
 ficheros de esa versión.
 
@@ -17,31 +17,39 @@ No las necesitas para usar el paquete. Para empezar, lee
 
 | Si quieres | Lee |
 | --- | --- |
-| Decidir si el paquete te encaja | [Visión y alcance](vision-and-scope.md) y después [Verificación y límites](verification-and-limits.md) |
-| Saber quién hace qué con él | [Actores y casos de uso](actors-and-use-cases.md) |
-| Revisar qué puede revelar una respuesta | [Vida de un error](life-of-an-error.md) y [Confianza y flujo de datos](trust-and-data-flow.md) |
-| Cambiar el código o escribir un adaptador | [Componentes](components.md), [Modelo de dominio](domain-model.md) y [Decisiones](decisions.md) |
-| Comprobar cómo llega una versión a npm | [Paquete y publicación](package-and-release.md) |
+| Decidir si el paquete te encaja | [Visión y alcance](requirements/vision.md) y después [Verificación y límites](verification/verification-and-limits.md) |
+| Saber exactamente qué hace una función en cada caso | [Especificaciones de casos de uso](requirements/use-cases/index.md) |
+| Revisar qué puede revelar una respuesta | [Vida de un error](behavior/life-of-an-error.md) y [Confianza y flujo de datos](trust/trust-and-data-flow.md) |
+| Cambiar el código o escribir un adaptador | [Componentes](software/components.md), [Realizaciones de casos de uso](software/use-case-realizations.md) y [Decisiones](decisions/index.md) |
+| Comprobar una afirmación | [Matriz de trazabilidad](verification/traceability-matrix.md) |
+| Comprobar cómo llega una versión a npm | [Paquete y publicación](delivery/package-and-release.md) |
 
 ## Las páginas { #the-pages }
 
 | Página | Propósito |
 | --- | --- |
-| [Visión y alcance](vision-and-scope.md) | Exponer el problema, las funciones y lo que queda fuera. |
-| [Actores y casos de uso](actors-and-use-cases.md) | Nombrar cada rol y especificar las ocho cosas que hacen. |
-| [Componentes](components.md) | Explicar el trabajo de cada carpeta y las reglas entre ellas. |
-| [Modelo de dominio](domain-model.md) | Definir el error, el catálogo, el documento y la respuesta remota. |
-| [Vida de un error](life-of-an-error.md) | Seguir un valor lanzado hasta la respuesta y decidir qué se oculta. |
-| [Recuperación en el cliente](recovery-on-the-client.md) | Seguir una respuesta hasta volver a ser un error, con sus límites. |
-| [Confianza y flujo de datos](trust-and-data-flow.md) | Decir qué cruza cada frontera y qué se comprueba en ella. |
-| [Paquete y publicación](package-and-release.md) | Mostrar las dos compilaciones y el camino de una versión hasta npm. |
-| [Decisiones](decisions.md) | Registrar qué se decidió, qué consecuencias tiene y la evidencia. |
-| [Verificación y límites](verification-and-limits.md) | Decir qué pruebas cubren qué, y qué no cubre ninguna. |
+| [Requisitos](requirements/index.md) | Enumerar las páginas de requisitos y explicar sus identificadores. |
+| [Visión y alcance](requirements/vision.md) | Exponer el problema, las funciones y lo que queda fuera. |
+| [Glosario](requirements/glossary.md) | Definir cada término una sola vez. |
+| [Actores y casos de uso](requirements/actors-and-use-cases.md) | Nombrar cada rol y las diez cosas que hacen. |
+| [Especificaciones de casos de uso](requirements/use-cases/index.md) | Especificar cada caso de uso con sus flujos, sus reglas y su diagrama. |
+| [Especificación complementaria](requirements/supplementary-specification.md) | Enumerar los requisitos y las reglas de negocio, con su evidencia. |
+| [Componentes](software/components.md) | Explicar el trabajo de cada carpeta y las reglas entre ellas. |
+| [Modelo de dominio](software/domain-model.md) | Definir el error, el catálogo, el documento y la respuesta remota. |
+| [Realizaciones de casos de uso](software/use-case-realizations.md) | Mostrar qué funciones llevan a cabo cada caso de uso, y en qué orden. |
+| [Vida de un error](behavior/life-of-an-error.md) | Seguir un valor lanzado hasta la respuesta y decidir qué se oculta. |
+| [Recuperación en el cliente](behavior/recovery-on-the-client.md) | Seguir una respuesta hasta volver a ser un error, con sus límites. |
+| [Confianza y flujo de datos](trust/trust-and-data-flow.md) | Decir qué cruza cada frontera y qué se comprueba en ella. |
+| [Paquete y publicación](delivery/package-and-release.md) | Mostrar las dos compilaciones y el camino de una versión hasta npm. |
+| [Decisiones](decisions/index.md) | Registrar qué se decidió, qué consecuencias tiene y la evidencia. |
+| [Matriz de trazabilidad](verification/traceability-matrix.md) | Relacionar cada caso de uso con su código y sus pruebas. |
+| [Verificación y límites](verification/verification-and-limits.md) | Decir qué pruebas cubren qué, y qué no cubre ninguna. |
+| [Preguntas abiertas](verification/open-questions.md) | Enumerar lo que el código no responde. |
 
 ## Propiedades que se cumplen siempre { #properties-that-hold-everywhere }
 
 - Todos los adaptadores construyen su respuesta con la misma función,
-  [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/render.ts).
+  [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts).
 - Un valor que no se reconoce como error HTTP se responde con un 500 que no dice nada
   de él.
 - Los formatos incluidos nunca envían una pila ni una causa.

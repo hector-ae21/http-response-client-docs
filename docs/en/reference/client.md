@@ -43,6 +43,10 @@ The error is an instance of the class of the response status. The status of the 
 over the one in the body. The `expose` of the error follows the default rule, and its `headers`
 stay empty.
 
+A status above 599 is not valid, and is treated as a server error: the error is a hidden
+`HttpError` with status 500, without the class of a status, and `remote.status` keeps the
+received value.
+
 ## The `remote` property {#remote}
 
 The error keeps what the other service answered. `remote` is not enumerable.

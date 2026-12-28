@@ -6,7 +6,7 @@ description: "How http-response-client is built: its parts, the path of an error
 # Architecture
 
 These pages explain how http-response-client `3.x` turns a thrown value into a
-response, and that response back into an error. They describe version `3.0.2` and
+response, and that response back into an error. They describe version `3.0.3` and
 were written from its code and its tests. Links to the code open the files of that
 version.
 
@@ -17,31 +17,39 @@ You do not need them to use the package. To start, read
 
 | If you want to | Read |
 | --- | --- |
-| Decide whether the package fits | [Vision and scope](vision-and-scope.md), then [Verification and limits](verification-and-limits.md) |
-| Know who does what with it | [Actors and use cases](actors-and-use-cases.md) |
-| Review what a response can reveal | [Life of an error](life-of-an-error.md) and [Trust and data flow](trust-and-data-flow.md) |
-| Change the code or write an adapter | [Components](components.md), [Domain model](domain-model.md) and [Decisions](decisions.md) |
-| Check how a version reaches npm | [Package and release](package-and-release.md) |
+| Decide whether the package fits | [Vision and scope](requirements/vision.md), then [Verification and limits](verification/verification-and-limits.md) |
+| Know exactly what a function does in each case | [Use-case specifications](requirements/use-cases/index.md) |
+| Review what a response can reveal | [Life of an error](behavior/life-of-an-error.md) and [Trust and data flow](trust/trust-and-data-flow.md) |
+| Change the code or write an adapter | [Components](software/components.md), [Use-case realizations](software/use-case-realizations.md) and [Decisions](decisions/index.md) |
+| Check a claim | [Traceability matrix](verification/traceability-matrix.md) |
+| Check how a version reaches npm | [Package and release](delivery/package-and-release.md) |
 
 ## The pages { #the-pages }
 
 | Page | Purpose |
 | --- | --- |
-| [Vision and scope](vision-and-scope.md) | State the problem, the features and what is left out. |
-| [Actors and use cases](actors-and-use-cases.md) | Name each role and specify the eight things they do. |
-| [Components](components.md) | Give the job of each folder and the rules between them. |
-| [Domain model](domain-model.md) | Define the error, the catalog, the document and the remote response. |
-| [Life of an error](life-of-an-error.md) | Follow a thrown value to the response, and decide what is hidden. |
-| [Recovery on the client](recovery-on-the-client.md) | Follow a response back to an error, with its limits. |
-| [Trust and data flow](trust-and-data-flow.md) | Say what crosses each boundary and what is checked there. |
-| [Package and release](package-and-release.md) | Show the two builds and the path of a version to npm. |
-| [Decisions](decisions.md) | Record what was decided, what follows and the evidence. |
-| [Verification and limits](verification-and-limits.md) | Say which tests cover what, and what no test covers. |
+| [Requirements](requirements/index.md) | List the requirement pages and explain their identifiers. |
+| [Vision and scope](requirements/vision.md) | State the problem, the features and what is left out. |
+| [Glossary](requirements/glossary.md) | Define each term once. |
+| [Actors and use cases](requirements/actors-and-use-cases.md) | Name each role and the ten things they do. |
+| [Use-case specifications](requirements/use-cases/index.md) | Specify each use case with its flows, rules and diagram. |
+| [Supplementary specification](requirements/supplementary-specification.md) | List the requirements and the business rules, with their evidence. |
+| [Components](software/components.md) | Give the job of each folder and the rules between them. |
+| [Domain model](software/domain-model.md) | Define the error, the catalog, the document and the remote response. |
+| [Use-case realizations](software/use-case-realizations.md) | Show which functions carry out each use case, and in what order. |
+| [Life of an error](behavior/life-of-an-error.md) | Follow a thrown value to the response, and decide what is hidden. |
+| [Recovery on the client](behavior/recovery-on-the-client.md) | Follow a response back to an error, with its limits. |
+| [Trust and data flow](trust/trust-and-data-flow.md) | Say what crosses each boundary and what is checked there. |
+| [Package and release](delivery/package-and-release.md) | Show the two builds and the path of a version to npm. |
+| [Decisions](decisions/index.md) | Record what was decided, what follows and the evidence. |
+| [Traceability matrix](verification/traceability-matrix.md) | Connect each use case with its code and its tests. |
+| [Verification and limits](verification/verification-and-limits.md) | Say which tests cover what, and what no test covers. |
+| [Open questions](verification/open-questions.md) | List what the code does not answer. |
 
 ## Properties that hold everywhere { #properties-that-hold-everywhere }
 
 - Every adapter builds its response with the same function,
-  [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.2/src/core/render.ts).
+  [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts).
 - A value that is not recognized as an HTTP error is answered as a 500 that says
   nothing about it.
 - The built-in formats never send a stack or a cause.

@@ -14,7 +14,7 @@ with the alias `latest`. Publication tags share the `MAJOR.MINOR` of the version
 they describe, while their patch number advances independently of the package.
 
 Publication needs `http-response-client` 3.x in `package.json`. The pinned
-version is 3.0.2.
+version is 3.0.3.
 
 ## Local development
 
