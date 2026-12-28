@@ -22,7 +22,7 @@ description: "Especificación de describeErrorResponses: documentar en OpenAPI l
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de describeErrorResponses, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de describeErrorResponses(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-describe-error-responses-es.svg)
+![Diagrama de estados de describeErrorResponses(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-describe-error-responses-es.svg){ width="654" height="847" }
 
 </div>
 

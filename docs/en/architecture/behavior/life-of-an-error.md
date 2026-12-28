@@ -12,7 +12,7 @@ This page follows a value from the `throw` of a route to the response. The way b
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML sequence diagram of the answer" tabindex="0" markdown>
 
-![Sequence diagram where a route throws a value, the adapter gives it to the rendering of core, which calls the options and returns a rendered error that the adapter writes](../../../assets/diagrams/server-response.svg)
+![Sequence diagram: a route throws a value, the adapter gives it to core and writes the rendered error it gets back](../../../assets/diagrams/server-response.svg){ width="713" height="586" }
 
 </div>
 
@@ -35,7 +35,7 @@ A 304 has no body, so step 6 is skipped for it.
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML activity diagram of the decision" tabindex="0" markdown>
 
-![Activity diagram that first finds the error of a thrown value, then replaces it with a 502 if it comes from another service, and then decides whether its message is sent](../../../assets/diagrams/exposure-decision.svg)
+![Activity diagram: find the error of a thrown value, replace it with a 502 if it comes from another service, and decide if its message is sent](../../../assets/diagrams/exposure-decision.svg){ width="369" height="1022" }
 
 </div>
 

@@ -23,7 +23,7 @@ description: "Specification of testErrorResponse: check in a test that a respons
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of testErrorResponse" tabindex="0" markdown>
 
-![State diagram of testErrorResponse(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-test-error-response.svg)
+![State diagram of testErrorResponse(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-test-error-response.svg){ width="621" height="762" }
 
 </div>
 

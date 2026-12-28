@@ -33,7 +33,7 @@ Una especificación dice qué hace un caso de uso. Una realización muestra qué
 
 <div class="site-diagram" role="region" aria-label="Diagrama de secuencia UML de answerError, desplazable" tabindex="0" markdown>
 
-![Diagrama de secuencia en el que el adaptador da un valor a renderWith, que lo convierte, construye el documento de problema, informa al operador y devuelve la respuesta que se escribe](../../../assets/diagrams/realization-answer-error-es.svg)
+![Diagrama de secuencia: renderWith convierte el valor, construye el documento de problema, informa al operador y devuelve la respuesta](../../../assets/diagrams/realization-answer-error-es.svg){ width="1118" height="691" }
 
 </div>
 
@@ -79,7 +79,7 @@ El diagrama usa el adaptador de Node.js. Los demás solo difieren en el primer m
 
 <div class="site-diagram" role="region" aria-label="Diagrama de secuencia UML de validateRequest, desplazable" tabindex="0" markdown>
 
-![Diagrama de secuencia en el que validate ejecuta un esquema y devuelve el valor tipado o lanza el error que enumera los problemas](../../../assets/diagrams/realization-validate-request-es.svg)
+![Diagrama de secuencia en el que validate ejecuta un esquema y devuelve el valor tipado o lanza el error que enumera los problemas](../../../assets/diagrams/realization-validate-request-es.svg){ width="924" height="616" }
 
 </div>
 
@@ -99,7 +99,7 @@ El diagrama usa el adaptador de Node.js. Los demás solo difieren en el primer m
 
 <div class="site-diagram" role="region" aria-label="Diagrama de secuencia UML de forwardError, desplazable" tabindex="0" markdown>
 
-![Diagrama de secuencia en el que forward convierte un error que no puede pasar y devuelve una copia limpia de uno que sí puede](../../../assets/diagrams/realization-forward-error-es.svg)
+![Diagrama de secuencia en el que forward convierte un error que no puede pasar y devuelve una copia limpia de uno que sí puede](../../../assets/diagrams/realization-forward-error-es.svg){ width="678" height="367" }
 
 </div>
 
@@ -117,7 +117,7 @@ El diagrama usa el adaptador de Node.js. Los demás solo difieren en el primer m
 
 <div class="site-diagram" role="region" aria-label="Diagrama de secuencia UML de recoverError, desplazable" tabindex="0" markdown>
 
-![Diagrama de secuencia en el que ensureOk devuelve una respuesta inferior a 400, o lee su cuerpo, crea el error de su estado y lo lanza](../../../assets/diagrams/realization-recover-error-es.svg)
+![Diagrama de secuencia en el que ensureOk devuelve una respuesta inferior a 400, o lee su cuerpo, crea el error de su estado y lo lanza](../../../assets/diagrams/realization-recover-error-es.svg){ width="1117" height="542" }
 
 </div>
 

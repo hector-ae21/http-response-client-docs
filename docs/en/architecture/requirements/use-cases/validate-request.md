@@ -22,7 +22,7 @@ description: "Specification of validateRequest: get typed request data, or an er
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of validateRequest" tabindex="0" markdown>
 
-![State diagram of validateRequest(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-validate-request.svg)
+![State diagram of validateRequest(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-validate-request.svg){ width="693" height="523" }
 
 </div>
 

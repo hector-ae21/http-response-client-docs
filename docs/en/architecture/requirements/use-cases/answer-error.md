@@ -24,7 +24,7 @@ description: "Specification of answerError: receive one documented response, wha
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of answerError" tabindex="0" markdown>
 
-![State diagram of answerError(): from the first turn to each result, with its 8 alternative flows](../../../../assets/diagrams/uc-answer-error.svg)
+![State diagram of answerError(): from the first turn to each result, with its 8 alternative flows](../../../../assets/diagrams/uc-answer-error.svg){ width="673" height="992" }
 
 </div>
 

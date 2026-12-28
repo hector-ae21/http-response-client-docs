@@ -22,7 +22,7 @@ description: "Especificación de validateRequest: validar los datos de una petic
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de validateRequest, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de validateRequest(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-validate-request-es.svg)
+![Diagrama de estados de validateRequest(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-validate-request-es.svg){ width="735" height="523" }
 
 </div>
 

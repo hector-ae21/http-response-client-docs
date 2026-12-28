@@ -20,7 +20,7 @@ A role is not a person. In a small team, one person can have all of them. The ro
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML use-case diagram" tabindex="0" markdown>
 
-![Use-case diagram where the API developer reaches eight use cases, the client developer recovers errors, and the API caller and the operator take part in the answer](../../../assets/diagrams/use-cases.svg)
+![Use-case diagram: eight for the API developer, one for the client developer, and the API caller and the operator in the answer](../../../assets/diagrams/use-cases.svg){ width="838" height="702" }
 
 </div>
 

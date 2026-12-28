@@ -7,6 +7,8 @@ repo_url: https://github.com/hector-ae21/http-response-client-docs
 edit_uri: edit/v3.x/docs/
 copyright: Copyright &copy; 2026 Hector Arrechea
 strict: true
+exclude_docs: |
+  /docs.json
 
 theme:
   name: material
@@ -77,6 +79,7 @@ plugins:
             "Response formats": "Formatos de respuesta"
             "OpenAPI": "OpenAPI"
             "Testing": "Pruebas"
+            "Troubleshooting": "Solución de problemas"
             "Frameworks": "Frameworks"
             "Frameworks overview": "Introducción a los frameworks"
             "Express": "Express"
@@ -223,6 +226,7 @@ nav:
       - Response formats: guides/formats.md
       - OpenAPI: guides/openapi.md
       - Testing: guides/testing.md
+      - Troubleshooting: guides/troubleshooting.md
   - Frameworks:
       - Frameworks overview: frameworks/index.md
       - Express: frameworks/express.md

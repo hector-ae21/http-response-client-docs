@@ -23,7 +23,7 @@ description: "Especificación de testErrorResponse: comprobar en una prueba que 
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de testErrorResponse, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de testErrorResponse(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-test-error-response-es.svg)
+![Diagrama de estados de testErrorResponse(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-test-error-response-es.svg){ width="664" height="762" }
 
 </div>
 

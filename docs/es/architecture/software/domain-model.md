@@ -9,7 +9,7 @@ Todo en el paquete crea un `HttpError`, convierte algo en uno o describe uno.
 
 <div class="site-diagram" role="region" aria-label="Diagrama de clases UML desplazable" tabindex="0" markdown>
 
-![Diagrama de clases en el que un catálogo contiene factorías, cada una con una definición, que crean HttpError, que puede guardar una respuesta remota y problemas de validación y se responde como un error preparado](../../../assets/diagrams/domain-model-es.svg)
+![Diagrama de clases: un catálogo contiene factorías que crean HttpError, que puede guardar una respuesta remota y se responde como un error preparado](../../../assets/diagrams/domain-model-es.svg){ width="879" height="955" }
 
 </div>
 

@@ -42,7 +42,7 @@ TypeScript compiles the same source twice:
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML component diagram of the release" tabindex="0" markdown>
 
-![Component diagram from a pull request through its checks, the build of main and the publication to npm and the Git tag, or to nothing when the version is already on npm](../../../assets/diagrams/release-pipeline.svg)
+![Component diagram from a pull request, through its checks and the build of main, to the publication on npm and the Git tag](../../../assets/diagrams/release-pipeline.svg){ width="573" height="667" }
 
 </div>
 

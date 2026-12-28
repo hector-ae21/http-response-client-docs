@@ -23,7 +23,7 @@ description: "Especificación de translateError: responder a un error en un idio
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de translateError, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de translateError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-translate-error-es.svg)
+![Diagrama de estados de translateError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-translate-error-es.svg){ width="550" height="831" }
 
 </div>
 

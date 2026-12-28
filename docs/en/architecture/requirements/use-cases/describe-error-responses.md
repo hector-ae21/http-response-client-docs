@@ -22,7 +22,7 @@ description: "Specification of describeErrorResponses: document the error respon
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of describeErrorResponses" tabindex="0" markdown>
 
-![State diagram of describeErrorResponses(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-describe-error-responses.svg)
+![State diagram of describeErrorResponses(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-describe-error-responses.svg){ width="614" height="847" }
 
 </div>
 

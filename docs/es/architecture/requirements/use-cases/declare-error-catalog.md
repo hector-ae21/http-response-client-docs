@@ -22,7 +22,7 @@ description: "Especificación de declareErrorCatalog: declarar una vez los error
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de declareErrorCatalog, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de declareErrorCatalog(): del primer turno a cada resultado, con sus 3 flujos alternativos](../../../../assets/diagrams/uc-declare-error-catalog-es.svg)
+![Diagrama de estados de declareErrorCatalog(): del primer turno a cada resultado, con sus 3 flujos alternativos](../../../../assets/diagrams/uc-declare-error-catalog-es.svg){ width="580" height="584" }
 
 </div>
 

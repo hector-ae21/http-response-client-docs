@@ -22,7 +22,7 @@ description: "Specification of forwardError: pass an error of another service on
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of forwardError" tabindex="0" markdown>
 
-![State diagram of forwardError(): from the first turn to each result, with its 4 alternative flows](../../../../assets/diagrams/uc-forward-error.svg)
+![State diagram of forwardError(): from the first turn to each result, with its 4 alternative flows](../../../../assets/diagrams/uc-forward-error.svg){ width="509" height="599" }
 
 </div>
 

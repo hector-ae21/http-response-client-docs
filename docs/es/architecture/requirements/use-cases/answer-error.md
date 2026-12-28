@@ -24,7 +24,7 @@ description: "Especificación de answerError: responder a cualquier valor lanzad
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de answerError, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de answerError(): del primer turno a cada resultado, con sus 8 flujos alternativos](../../../../assets/diagrams/uc-answer-error-es.svg)
+![Diagrama de estados de answerError(): del primer turno a cada resultado, con sus 8 flujos alternativos](../../../../assets/diagrams/uc-answer-error-es.svg){ width="791" height="992" }
 
 </div>
 

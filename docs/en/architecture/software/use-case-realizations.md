@@ -33,7 +33,7 @@ A specification says what a use case does. A realization shows which code does i
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML sequence diagram of answerError" tabindex="0" markdown>
 
-![Sequence diagram where the adapter gives a value to renderWith, which converts it, builds the problem document, reports to the operator and returns the response to write](../../../assets/diagrams/realization-answer-error.svg)
+![Sequence diagram: renderWith converts the value, builds the problem document, reports to the operator and returns the response](../../../assets/diagrams/realization-answer-error.svg){ width="1072" height="691" }
 
 </div>
 
@@ -79,7 +79,7 @@ The diagram uses the Node.js adapter. The others differ only in the first and th
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML sequence diagram of validateRequest" tabindex="0" markdown>
 
-![Sequence diagram where validate runs a schema and returns the typed value or throws the error that lists the problems](../../../assets/diagrams/realization-validate-request.svg)
+![Sequence diagram where validate runs a schema and returns the typed value or throws the error that lists the problems](../../../assets/diagrams/realization-validate-request.svg){ width="857" height="616" }
 
 </div>
 
@@ -99,7 +99,7 @@ The diagram uses the Node.js adapter. The others differ only in the first and th
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML sequence diagram of forwardError" tabindex="0" markdown>
 
-![Sequence diagram where forward converts an error that may not pass, and returns a clean copy of one that may](../../../assets/diagrams/realization-forward-error.svg)
+![Sequence diagram where forward converts an error that may not pass, and returns a clean copy of one that may](../../../assets/diagrams/realization-forward-error.svg){ width="628" height="367" }
 
 </div>
 
@@ -117,7 +117,7 @@ The diagram uses the Node.js adapter. The others differ only in the first and th
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML sequence diagram of recoverError" tabindex="0" markdown>
 
-![Sequence diagram where ensureOk returns a response below 400, or reads its body, creates the error of its status and throws it](../../../assets/diagrams/realization-recover-error.svg)
+![Sequence diagram where ensureOk returns a response below 400, or reads its body, creates the error of its status and throws it](../../../assets/diagrams/realization-recover-error.svg){ width="980" height="542" }
 
 </div>
 

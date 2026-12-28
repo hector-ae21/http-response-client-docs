@@ -10,7 +10,7 @@ describes one.
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML class diagram" tabindex="0" markdown>
 
-![Class diagram where a catalog contains factories, each with a definition, that create HttpError, which may hold a remote response and validation problems and is answered as a rendered error](../../../assets/diagrams/domain-model.svg)
+![Class diagram: a catalog contains factories that create HttpError, which may hold a remote response and is answered as a rendered error](../../../assets/diagrams/domain-model.svg){ width="849" height="955" }
 
 </div>
 
