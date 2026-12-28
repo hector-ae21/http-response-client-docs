@@ -2,770 +2,770 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/actors-and-use-cases/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/actors-and-use-cases/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/actors-and-use-cases/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/components/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/components/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/components/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/decisions/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/decisions/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/decisions/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/domain-model/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/domain-model/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/domain-model/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/life-of-an-error/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/life-of-an-error/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/life-of-an-error/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/package-and-release/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/package-and-release/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/package-and-release/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/recovery-on-the-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/recovery-on-the-client/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/recovery-on-the-client/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/trust-and-data-flow/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/trust-and-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/trust-and-data-flow/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/verification-and-limits/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/verification-and-limits/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/verification-and-limits/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/vision-and-scope/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/architecture/vision-and-scope/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/architecture/vision-and-scope/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/examples/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/examples/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/examples/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/examples/gateway/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/examples/gateway/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/examples/gateway/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/examples/shared-catalog/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/examples/shared-catalog/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/examples/shared-catalog/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/examples/validation-openapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/examples/validation-openapi/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/examples/validation-openapi/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/aws-lambda/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/aws-lambda/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/aws-lambda/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/elysia/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/elysia/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/elysia/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/express/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/express/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/express/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/fastify/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/fastify/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/fastify/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/h3/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/h3/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/h3/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/hapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/hapi/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/hapi/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/hono/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/hono/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/hono/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/koa/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/koa/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/koa/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/nestjs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/nestjs/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/nestjs/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/nextjs-and-fetch/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/nextjs-and-fetch/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/nextjs-and-fetch/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/node-http/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/node-http/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/node-http/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/sveltekit/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/frameworks/sveltekit/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/frameworks/sveltekit/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/getting-started/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/first-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/first-client/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/getting-started/first-client/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/first-error/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/first-error/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/getting-started/first-error/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/install/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/getting-started/install/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/databases/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/databases/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/databases/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/error-catalog/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/error-catalog/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/error-catalog/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/formats/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/formats/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/formats/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/forwarding/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/forwarding/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/forwarding/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/logging/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/logging/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/logging/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/openapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/openapi/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/openapi/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/testing/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/testing/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/testing/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/translations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/translations/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/translations/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/validation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/validation/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/validation/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/client/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/client/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/create-and-convert/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/create-and-convert/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/create-and-convert/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/entry-points/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/entry-points/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/entry-points/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/errors/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/errors/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/errors/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/exposing-rules/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/exposing-rules/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/exposing-rules/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/options/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/options/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/options/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/reference/problem-document/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/reference/problem-document/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/reference/problem-document/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/releases/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/releases/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/releases/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/releases/compatibility/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/releases/compatibility/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/releases/compatibility/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/releases/upgrading/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/releases/upgrading/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/releases/upgrading/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/security/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/security/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/security/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/actors-and-use-cases/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/actors-and-use-cases/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/actors-and-use-cases/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/components/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/components/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/components/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/decisions/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/decisions/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/decisions/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/domain-model/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/domain-model/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/domain-model/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/life-of-an-error/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/life-of-an-error/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/life-of-an-error/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/package-and-release/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/package-and-release/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/package-and-release/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/recovery-on-the-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/recovery-on-the-client/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/recovery-on-the-client/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/trust-and-data-flow/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/trust-and-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/trust-and-data-flow/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/verification-and-limits/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/verification-and-limits/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/verification-and-limits/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/vision-and-scope/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/architecture/vision-and-scope/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xarchitecture/vision-and-scope/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xexamples/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/gateway/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/gateway/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xexamples/gateway/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/shared-catalog/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/shared-catalog/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xexamples/shared-catalog/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/validation-openapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/examples/validation-openapi/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xexamples/validation-openapi/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/aws-lambda/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/aws-lambda/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/aws-lambda/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/elysia/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/elysia/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/elysia/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/express/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/express/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/express/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/fastify/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/fastify/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/fastify/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/h3/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/h3/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/h3/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/hapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/hapi/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/hapi/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/hono/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/hono/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/hono/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/koa/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/koa/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/koa/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/nestjs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/nestjs/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/nestjs/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/nextjs-and-fetch/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/nextjs-and-fetch/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/nextjs-and-fetch/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/node-http/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/node-http/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/node-http/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/sveltekit/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/frameworks/sveltekit/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xframeworks/sveltekit/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xgetting-started/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/first-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/first-client/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xgetting-started/first-client/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/first-error/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/first-error/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xgetting-started/first-error/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/install/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xgetting-started/install/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/databases/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/databases/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/databases/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/error-catalog/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/error-catalog/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/error-catalog/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/formats/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/formats/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/formats/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/forwarding/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/forwarding/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/forwarding/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/logging/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/logging/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/logging/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/openapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/openapi/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/openapi/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/testing/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/testing/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/testing/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/translations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/translations/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/translations/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/validation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/validation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/validation/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/client/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/client/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/create-and-convert/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/create-and-convert/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/create-and-convert/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/entry-points/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/entry-points/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/entry-points/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/errors/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/errors/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/errors/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/exposing-rules/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/exposing-rules/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/exposing-rules/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/options/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/options/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/options/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/problem-document/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/reference/problem-document/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreference/problem-document/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/releases/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/releases/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreleases/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/releases/compatibility/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/releases/compatibility/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreleases/compatibility/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/releases/upgrading/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/releases/upgrading/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xreleases/upgrading/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/security/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/security/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xsecurity/"/>
