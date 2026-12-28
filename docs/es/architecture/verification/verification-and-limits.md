@@ -5,22 +5,22 @@ description: "Qué pruebas de http-response-client cubren qué, cómo se comprue
 
 # Verificación y límites
 
-Las pruebas están en [`test`](https://github.com/hector-ae21/http-response-client/tree/v3.0.3/test). Usan el ejecutor de pruebas de Node.js y se ejecutan contra
+Las pruebas están en [`test`](https://github.com/hector-ae21/http-response-client/tree/v3.1.0/test). Usan el ejecutor de pruebas de Node.js y se ejecutan contra
 el paquete compilado, no contra el código fuente.
 
 ## Qué cubre cada grupo { #what-each-group-covers }
 
 | Grupo | Qué comprueba |
 | --- | --- |
-| [Núcleo](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs), [errores](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/errors.test.mjs) y [catálogo](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/catalog.test.mjs) | Clases, opciones, conversión, reglas de exposición, formatos y cabeceras |
-| [Cliente](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/client.test.mjs) | Cuerpos que se entienden, límites y cuerpos hostiles |
-| [Contrato](https://github.com/hector-ae21/http-response-client/tree/v3.0.3/test/contract) | Los mismos casos en todos los adaptadores, por HTTP |
-| Un fichero por cada adaptador, como [Express](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/express.test.mjs) | Lo que es particular de ese framework |
-| [Validación](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/validation.test.mjs), [Prisma](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/prisma.test.mjs), [traducciones](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/i18n.test.mjs), [OpenAPI](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/openapi.test.mjs) y [pruebas](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/testing.test.mjs) | Cada herramienta |
-| [De extremo a extremo](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/end-to-end.test.mjs) | Dos servicios y un cliente, con fetch y axios |
-| [Paquete](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs) | Instala el fichero empaquetado y comprueba `import`, `require`, las exportaciones y los tipos |
-| [Empaquetado para navegador](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/bundle.test.mjs) | La raíz y `/client` se pueden empaquetar para un navegador sin ningún otro paquete |
-| [Ejemplos](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/examples.test.mjs) | Los programas de la carpeta [`examples`](https://github.com/hector-ae21/http-response-client/tree/v3.0.3/examples) funcionan |
+| [Núcleo](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs), [errores](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/errors.test.mjs) y [catálogo](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/catalog.test.mjs) | Clases, opciones, conversión, reglas de exposición, formatos y cabeceras |
+| [Cliente](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/client.test.mjs) | Cuerpos que se entienden, límites y cuerpos hostiles |
+| [Contrato](https://github.com/hector-ae21/http-response-client/tree/v3.1.0/test/contract) | Los mismos casos en todos los adaptadores, por HTTP |
+| Un fichero por cada adaptador, como [Express](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/express.test.mjs) | Lo que es particular de ese framework |
+| [Validación](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/validation.test.mjs), [Prisma](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/prisma.test.mjs), [traducciones](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/i18n.test.mjs), [OpenAPI](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/openapi.test.mjs) y [pruebas](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/testing.test.mjs) | Cada herramienta |
+| [De extremo a extremo](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/end-to-end.test.mjs) | Dos servicios y un cliente, con fetch y axios |
+| [Paquete](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs) | Instala el fichero empaquetado y comprueba `import`, `require`, las exportaciones y los tipos |
+| [Empaquetado para navegador](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/bundle.test.mjs) | La raíz y `/client` se pueden empaquetar para un navegador sin ningún otro paquete |
+| [Ejemplos](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/examples.test.mjs) | Los programas de la carpeta [`examples`](https://github.com/hector-ae21/http-response-client/tree/v3.1.0/examples) funcionan |
 
 ## El contrato { #the-contract }
 
@@ -38,8 +38,8 @@ tiene cabeceras previas que comprobar.
 ## Otras versiones { #other-versions }
 
 Las pruebas principales usan las versiones de las dependencias de desarrollo. Una segunda batería,
-[`npm run test:compat`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/compat/run.mjs), empaqueta el paquete, lo instala en una carpeta
-temporal con [versiones exactas](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/compat/versions.json) de los demás y ejecuta allí las
+[`npm run test:compat`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/compat/run.mjs), empaqueta el paquete, lo instala en una carpeta
+temporal con [versiones exactas](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/compat/versions.json) de los demás y ejecuta allí las
 mismas pruebas:
 
 | Objetivo | Qué se ejecuta |
@@ -61,7 +61,7 @@ Las dos baterías se ejecutan en cada pull request. Las versiones admitidas est�
 | Bun | Elysia se prueba en Node.js |
 | Un navegador real | El código se empaqueta para un navegador, pero no se ejecuta en uno |
 | Sistemas distintos de Linux | Los flujos de trabajo se ejecutan en Ubuntu |
-| La velocidad | Una prueba limita el tiempo de un `Accept-Language` hostil. No hay pruebas de rendimiento |
+| La velocidad | Una prueba limita el tiempo de un `Accept-Language` hostil. [`scripts/benchmark.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/scripts/benchmark.mjs) mide cuánto tarda preparar y leer un error; ninguna prueba fija un límite |
 
 Se mide la cobertura de las pruebas, pero no se exige un mínimo.
 

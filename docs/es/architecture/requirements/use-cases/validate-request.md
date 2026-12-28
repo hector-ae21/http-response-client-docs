@@ -53,10 +53,6 @@ La línea gruesa es el flujo principal. Una línea discontinua acaba en un fallo
 | --- | --- |
 | [RN-014](../supplementary-specification.md#business-rules) | Un error de validación es un 422, o un 400 cuando se pide. Enumera hasta 100 problemas por defecto, con textos de hasta 500 caracteres. |
 
-## Preguntas abiertas { #open-questions }
-
-- [Q-003](../../verification/open-questions.md#open): Una validación fallida tiene el código `VALIDATION` en Elysia ([`src/elysia/index.ts:77`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/elysia/index.ts#L77)) y `VALIDATION_FAILED` en `validate` ([`src/validation/error.ts:36`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/validation/error.ts#L36)). `LibraryErrorCode` solo incluye el segundo ([`src/types/i18n.ts:35`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/i18n.ts#L35)), así que unos textos tipados con un catálogo no pueden contener el primero. ¿Deberían ser un solo código?
-
 ## Referencias { #references }
 
 - [Validación](../../../guides/validation.md)

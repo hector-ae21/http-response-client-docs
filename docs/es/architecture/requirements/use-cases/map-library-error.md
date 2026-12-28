@@ -68,7 +68,7 @@ La línea gruesa es el flujo principal. Una línea discontinua acaba en un fallo
 | P2000, P2006, P2011, P2012, P2019, P2020 | 400 | `INVALID_VALUE` |
 | P1001, P1002, P1008, P1017, P2024, P2037 | 503 | `DATABASE_UNAVAILABLE` |
 
-Fuente: [`src/prisma/index.ts:12`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/prisma/index.ts#L12).
+Fuente: [`src/prisma/index.ts:12`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/prisma/index.ts#L12).
 
 ## Referencias { #references }
 

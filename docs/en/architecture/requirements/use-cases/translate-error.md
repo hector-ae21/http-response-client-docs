@@ -56,10 +56,6 @@ The thick line is the main flow. A dashed line ends in a failure or leads to one
 | [RN-004](../supplementary-specification.md#business-rules) | A hidden error sends the default message of its status, without details, params or extensions. Its code, type, title, instance and headers are always sent. |
 | [RN-009](../supplementary-specification.md#business-rules) | An option that fails never stops the answer. |
 
-## Open questions { #open-questions }
-
-- [Q-003](../../verification/open-questions.md#open): A failed validation has the code `VALIDATION` in Elysia ([`src/elysia/index.ts:77`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/elysia/index.ts#L77)) and `VALIDATION_FAILED` in `validate` ([`src/validation/error.ts:36`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/validation/error.ts#L36)). `LibraryErrorCode` lists only the second ([`src/types/i18n.ts:35`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/i18n.ts#L35)), so texts typed with a catalog cannot hold the first. Should they be one code?
-
 ## References { #references }
 
 - [Translations](../../../guides/translations.md)

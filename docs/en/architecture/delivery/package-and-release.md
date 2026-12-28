@@ -54,7 +54,7 @@ TypeScript compiles the same source twice:
 | Pull request: `compat` | Tests the package with other versions of the frameworks and of Prisma |
 | `main`: `build` | Runs `npm run verify` again, asks npm whether the version exists and, if it does not, packs it |
 | `main`: `publish` | Downloads that file and publishes it with provenance. It has no copy of the repository |
-| `main`: `tag` | Creates the Git tag of the version, such as `v3.0.3`, and its GitHub release with the notes of the changelog |
+| `main`: `tag` | Creates the Git tag of the version, such as `v3.1.0`, and its GitHub release with the notes of the changelog |
 
 `npm run verify` checks the format, the comments and the types, builds the package, and runs
 the tests with coverage.
@@ -75,11 +75,11 @@ does not install them. Install scripts are disabled, and each action is fixed to
 
 ## Evidence { #evidence }
 
-- Workflows: [`.github/workflows/ci.yml`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/.github/workflows/ci.yml),
-  [`.github/workflows/ci-cd.yml`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/.github/workflows/ci-cd.yml)
-- Build: [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/package.json), [`tsconfig.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/tsconfig.json),
-  [`tsconfig.cjs.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/tsconfig.cjs.json)
-- [`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs): "can be loaded with import", "can be
+- Workflows: [`.github/workflows/ci.yml`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/.github/workflows/ci.yml),
+  [`.github/workflows/ci-cd.yml`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/.github/workflows/ci-cd.yml)
+- Build: [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/package.json), [`tsconfig.json`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/tsconfig.json),
+  [`tsconfig.cjs.json`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/tsconfig.cjs.json)
+- [`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs): "can be loaded with import", "can be
   loaded with require", "exports only the root, the subpaths and package.json"
 - Versions: [Releases](../../releases/index.md) and the
-  [changelog](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/CHANGELOG.md)
+  [changelog](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/CHANGELOG.md)

@@ -17,7 +17,7 @@ These pages say what the package does for the people and programs that use it, a
 
 ## Where the requirements come from { #where-they-come-from }
 
-They were recovered from the released version `3.0.3`: its code, its tests and its README. The behavior was observed. The goals and the roles were deduced from it, and the code does not confirm them: see [Q-008](../verification/open-questions.md#open).
+They were recovered from the released version `3.1.0`: its code, its tests and its README. The behavior was observed. The goals and the roles were deduced from it, and the code does not confirm them: see [Q-008](../verification/open-questions.md#open).
 
 ## Names and identifiers { #names }
 

@@ -356,7 +356,7 @@ It also exports the [handler types](#handler-types).
 | Exported type | Purpose |
 | --- | --- |
 | `ErrorTranslator` | Function of the `translate` option. |
-| `LibraryErrorCode` | Codes of the errors that the library creates. |
+| `LibraryErrorCode` | Codes of the errors that the library creates. `VALIDATION`, the code of Elysia, is available since 3.1.0. |
 | `Translation` | Translated texts and their language. |
 | `TranslationContext` | Context received by a translate function. |
 | `TranslationEntry` | Texts of one code or status. |

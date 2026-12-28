@@ -75,7 +75,7 @@ tipada y omite los elementos mal formados.
 | Opción | Efecto |
 | --- | --- |
 | `status` | `422` (por defecto) o `400`. |
-| `code` | Código de aplicación. `VALIDATION_FAILED` por defecto. |
+| `code` | Código de aplicación. `VALIDATION_FAILED` por defecto. El [adaptador de Elysia](../frameworks/elysia.md) envía `VALIDATION`. |
 | `in` | Parte de la petición, que se añade a cada elemento, como `body` o `query`. |
 | `maxIssues` | Número máximo de elementos en la lista. 100 por defecto. |
 

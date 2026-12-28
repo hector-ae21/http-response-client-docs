@@ -57,10 +57,6 @@ The thick line is the main flow. A dashed line ends in a failure or leads to one
 | [RN-011](../supplementary-specification.md#business-rules) | A factory fixes the code and the status of its errors, and recognizes an error by its code, its status and its params. |
 | [RN-012](../supplementary-specification.md#business-rules) | The client takes the status from the response, never from its body. |
 
-## Open questions { #open-questions }
-
-- [Q-006](../../verification/open-questions.md#open): Flow A4 of testErrorResponse has no test. Should it have one?
-
 ## References { #references }
 
 - [Testing](../../../guides/testing.md)

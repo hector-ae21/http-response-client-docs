@@ -123,7 +123,8 @@ the classic format, `detail` replaces `message`. See
 ### `onError` {#on-error}
 
 It receives the original value and `{ error, request, requestId }`. The response does not wait
-for it, and its failures are ignored.
+for it, and its failures are ignored. The values are not cleaned: see
+[private data](../guides/logging.md#private-data).
 
 ### `requestId` {#request-id}
 

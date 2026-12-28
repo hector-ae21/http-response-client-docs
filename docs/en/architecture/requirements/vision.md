@@ -51,10 +51,10 @@ that you already have. Both use the same errors.
 
 | Constraint | Source |
 | --- | --- |
-| Node.js 20 or later | [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/package.json) |
-| No runtime dependencies; the packages of NestJS are optional peers | [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/package.json) |
-| The root and `/client` can be bundled for a browser | [`test/bundle.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/bundle.test.mjs) |
-| `import` and `require` both work | [`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs) |
-| The default answer follows [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457) | [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts) |
+| Node.js 20 or later | [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/package.json) |
+| No runtime dependencies; the packages of NestJS are optional peers | [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/package.json) |
+| The root and `/client` can be bundled for a browser | [`test/bundle.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/bundle.test.mjs) |
+| `import` and `require` both work | [`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs) |
+| The default answer follows [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457) | [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts) |
 
 The versions of each framework are in [Compatibility](../../releases/compatibility.md).

@@ -76,6 +76,9 @@ es Accept-Language
 - Un error oculto se busca solo por estado. Su mensaje y sus params nunca llegan a
   tus funciones.
 - `code` y los elementos de `errors` no se traducen.
+- Una validación fallida tiene el código `VALIDATION_FAILED`, y `VALIDATION` en
+  [Elysia](../frameworks/elysia.md). Un catálogo puede tipar un texto para los
+  dos. `VALIDATION` está **disponible desde** la 3.1.0.
 - `Vary` se añade al valor que ya hubiera, como el de CORS.
 
 ## Tu propio traductor { #custom }

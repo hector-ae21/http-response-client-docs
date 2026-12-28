@@ -76,6 +76,9 @@ es Accept-Language
 - A hidden error is looked up by status only. Its message and params never reach
   your functions.
 - `code` and the items of `errors` are not translated.
+- A failed validation has the code `VALIDATION_FAILED`, and `VALIDATION` in
+  [Elysia](../frameworks/elysia.md). A catalog can type a text for both.
+  `VALIDATION` is **Available since** 3.1.0.
 - `Vary` is added to the value already set, such as that of CORS.
 
 ## Your own translator { #custom }

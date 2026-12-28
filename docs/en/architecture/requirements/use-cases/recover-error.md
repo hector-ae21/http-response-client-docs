@@ -59,11 +59,6 @@ The thick line is the main flow. A dashed line ends in a failure or leads to one
 | [RN-013](../supplementary-specification.md#business-rules) | The client reads a body up to a limit, 1 MiB by default. |
 | [RN-016](../supplementary-specification.md#business-rules) | The client drops the names that could alter a prototype, and anything nested deeper than 64 levels. |
 
-## Open questions { #open-questions }
-
-- [Q-007](../../verification/open-questions.md#open): `onError` receives the original value, and `remote` keeps the address, headers and body of another service ([`src/types/client.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4)). They can hold personal data or credentials, and nothing removes them. Who is responsible for cleaning them before they are logged?
-- [Q-010](../../verification/open-questions.md#open): The names reserved by a problem document are written twice ([`src/core/problem.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts#L5) and [`src/client/parse.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/parse.ts#L4)). Should the server and the client share one list?
-
 ## References { #references }
 
 - [Recovery on the client](../../behavior/recovery-on-the-client.md)

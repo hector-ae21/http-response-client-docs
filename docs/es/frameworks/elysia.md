@@ -88,6 +88,9 @@ Los errores lanzados en manejadores `async` llegan al hook.
 | `PARSE`, `INVALID_COOKIE_SIGNATURE`, `NOT_FOUND` | 400, 400 y 404 |
 | `throw status(code, response)`, desde 300 | Mismo estado; un texto es el mensaje, un objeto va a `details` |
 
+`validate` de `/validation` usa en cambio `VALIDATION_FAILED`. Para traducir los dos, da un
+texto a cada código.
+
 Una `Response` lanzada, y un `status` lanzado por debajo de 300, quedan para Elysia. La misma
 aplicación responde así a `POST /users` con un `age` incorrecto:
 

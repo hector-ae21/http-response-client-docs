@@ -17,7 +17,7 @@ Estas páginas dicen qué hace el paquete para las personas y los programas que 
 
 ## De dónde vienen los requisitos { #where-they-come-from }
 
-Se recuperaron de la versión publicada `3.0.3`: su código, sus pruebas y su README. El comportamiento se ha observado. Los objetivos y los roles se dedujeron de él, y el código no los confirma: consulta [Q-008](../verification/open-questions.md#open).
+Se recuperaron de la versión publicada `3.1.0`: su código, sus pruebas y su README. El comportamiento se ha observado. Los objetivos y los roles se dedujeron de él, y el código no los confirma: consulta [Q-008](../verification/open-questions.md#open).
 
 ## Nombres e identificadores { #names }
 

@@ -6,7 +6,7 @@ description: "Las decisiones que dan forma a http-response-client, cada una con 
 # Decisiones
 
 Cada registro dice cuál es la situación, qué se decidió, qué consecuencias tiene y dónde puedes
-verlo. Todas están en vigor en `3.0.3`.
+verlo. Todas están en vigor en `3.1.0`.
 
 | Decisión | Desde |
 | --- | --- |
@@ -33,8 +33,9 @@ propio tipo de contenido y espacio para más miembros.
 - Los miembros añadidos tienen nombres reservados: `extensions` no puede sustituirlos.
 - Una API que ya ha publicado otra estructura tiene que definir la opción `format`.
 
-**Evidencia.** [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts);
-[`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs), "renders the problem format by default".
+**Evidencia.** [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts);
+[`src/core/reserved-members.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/reserved-members.ts);
+[`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs), "renders the problem format by default".
 
 ## Reconocer los errores por una marca {#brand-instead-of-instanceof}
 
@@ -51,8 +52,8 @@ versiones instaladas. Cada copia tiene sus propias clases, e `instanceof` es fal
   un catálogo.
 - JSON no puede llevar un símbolo, así que un objeto obtenido de un JSON nunca pasa por un error.
 
-**Evidencia.** [`src/core/http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/http-error.ts);
-[`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs), "recognises errors by brand", "recognises the
+**Evidencia.** [`src/core/http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/http-error.ts);
+[`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs), "recognises errors by brand", "recognises the
 errors of a 2.x copy by their brand".
 
 ## Ocultar el mensaje desde 500 {#hidden-from-500}
@@ -72,8 +73,8 @@ para leerse.
 - El mensaje de un error 4xx es público. No debe contener datos privados.
 - `expose`, en un error o en el manejador, cambia la regla.
 
-**Evidencia.** [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts);
-[`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs), "exposes errors below 500 only by default",
+**Evidencia.** [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts);
+[`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs), "exposes errors below 500 only by default",
 "never leaks the internals of unknown and server errors".
 
 ## Responder 502 a los errores de otros servicios {#upstream-errors-as-502}
@@ -91,9 +92,9 @@ lista, porque las credenciales que fallaron son las de tu servicio.
 - Pasar un error cuesta una línea más, que se puede leer en una revisión.
 - Un error 5xx nunca se reenvía, aunque esté en la lista.
 
-**Evidencia.** [`src/core/to-http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/to-http-error.ts),
-[`src/core/forward.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/forward.ts);
-[`test/catalog.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/catalog.test.mjs), "answers 502 for an error of another
+**Evidencia.** [`src/core/to-http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/to-http-error.ts),
+[`src/core/forward.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/forward.ts);
+[`test/catalog.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/catalog.test.mjs), "answers 502 for an error of another
 service", "forwards only what is listed".
 
 ## No tener dependencias en tiempo de ejecución {#no-runtime-dependencies}
@@ -112,8 +113,8 @@ opcional.
 - Un cambio en los tipos de un framework no se ve al compilar el código. Una prueba aparte compila
   cada manejador con los tipos reales.
 
-**Evidencia.** [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/package.json);
-[`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs), "installs no dependency of its own",
+**Evidencia.** [`package.json`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/package.json);
+[`test/package.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs), "installs no dependency of its own",
 "accepts its handlers in the types of each framework".
 
 ## Comprobar todos los adaptadores con un solo contrato {#one-contract-for-every-adapter}
@@ -127,10 +128,10 @@ adaptador que no puede cumplir un caso tiene que declararlo, con el motivo.
 **Consecuencias.**
 
 - Un caso nuevo se comprueba en todos los adaptadores a la vez.
-- Una diferencia entre adaptadores queda escrita. En `3.0.3`, hapi declara dos casos que sustituye
+- Una diferencia entre adaptadores queda escrita. En `3.1.0`, hapi declara dos casos que sustituye
   antes de que el adaptador pueda actuar.
 - Lo que es particular de un framework sigue necesitando su propio fichero de pruebas.
 
-**Evidencia.** [`test/contract/cases.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/contract/cases.mjs),
-[`test/contract/run.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/contract/run.mjs),
-[`test/contract/hapi.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/contract/hapi.test.mjs).
+**Evidencia.** [`test/contract/cases.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/contract/cases.mjs),
+[`test/contract/run.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/contract/run.mjs),
+[`test/contract/hapi.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/contract/hapi.test.mjs).
