@@ -22,7 +22,7 @@ description: "Especificación de throwError: describir una petición fallida con
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de throwError, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de throwError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-throw-error-es.svg)
+![Diagrama de estados de throwError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-throw-error-es.svg){ width="491" height="754" }
 
 </div>
 

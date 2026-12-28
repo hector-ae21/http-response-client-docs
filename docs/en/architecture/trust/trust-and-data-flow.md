@@ -7,7 +7,7 @@ description: "The boundaries between the API caller, your service and the servic
 
 <div class="site-diagram" role="region" aria-label="Scrollable data-flow diagram" tabindex="0" markdown>
 
-![Data-flow diagram where the API caller and another service are outside the trusted area, which holds the library, your code and options and your log](../../../assets/diagrams/trust-and-data-flow.svg)
+![Data-flow diagram where the API caller and another service are outside the trusted area, which holds the library, your code and options and your log](../../../assets/diagrams/trust-and-data-flow.svg){ width="762" height="435" }
 
 </div>
 

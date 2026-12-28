@@ -22,7 +22,7 @@ description: "Specification of recoverError: turn a failed response back into th
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of recoverError" tabindex="0" markdown>
 
-![State diagram of recoverError(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-recover-error.svg)
+![State diagram of recoverError(): from the first turn to each result, with its 5 alternative flows](../../../../assets/diagrams/uc-recover-error.svg){ width="566" height="761" }
 
 </div>
 

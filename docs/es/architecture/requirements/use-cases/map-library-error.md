@@ -23,7 +23,7 @@ description: "Especificación de mapLibraryError: dar un estado a los errores de
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de mapLibraryError, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de mapLibraryError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-map-library-error-es.svg)
+![Diagrama de estados de mapLibraryError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-map-library-error-es.svg){ width="787" height="600" }
 
 </div>
 

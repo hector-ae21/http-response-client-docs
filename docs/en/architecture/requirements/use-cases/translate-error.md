@@ -23,7 +23,7 @@ description: "Specification of translateError: answer each error in a language t
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of translateError" tabindex="0" markdown>
 
-![State diagram of translateError(): from the first turn to each result, with its 4 alternative flows](../../../../assets/diagrams/uc-translate-error.svg)
+![State diagram of translateError(): from the first turn to each result, with its 4 alternative flows](../../../../assets/diagrams/uc-translate-error.svg){ width="477" height="831" }
 
 </div>
 

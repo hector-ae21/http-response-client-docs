@@ -20,7 +20,7 @@ Un rol no es una persona. En un equipo pequeño, una sola persona puede tenerlos
 
 <div class="site-diagram" role="region" aria-label="Diagrama de casos de uso UML desplazable" tabindex="0" markdown>
 
-![Diagrama de casos de uso en el que el desarrollador de la API llega a ocho casos de uso, el desarrollador del cliente recupera errores, y el consumidor de la API y el operador participan en la respuesta](../../../assets/diagrams/use-cases-es.svg)
+![Diagrama de casos de uso: ocho del desarrollador de la API, uno del desarrollador del cliente, y el consumidor y el operador en la respuesta](../../../assets/diagrams/use-cases-es.svg){ width="816" height="702" }
 
 </div>
 

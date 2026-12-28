@@ -11,7 +11,7 @@ El lado del cliente empieza con una respuesta que ya tienes. Nunca envía una pe
 
 <div class="site-diagram" role="region" aria-label="Diagrama de secuencia UML desplazable de la recuperación" tabindex="0" markdown>
 
-![Diagrama de secuencia en el que ensureOk devuelve sin leer una respuesta inferior a 400 y, desde 400, lee el cuerpo hasta un límite, lo interpreta, crea el error del estado, añade la respuesta y lo lanza](../../../assets/diagrams/client-recovery-es.svg)
+![Diagrama de secuencia: ensureOk devuelve sin leer una respuesta inferior a 400 y, desde 400, lee el cuerpo hasta un límite y lanza el error](../../../assets/diagrams/client-recovery-es.svg){ width="726" height="465" }
 
 </div>
 

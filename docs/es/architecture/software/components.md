@@ -10,7 +10,7 @@ un punto de entrada del paquete con el mismo nombre.
 
 <div class="site-diagram" role="region" aria-label="Diagrama de componentes UML desplazable" tabindex="0" markdown>
 
-![Diagrama de componentes en el que todos los adaptadores y herramientas dependen de core, algunos adaptadores comparten los componentes node y fetch, y testing usa client](../../../assets/diagrams/components-es.svg)
+![Diagrama de componentes: los adaptadores y herramientas dependen de core, algunos adaptadores comparten node y fetch, y testing usa client](../../../assets/diagrams/components-es.svg){ width="866" height="469" }
 
 </div>
 

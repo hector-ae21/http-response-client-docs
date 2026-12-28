@@ -22,7 +22,7 @@ description: "Specification of declareErrorCatalog: declare the errors of an app
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of declareErrorCatalog" tabindex="0" markdown>
 
-![State diagram of declareErrorCatalog(): from the first turn to each result, with its 3 alternative flows](../../../../assets/diagrams/uc-declare-error-catalog.svg)
+![State diagram of declareErrorCatalog(): from the first turn to each result, with its 3 alternative flows](../../../../assets/diagrams/uc-declare-error-catalog.svg){ width="498" height="584" }
 
 </div>
 

@@ -31,5 +31,6 @@ primera vez? Haz antes los [primeros pasos](../getting-started/index.md).
 | Registrar lo que falló y encontrar la petición que te reportan | [Registro de errores](logging.md) |
 | Llamar a otro servicio sin filtrar sus errores | [Reenvío entre servicios](forwarding.md) |
 | Comprobar que una ruta devuelve el error correcto | [Pruebas](testing.md) |
+| Averiguar por qué una respuesta no es la esperada | [Solución de problemas](troubleshooting.md) |
 
 Para ver cada opción con detalle, usa la [referencia](../reference/index.md).

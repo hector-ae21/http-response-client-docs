@@ -23,7 +23,7 @@ description: "Specification of mapLibraryError: give the errors of a database cl
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML state diagram of mapLibraryError" tabindex="0" markdown>
 
-![State diagram of mapLibraryError(): from the first turn to each result, with its 4 alternative flows](../../../../assets/diagrams/uc-map-library-error.svg)
+![State diagram of mapLibraryError(): from the first turn to each result, with its 4 alternative flows](../../../../assets/diagrams/uc-map-library-error.svg){ width="697" height="600" }
 
 </div>
 

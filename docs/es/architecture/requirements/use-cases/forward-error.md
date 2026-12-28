@@ -22,7 +22,7 @@ description: "Especificación de forwardError: pasar al consumidor propio un err
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de forwardError, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de forwardError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-forward-error-es.svg)
+![Diagrama de estados de forwardError(): del primer turno a cada resultado, con sus 4 flujos alternativos](../../../../assets/diagrams/uc-forward-error-es.svg){ width="562" height="599" }
 
 </div>
 

@@ -12,7 +12,7 @@ está en [Recuperación en el cliente](recovery-on-the-client.md).
 
 <div class="site-diagram" role="region" aria-label="Diagrama de secuencia UML desplazable de la respuesta" tabindex="0" markdown>
 
-![Diagrama de secuencia en el que una ruta lanza un valor, el adaptador se lo da a core, que llama a las opciones y devuelve un error preparado que el adaptador escribe](../../../assets/diagrams/server-response-es.svg)
+![Diagrama de secuencia: una ruta lanza un valor, el adaptador lo da a core y escribe el error preparado que recibe](../../../assets/diagrams/server-response-es.svg){ width="754" height="586" }
 
 </div>
 
@@ -35,7 +35,7 @@ Un 304 no tiene cuerpo, así que se salta el paso 6.
 
 <div class="site-diagram" role="region" aria-label="Diagrama de actividad UML desplazable de la decisión" tabindex="0" markdown>
 
-![Diagrama de actividad que primero encuentra el error de un valor lanzado, después lo sustituye por un 502 si viene de otro servicio y al final decide si se envía su mensaje](../../../assets/diagrams/exposure-decision-es.svg)
+![Diagrama de actividad: encuentra el error de un valor, lo sustituye por un 502 si viene de otro servicio y decide si se envía su mensaje](../../../assets/diagrams/exposure-decision-es.svg){ width="371" height="1022" }
 
 </div>
 

@@ -22,7 +22,7 @@ description: "Especificación de recoverError: convertir una respuesta fallida e
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML de recoverError, desplazable" tabindex="0" markdown>
 
-![Diagrama de estados de recoverError(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-recover-error-es.svg)
+![Diagrama de estados de recoverError(): del primer turno a cada resultado, con sus 5 flujos alternativos](../../../../assets/diagrams/uc-recover-error-es.svg){ width="613" height="763" }
 
 </div>
 

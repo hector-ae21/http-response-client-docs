@@ -42,7 +42,7 @@ TypeScript compila el mismo código dos veces:
 
 <div class="site-diagram" role="region" aria-label="Diagrama de componentes UML desplazable de la publicación" tabindex="0" markdown>
 
-![Diagrama de componentes desde una pull request, por sus comprobaciones y la compilación de main, hasta la publicación en npm y la etiqueta de Git, o hasta nada cuando la versión ya está en npm](../../../assets/diagrams/release-pipeline-es.svg)
+![Diagrama de componentes desde una pull request, por sus comprobaciones y la compilación de main, hasta npm y la etiqueta de Git](../../../assets/diagrams/release-pipeline-es.svg){ width="622" height="667" }
 
 </div>
 

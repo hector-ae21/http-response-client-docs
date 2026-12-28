@@ -31,5 +31,6 @@ Each guide solves one task, with a small example you can copy. New here? Do
 | Record what failed and find the request a user reports | [Logging](logging.md) |
 | Call another service without leaking its errors | [Forwarding between services](forwarding.md) |
 | Assert that a route returns the right error | [Testing](testing.md) |
+| Find out why an answer is not the one you expected | [Troubleshooting](troubleshooting.md) |
 
 For every option in detail, use the [reference](../reference/index.md).

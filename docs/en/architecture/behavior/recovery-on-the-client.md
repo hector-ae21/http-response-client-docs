@@ -11,7 +11,7 @@ The client side starts with a response that you already have. It never sends a r
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML sequence diagram of the recovery" tabindex="0" markdown>
 
-![Sequence diagram where ensureOk returns a response below 400 unread and, from 400, reads the body up to a limit, parses it, creates the error of the status, attaches the response and throws](../../../assets/diagrams/client-recovery.svg)
+![Sequence diagram: ensureOk returns a response below 400 unread and, from 400, reads the body up to a limit and throws the error](../../../assets/diagrams/client-recovery.svg){ width="690" height="465" }
 
 </div>
 

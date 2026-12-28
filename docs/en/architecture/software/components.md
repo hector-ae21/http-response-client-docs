@@ -10,7 +10,7 @@ are also an entry point of the package, with the same name.
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML component diagram" tabindex="0" markdown>
 
-![Component diagram where every adapter and every tool depends on core, some adapters share the node and fetch components, and testing uses client](../../../assets/diagrams/components.svg)
+![Component diagram where every adapter and every tool depends on core, some adapters share the node and fetch components, and testing uses client](../../../assets/diagrams/components.svg){ width="864" height="469" }
 
 </div>
 

@@ -7,7 +7,7 @@ description: "Las fronteras entre el consumidor de la API, tu servicio y los ser
 
 <div class="site-diagram" role="region" aria-label="Diagrama de flujo de datos desplazable" tabindex="0" markdown>
 
-![Diagrama de flujo de datos en el que el consumidor de la API y otro servicio están fuera de la zona de confianza, que contiene la biblioteca, tu código con tus opciones y tu registro](../../../assets/diagrams/trust-and-data-flow-es.svg)
+![Diagrama de flujo de datos con el consumidor y otro servicio fuera de la zona de confianza, que contiene la biblioteca, tu código y tu registro](../../../assets/diagrams/trust-and-data-flow-es.svg){ width="805" height="435" }
 
 </div>
 
