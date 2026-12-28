@@ -1,58 +1,103 @@
 @startuml domain-model-es
 !include _theme.iuml
-top to bottom direction
-hide methods
+hide empty members
 hide circle
+skinparam linetype polyline
+skinparam nodesep 70
+skinparam ranksep 80
+top to bottom direction
 
 class ErrorCatalog {
-  una entrada por código
-}
-class ErrorDefinition {
-  status
-  message
-  title, type, headers
-  params: comprobación
+  type
 }
 class ErrorFactory {
   code
   status
-  definition
+  is(error)
 }
+class ErrorDefinition {
+  status
+  message
+  title
+  type
+  headers
+  comprobación de params
+}
+
 class HttpError {
-  status, statusCode
-  message, code
-  details, params, extensions
-  type, title, instance
+  status
+  name
+  message
+  code
+  title
+  type
+  instance
   headers
   expose
+  details
+  params
+  extensions
   cause
 }
-class StatusError {
-  una clase por estado,\n  como NotFound
+class ProblemDocument {
+  type
+  title
+  status
+  detail
+  instance
+  code
+  details
+  params
+  requestId
 }
+
 class RemoteResponse {
-  status, url
-  headers, body
-  retryAfter, requestId
+  status
+  url
+  headers
+  body
+  retryAfter
+  requestId
 }
 class RenderedError {
   status
   headers
   body
 }
-class ProblemDocument {
-  type, title, status
-  detail, instance
-  code, requestId
-  details, params
-  otros miembros
+
+class ErrorHandlerOptions {
+  format
+  expose
+  map
+  translate
+  onError
+  requestId
+}
+class ValidationIssue {
+  detail
+  pointer
+  in
+}
+class Translation {
+  language
+  detail
+  title
+}
+class OpenApiResponse {
+  description
+  schema
+  examples
 }
 
-ErrorCatalog *-- "*" ErrorFactory
-ErrorFactory *-- ErrorDefinition
-ErrorFactory ..> HttpError : crea y\nreconoce
-StatusError -left-|> HttpError
-HttpError o-- "0..1" RemoteResponse : remote
-HttpError <-- RenderedError : error
-RenderedError ..> ProblemDocument : lleva, por defecto
+ErrorCatalog "1" *-right- "1..*" ErrorFactory : por código
+ErrorFactory "1" *-right- "1" ErrorDefinition : definida por
+ErrorFactory "1" -down- "0..*" HttpError : crea
+HttpError "0..1" *-down- "0..1" RemoteResponse : remote
+HttpError "1" -right- "0..1" ProblemDocument : parte pública
+HttpError "1" -down- "0..*" RenderedError : se responde como
+HttpError "1" *-down- "0..*" ValidationIssue : errors
+RenderedError "0..*" -down- "1" ErrorHandlerOptions : construido con
+RenderedError "0..*" -down- "0..1" Translation : textos
+ErrorDefinition "1..*" -down- "1" OpenApiResponse : documentada por estado
+
 @enduml
