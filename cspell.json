@@ -56,7 +56,9 @@
         "github",
         "Lánzalo",
         "redirecciones",
-        "redirección"
+        "redirección",
+        "Postcondición",
+        "Mantenibilidad"
       ]
     }
   ],
@@ -75,6 +77,9 @@
     "endwhile",
     "footbox",
     "iuml",
+    "linetype",
+    "nodesep",
+    "ranksep",
     "puml",
     "skinparam",
     "startuml",

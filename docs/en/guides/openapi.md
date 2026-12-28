@@ -70,7 +70,9 @@ one list for each operation.
 
 ## Watch out { #watch-out }
 
-- Without `params`, an example shows the default message of the status.
+- Without `params`, an example shows the default message of the status. So does one whose
+  message function fails or gives no text, as when the error is sent.
+- A 304 has no body, so its response has an empty `content` and no examples.
 - Examples are public, like the params themselves. Use invented values.
 - The examples use the `problem` format. They do not describe
   [other formats](formats.md).

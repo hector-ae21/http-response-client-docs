@@ -43,6 +43,10 @@ El error es una instancia de la clase del estado de la respuesta. El estado de l
 prevalece sobre el del cuerpo. El `expose` del error sigue la regla por defecto, y sus `headers`
 quedan vacías.
 
+Un estado superior a 599 no es válido y se trata como un error del servidor: el error es un
+`HttpError` oculto con estado 500, sin la clase de un estado, y `remote.status` conserva el
+valor recibido.
+
 ## La propiedad `remote` {#remote}
 
 El error conserva lo que respondió el otro servicio. `remote` no es enumerable.

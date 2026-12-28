@@ -70,7 +70,9 @@ una lista por operación.
 
 ## Ten cuidado { #watch-out }
 
-- Sin `params`, un ejemplo muestra el mensaje por defecto del estado.
+- Sin `params`, un ejemplo muestra el mensaje por defecto del estado. También si la función
+  del mensaje falla o no da un texto, igual que al enviar el error.
+- Un 304 no tiene cuerpo, así que su respuesta tiene un `content` vacío y ningún ejemplo.
 - Los ejemplos son públicos, como los propios params. Usa valores inventados.
 - Los ejemplos usan el formato `problem`. No describen
   [otros formatos](formats.md).

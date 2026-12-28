@@ -107,6 +107,19 @@ plugins:
             "Validation and OpenAPI": "Validación y OpenAPI"
             "Architecture": "Arquitectura"
             "Architecture overview": "Introducción a la arquitectura"
+            "Requirements": "Requisitos"
+            "Requirements overview": "Introducción a los requisitos"
+            "Glossary": "Glosario"
+            "Use-case specifications": "Especificaciones de casos de uso"
+            "Specification catalog": "Catálogo de especificaciones"
+            "Supplementary specification": "Especificación complementaria"
+            "Software structure": "Estructura del software"
+            "Use-case realizations": "Realizaciones de casos de uso"
+            "Behavior": "Comportamiento"
+            "Trust and delivery": "Confianza y entrega"
+            "Decisions and verification": "Decisiones y verificación"
+            "Traceability matrix": "Matriz de trazabilidad"
+            "Open questions": "Preguntas abiertas"
             "Vision and scope": "Visión y alcance"
             "Actors and use cases": "Actores y casos de uso"
             "Components": "Componentes"
@@ -240,16 +253,39 @@ nav:
       - Validation and OpenAPI: examples/validation-openapi.md
   - Architecture:
       - Architecture overview: architecture/index.md
-      - Vision and scope: architecture/vision-and-scope.md
-      - Actors and use cases: architecture/actors-and-use-cases.md
-      - Components: architecture/components.md
-      - Domain model: architecture/domain-model.md
-      - Life of an error: architecture/life-of-an-error.md
-      - Recovery on the client: architecture/recovery-on-the-client.md
-      - Trust and data flow: architecture/trust-and-data-flow.md
-      - Package and release: architecture/package-and-release.md
-      - Decisions: architecture/decisions.md
-      - Verification and limits: architecture/verification-and-limits.md
+      - Requirements:
+          - Requirements overview: architecture/requirements/index.md
+          - Vision and scope: architecture/requirements/vision.md
+          - Glossary: architecture/requirements/glossary.md
+          - Actors and use cases: architecture/requirements/actors-and-use-cases.md
+          - Use-case specifications:
+              - Specification catalog: architecture/requirements/use-cases/index.md
+              - UC-001 declareErrorCatalog(): architecture/requirements/use-cases/declare-error-catalog.md
+              - UC-002 throwError(): architecture/requirements/use-cases/throw-error.md
+              - UC-003 answerError(): architecture/requirements/use-cases/answer-error.md
+              - UC-004 mapLibraryError(): architecture/requirements/use-cases/map-library-error.md
+              - UC-005 translateError(): architecture/requirements/use-cases/translate-error.md
+              - UC-006 validateRequest(): architecture/requirements/use-cases/validate-request.md
+              - UC-007 forwardError(): architecture/requirements/use-cases/forward-error.md
+              - UC-008 recoverError(): architecture/requirements/use-cases/recover-error.md
+              - UC-009 describeErrorResponses(): architecture/requirements/use-cases/describe-error-responses.md
+              - UC-010 testErrorResponse(): architecture/requirements/use-cases/test-error-response.md
+          - Supplementary specification: architecture/requirements/supplementary-specification.md
+      - Software structure:
+          - Components: architecture/software/components.md
+          - Domain model: architecture/software/domain-model.md
+          - Use-case realizations: architecture/software/use-case-realizations.md
+      - Behavior:
+          - Life of an error: architecture/behavior/life-of-an-error.md
+          - Recovery on the client: architecture/behavior/recovery-on-the-client.md
+      - Trust and delivery:
+          - Trust and data flow: architecture/trust/trust-and-data-flow.md
+          - Package and release: architecture/delivery/package-and-release.md
+      - Decisions and verification:
+          - Decisions: architecture/decisions/index.md
+          - Traceability matrix: architecture/verification/traceability-matrix.md
+          - Verification and limits: architecture/verification/verification-and-limits.md
+          - Open questions: architecture/verification/open-questions.md
   - Security:
       - Security overview: security/index.md
   - Releases:
