@@ -73,13 +73,13 @@ vulnerability.
 
 ## Evidence { #evidence }
 
-- Code: [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts),
-  [`src/core/headers.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/headers.ts),
-  [`src/core/inspect.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/inspect.ts),
-  [`src/core/forward.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/forward.ts)
-- [`test/contract/cases.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/contract/cases.mjs): "does not trust a JSON value that
+- Code: [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts),
+  [`src/core/headers.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/headers.ts),
+  [`src/core/inspect.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/inspect.ts),
+  [`src/core/forward.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/forward.ts)
+- [`test/contract/cases.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/contract/cases.mjs): "does not trust a JSON value that
   looks like…", run in every adapter
-- [`test/end-to-end.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/end-to-end.test.mjs): "answers 502 for the error of
+- [`test/end-to-end.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/end-to-end.test.mjs): "answers 502 for the error of
   another service and leaks nothing of it"
-- [`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs): "drops unsafe headers and encodes the
+- [`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs): "drops unsafe headers and encodes the
   location"

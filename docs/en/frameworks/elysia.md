@@ -87,6 +87,9 @@ Errors thrown in `async` handlers reach the hook.
 | `PARSE`, `INVALID_COOKIE_SIGNATURE`, `NOT_FOUND` | 400, 400 and 404 |
 | `throw status(code, response)`, from 300 up | Same status; a text is the message, an object goes to `details` |
 
+`validate` of `/validation` uses `VALIDATION_FAILED` instead. To translate both, give a text
+to each code.
+
 A thrown `Response`, and a thrown `status` below 300, are left to Elysia. The same application
 answers `POST /users` with a wrong `age`:
 

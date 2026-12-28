@@ -26,17 +26,17 @@ one. Nothing is stored, and an error does not change after its creation.
 
 | Concept | Meaning | Defined in |
 | --- | --- | --- |
-| `HttpError` | Error that describes an HTTP response | [`src/core/http-error.ts:48`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/http-error.ts#L48) |
-| `ProblemDocument` | Public JSON of an error, as in RFC 9457 | [`src/types/errors.ts:49`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/errors.ts#L49) |
-| `ErrorCatalog` | Errors that an application declares once | [`src/types/catalog.ts:100`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/catalog.ts#L100) |
-| `ErrorDefinition` | Status, message and optional members of one code | [`src/types/catalog.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/catalog.ts#L5) |
-| `ErrorFactory` | Function that creates and recognises the errors of one code | [`src/types/catalog.ts:77`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/catalog.ts#L77) |
-| `RemoteResponse` | What another service answered, kept by an error read from it | [`src/types/client.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4) |
-| `RenderedError` | Status, headers and body, ready to be written | [`src/types/handler.ts:80`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/handler.ts#L80) |
-| `ErrorHandlerOptions` | What an application decides about its error responses | [`src/types/handler.ts:58`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/handler.ts#L58) |
-| `Translation` | Texts of an error in one language | [`src/types/i18n.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/i18n.ts#L5) |
-| `ValidationIssue` | One problem found in the data of a request | [`src/types/validation.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/validation.ts#L4) |
-| `OpenApiResponse` | Documentation of the errors of one status | [`src/types/openapi.ts:34`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/openapi.ts#L34) |
+| `HttpError` | Error that describes an HTTP response | [`src/core/http-error.ts:48`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/http-error.ts#L48) |
+| `ProblemDocument` | Public JSON of an error, as in RFC 9457 | [`src/types/errors.ts:49`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/errors.ts#L49) |
+| `ErrorCatalog` | Errors that an application declares once | [`src/types/catalog.ts:100`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/catalog.ts#L100) |
+| `ErrorDefinition` | Status, message and optional members of one code | [`src/types/catalog.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/catalog.ts#L5) |
+| `ErrorFactory` | Function that creates and recognises the errors of one code | [`src/types/catalog.ts:77`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/catalog.ts#L77) |
+| `RemoteResponse` | What another service answered, kept by an error read from it | [`src/types/client.ts:8`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/client.ts#L8) |
+| `RenderedError` | Status, headers and body, ready to be written | [`src/types/handler.ts:84`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/handler.ts#L84) |
+| `ErrorHandlerOptions` | What an application decides about its error responses | [`src/types/handler.ts:58`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/handler.ts#L58) |
+| `Translation` | Texts of an error in one language | [`src/types/i18n.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/i18n.ts#L5) |
+| `ValidationIssue` | One problem found in the data of a request | [`src/types/validation.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/validation.ts#L4) |
+| `OpenApiResponse` | Documentation of the errors of one status | [`src/types/openapi.ts:34`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/openapi.ts#L34) |
 
 The [business rules](../requirements/supplementary-specification.md#business-rules) say what always holds for them.
 

@@ -25,17 +25,17 @@ guarda nada, y un error no cambia después de crearse.
 
 | Concepto | Significado | Definido en |
 | --- | --- | --- |
-| `HttpError` | Error que describe una respuesta HTTP | [`src/core/http-error.ts:48`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/http-error.ts#L48) |
-| `ProblemDocument` | JSON público de un error, según la RFC 9457 | [`src/types/errors.ts:49`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/errors.ts#L49) |
-| `ErrorCatalog` | Errores que una aplicación declara una sola vez | [`src/types/catalog.ts:100`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/catalog.ts#L100) |
-| `ErrorDefinition` | Estado, mensaje y miembros opcionales de un código | [`src/types/catalog.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/catalog.ts#L5) |
-| `ErrorFactory` | Función que crea y reconoce los errores de un código | [`src/types/catalog.ts:77`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/catalog.ts#L77) |
-| `RemoteResponse` | Lo que respondió otro servicio, guardado por un error leído de ello | [`src/types/client.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4) |
-| `RenderedError` | Estado, cabeceras y cuerpo, listos para escribirse | [`src/types/handler.ts:80`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/handler.ts#L80) |
-| `ErrorHandlerOptions` | Lo que decide una aplicación sobre sus respuestas de error | [`src/types/handler.ts:58`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/handler.ts#L58) |
-| `Translation` | Textos de un error en un idioma | [`src/types/i18n.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/i18n.ts#L5) |
-| `ValidationIssue` | Un problema encontrado en los datos de una petición | [`src/types/validation.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/validation.ts#L4) |
-| `OpenApiResponse` | Documentación de los errores de un estado | [`src/types/openapi.ts:34`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/openapi.ts#L34) |
+| `HttpError` | Error que describe una respuesta HTTP | [`src/core/http-error.ts:48`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/http-error.ts#L48) |
+| `ProblemDocument` | JSON público de un error, según la RFC 9457 | [`src/types/errors.ts:49`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/errors.ts#L49) |
+| `ErrorCatalog` | Errores que una aplicación declara una sola vez | [`src/types/catalog.ts:100`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/catalog.ts#L100) |
+| `ErrorDefinition` | Estado, mensaje y miembros opcionales de un código | [`src/types/catalog.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/catalog.ts#L5) |
+| `ErrorFactory` | Función que crea y reconoce los errores de un código | [`src/types/catalog.ts:77`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/catalog.ts#L77) |
+| `RemoteResponse` | Lo que respondió otro servicio, guardado por un error leído de ello | [`src/types/client.ts:8`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/client.ts#L8) |
+| `RenderedError` | Estado, cabeceras y cuerpo, listos para escribirse | [`src/types/handler.ts:84`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/handler.ts#L84) |
+| `ErrorHandlerOptions` | Lo que decide una aplicación sobre sus respuestas de error | [`src/types/handler.ts:58`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/handler.ts#L58) |
+| `Translation` | Textos de un error en un idioma | [`src/types/i18n.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/i18n.ts#L5) |
+| `ValidationIssue` | Un problema encontrado en los datos de una petición | [`src/types/validation.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/validation.ts#L4) |
+| `OpenApiResponse` | Documentación de los errores de un estado | [`src/types/openapi.ts:34`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/openapi.ts#L34) |
 
 Las [reglas de negocio](../requirements/supplementary-specification.md#business-rules) dicen lo que se cumple siempre en ellos.
 

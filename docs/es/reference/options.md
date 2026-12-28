@@ -122,7 +122,8 @@ clásico, `detail` sustituye a `message`. Consulta las [traducciones](../guides/
 ### `onError` {#on-error}
 
 Recibe el valor original y `{ error, request, requestId }`. La respuesta no lo espera, y sus
-fallos se ignoran.
+fallos se ignoran. Los valores no se limpian: consulta los
+[datos privados](../guides/logging.md#private-data).
 
 ### `requestId` {#request-id}
 

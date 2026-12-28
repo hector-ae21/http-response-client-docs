@@ -75,7 +75,7 @@ list, and leaves out items that are not well formed.
 | Option | Effect |
 | --- | --- |
 | `status` | `422` (default) or `400`. |
-| `code` | Application code. `VALIDATION_FAILED` by default. |
+| `code` | Application code. `VALIDATION_FAILED` by default. The [Elysia adapter](../frameworks/elysia.md) sends `VALIDATION`. |
 | `in` | Part of the request, added to each item, such as `body` or `query`. |
 | `maxIssues` | Largest number of items listed. 100 by default. |
 

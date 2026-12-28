@@ -59,11 +59,6 @@ La línea gruesa es el flujo principal. Una línea discontinua acaba en un fallo
 | [RN-013](../supplementary-specification.md#business-rules) | El cliente lee un cuerpo hasta un límite, 1 MiB por defecto. |
 | [RN-016](../supplementary-specification.md#business-rules) | El cliente descarta los nombres que podrían alterar un prototipo y todo lo que esté anidado a más de 64 niveles. |
 
-## Preguntas abiertas { #open-questions }
-
-- [Q-007](../../verification/open-questions.md#open): `onError` recibe el valor original, y `remote` conserva la dirección, las cabeceras y el cuerpo de otro servicio ([`src/types/client.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4)). Pueden contener datos personales o credenciales, y nada los elimina. ¿Quién es responsable de limpiarlos antes de registrarlos?
-- [Q-010](../../verification/open-questions.md#open): Los nombres reservados por un documento de problema están escritos dos veces ([`src/core/problem.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts#L5) y [`src/client/parse.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/parse.ts#L4)). ¿Deberían compartir una lista el servidor y el cliente?
-
 ## Referencias { #references }
 
 - [Recuperación en el cliente](../../behavior/recovery-on-the-client.md)

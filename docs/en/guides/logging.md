@@ -41,6 +41,63 @@ export const logging = (logger: Logger = consoleLogger): ErrorHandlerOptions<Req
 });
 ```
 
+It logs the original value as it is. Read the next section before you use it in
+production.
+
+## Keep private data out of the logs { #private-data }
+
+`original` can hold personal data or credentials. An error read from another
+service keeps its address, headers and body in `remote`, and takes its message
+and details from that body. The library removes none of this: cleaning what you
+log is up to your application.
+
+This `onError` leaves out headers and body. It writes only the fields that it
+lists, so a new one is never logged by accident.
+
+```ts title="redact.ts"
+import { isHttpError, type ErrorHandlerOptions } from 'http-response-client';
+
+export const redacted: ErrorHandlerOptions = {
+  onError: (original, { error, requestId }) => {
+    const remote = isHttpError(original) ? original.remote : undefined;
+    const record = {
+      requestId,
+      status: error.status,
+      thrown: original instanceof Error ? original.constructor.name : typeof original,
+      upstream: remote && { status: remote.status, requestId: remote.requestId },
+    };
+    console.log(JSON.stringify(record));
+  },
+};
+```
+
+<!-- run -->
+
+```ts title="upstream.ts"
+import assert from 'node:assert/strict';
+import { ensureOk } from 'http-response-client/client';
+import { withErrors } from 'http-response-client/fetch';
+import { redacted } from './redact.js';
+
+const otherService = async () =>
+  new Response(JSON.stringify({ detail: 'The token of ada@example.com expired' }), {
+    status: 401,
+    headers: { 'content-type': 'application/problem+json', 'set-cookie': 'session=abc123' },
+  });
+
+const handler = withErrors(async (_request: Request) => ensureOk(await otherService()), redacted);
+const response = await handler(new Request('http://localhost/accounts/42'));
+
+assert.equal(response.status, 502);
+```
+
+```json
+{"status":502,"thrown":"Unauthorized","upstream":{"status":401}}
+```
+
+Add a field only after you check what it can hold. The same applies to what you
+send to an error tracker.
+
 ## Find the request { #request-id }
 
 The value of `requestId` is sent in the problem document, also for hidden errors.

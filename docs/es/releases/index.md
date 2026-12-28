@@ -9,6 +9,7 @@ Esta documentación cubre http-response-client 3.x.
 
 | Versión | Fecha | Qué aporta |
 | --- | --- | --- |
+| 3.1.0 | 2026-12-28 | `LibraryErrorCode` incluye `VALIDATION`, el código de una validación fallida de Elysia. Un ejemplo nuevo registra errores sin las cabeceras ni el cuerpo de otro servicio. |
 | 3.0.3 | 2026-12-28 | `errorResponses` documenta un 304 sin contenido y usa el mensaje por defecto del estado cuando falla la función de un mensaje. |
 | 3.0.2 | 2026-12-27 | Los enlaces del README llevan a este sitio. |
 | 3.0.1 | 2026-12-27 | `schemaErrors` lee los errores de ArkType 3. Un `Error` pasado como params de un error del catálogo es su `cause`. |

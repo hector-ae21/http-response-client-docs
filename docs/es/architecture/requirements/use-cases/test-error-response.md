@@ -57,10 +57,6 @@ La línea gruesa es el flujo principal. Una línea discontinua acaba en un fallo
 | [RN-011](../supplementary-specification.md#business-rules) | Una factoría fija el código y el estado de sus errores, y reconoce un error por su código, su estado y sus params. |
 | [RN-012](../supplementary-specification.md#business-rules) | El cliente toma el estado de la respuesta, nunca de su cuerpo. |
 
-## Preguntas abiertas { #open-questions }
-
-- [Q-006](../../verification/open-questions.md#open): El flujo A4 de testErrorResponse no tiene ninguna prueba. ¿Debería tenerla?
-
 ## Referencias { #references }
 
 - [Pruebas](../../../guides/testing.md)

@@ -75,23 +75,18 @@ Cada adaptador convierte los errores de su framework, construye la respuesta con
 
 | Framework | Funciones públicas | Conversión propia | Código |
 | --- | --- | --- | --- |
-| Express | `errorHandler`, `notFoundHandler` | Ninguna | [`src/express/index.ts:22`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/express/index.ts#L22) |
-| Fastify | `errorHandler`, `notFoundHandler` | Validación de esquemas, errores con código, JSON mal formado | [`src/fastify/convert.ts:29`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/fastify/convert.ts#L29) |
-| NestJS | `HttpErrorFilter`, `HttpErrorsModule` | `HttpException`; sobre Fastify, también sus errores | [`src/nest/filter.ts:69`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/nest/filter.ts#L69) |
-| Hono | `errorHandler`, `notFoundHandler` | `HTTPException` | [`src/hono/index.ts:60`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/hono/index.ts#L60) |
-| Fetch y Next.js | `withErrors`, `errorResponse` | Ninguna | [`src/fetch/index.ts:29`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/fetch/index.ts#L29) |
-| Node.js | `withErrors`, `sendError` | Ninguna | [`src/node/index.ts:18`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/node/index.ts#L18) |
-| Koa | `errorHandler`, `notFoundHandler` | Ninguna | [`src/koa/index.ts:48`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/koa/index.ts#L48) |
-| hapi | `errorHandler`, `httpErrors` | Validaciones fallidas | [`src/hapi/index.ts:116`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/hapi/index.ts#L116) |
-| h3 | `errorHandler`, `withErrors` | `H3Error` y `HTTPError` | [`src/h3/index.ts:109`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/h3/index.ts#L109) |
-| Elysia | `errorHandler` | Validación, análisis del cuerpo, cookies, rutas desconocidas, estado lanzado | [`src/elysia/index.ts:131`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/elysia/index.ts#L131) |
-| SvelteKit | `withErrors` | La función `error` | [`src/sveltekit/index.ts:62`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/sveltekit/index.ts#L62) |
-| AWS Lambda | `withErrors` | Ninguna; el resultado toma la estructura del evento | [`src/lambda/index.ts:63`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/lambda/index.ts#L63) |
-
-## Preguntas abiertas { #open-questions }
-
-- [Q-007](../../verification/open-questions.md#open): `onError` recibe el valor original, y `remote` conserva la dirección, las cabeceras y el cuerpo de otro servicio ([`src/types/client.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4)). Pueden contener datos personales o credenciales, y nada los elimina. ¿Quién es responsable de limpiarlos antes de registrarlos?
-- [Q-010](../../verification/open-questions.md#open): Los nombres reservados por un documento de problema están escritos dos veces ([`src/core/problem.ts:5`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts#L5) y [`src/client/parse.ts:4`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/parse.ts#L4)). ¿Deberían compartir una lista el servidor y el cliente?
+| Express | `errorHandler`, `notFoundHandler` | Ninguna | [`src/express/index.ts:22`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/express/index.ts#L22) |
+| Fastify | `errorHandler`, `notFoundHandler` | Validación de esquemas, errores con código, JSON mal formado | [`src/fastify/convert.ts:29`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/fastify/convert.ts#L29) |
+| NestJS | `HttpErrorFilter`, `HttpErrorsModule` | `HttpException`; sobre Fastify, también sus errores | [`src/nest/filter.ts:69`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/nest/filter.ts#L69) |
+| Hono | `errorHandler`, `notFoundHandler` | `HTTPException` | [`src/hono/index.ts:60`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/hono/index.ts#L60) |
+| Fetch y Next.js | `withErrors`, `errorResponse` | Ninguna | [`src/fetch/index.ts:29`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/fetch/index.ts#L29) |
+| Node.js | `withErrors`, `sendError` | Ninguna | [`src/node/index.ts:18`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/node/index.ts#L18) |
+| Koa | `errorHandler`, `notFoundHandler` | Ninguna | [`src/koa/index.ts:48`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/koa/index.ts#L48) |
+| hapi | `errorHandler`, `httpErrors` | Validaciones fallidas | [`src/hapi/index.ts:116`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/hapi/index.ts#L116) |
+| h3 | `errorHandler`, `withErrors` | `H3Error` y `HTTPError` | [`src/h3/index.ts:109`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/h3/index.ts#L109) |
+| Elysia | `errorHandler` | Validación, análisis del cuerpo, cookies, rutas desconocidas, estado lanzado | [`src/elysia/index.ts:131`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/elysia/index.ts#L131) |
+| SvelteKit | `withErrors` | La función `error` | [`src/sveltekit/index.ts:62`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/sveltekit/index.ts#L62) |
+| AWS Lambda | `withErrors` | Ninguna; el resultado toma la estructura del evento | [`src/lambda/index.ts:63`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/lambda/index.ts#L63) |
 
 ## Referencias { #references }
 

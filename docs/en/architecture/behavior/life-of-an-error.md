@@ -126,13 +126,13 @@ The status and the headers cannot change once they are sent.
 
 ## Evidence { #evidence }
 
-- Code: [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts),
-  [`src/core/to-http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/to-http-error.ts),
-  [`src/core/headers.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/headers.ts),
-  [`src/node/write.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/node/write.ts)
-- [`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs): "never leaks the internals of unknown and
+- Code: [`src/core/render.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts),
+  [`src/core/to-http-error.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/to-http-error.ts),
+  [`src/core/headers.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/headers.ts),
+  [`src/node/write.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/node/write.ts)
+- [`test/core.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs): "never leaks the internals of unknown and
   server errors", "never throws while rendering"
-- [`test/catalog.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/catalog.test.mjs): "exposes the errors whatever their
+- [`test/catalog.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/catalog.test.mjs): "exposes the errors whatever their
   status"
-- [`test/node.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/node.test.mjs): "destroys the connection when the response
+- [`test/node.test.mjs`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/node.test.mjs): "destroys the connection when the response
   has started"

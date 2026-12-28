@@ -41,6 +41,63 @@ export const logging = (logger: Logger = consoleLogger): ErrorHandlerOptions<Req
 });
 ```
 
+Registra el valor original tal como es. Lee la sección siguiente antes de usarlo
+en producción.
+
+## Deja los datos privados fuera de los registros { #private-data }
+
+`original` puede contener datos personales o credenciales. Un error leído de otro
+servicio conserva su dirección, cabeceras y cuerpo en `remote`, y toma de ese
+cuerpo su mensaje y sus detalles. La librería no elimina nada de esto: limpiar lo
+que registras le corresponde a tu aplicación.
+
+Este `onError` deja fuera las cabeceras y el cuerpo. Escribe solo los campos que
+enumera, así que uno nuevo nunca se registra por accidente.
+
+```ts title="redact.ts"
+import { isHttpError, type ErrorHandlerOptions } from 'http-response-client';
+
+export const redacted: ErrorHandlerOptions = {
+  onError: (original, { error, requestId }) => {
+    const remote = isHttpError(original) ? original.remote : undefined;
+    const record = {
+      requestId,
+      status: error.status,
+      thrown: original instanceof Error ? original.constructor.name : typeof original,
+      upstream: remote && { status: remote.status, requestId: remote.requestId },
+    };
+    console.log(JSON.stringify(record));
+  },
+};
+```
+
+<!-- run -->
+
+```ts title="upstream.ts"
+import assert from 'node:assert/strict';
+import { ensureOk } from 'http-response-client/client';
+import { withErrors } from 'http-response-client/fetch';
+import { redacted } from './redact.js';
+
+const otherService = async () =>
+  new Response(JSON.stringify({ detail: 'The token of ada@example.com expired' }), {
+    status: 401,
+    headers: { 'content-type': 'application/problem+json', 'set-cookie': 'session=abc123' },
+  });
+
+const handler = withErrors(async (_request: Request) => ensureOk(await otherService()), redacted);
+const response = await handler(new Request('http://localhost/accounts/42'));
+
+assert.equal(response.status, 502);
+```
+
+```json
+{"status":502,"thrown":"Unauthorized","upstream":{"status":401}}
+```
+
+Añade un campo solo después de comprobar qué puede contener. Lo mismo vale para lo
+que envías a una herramienta de seguimiento de errores.
+
 ## Encuentra la petición { #request-id }
 
 El valor de `requestId` se envía en el documento de problema, también en los
