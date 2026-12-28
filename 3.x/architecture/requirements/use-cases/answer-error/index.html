@@ -2548,17 +2548,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#open-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Open questions
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3732,17 +3721,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#open-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Open questions
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3998,81 +3976,76 @@
 <td>Express</td>
 <td><code>errorHandler</code>, <code>notFoundHandler</code></td>
 <td>None</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/express/index.ts#L22"><code>src/express/index.ts:22</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/express/index.ts#L22"><code>src/express/index.ts:22</code></a></td>
 </tr>
 <tr>
 <td>Fastify</td>
 <td><code>errorHandler</code>, <code>notFoundHandler</code></td>
 <td>Schema validation, coded errors, malformed JSON</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/fastify/convert.ts#L29"><code>src/fastify/convert.ts:29</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/fastify/convert.ts#L29"><code>src/fastify/convert.ts:29</code></a></td>
 </tr>
 <tr>
 <td>NestJS</td>
 <td><code>HttpErrorFilter</code>, <code>HttpErrorsModule</code></td>
 <td><code>HttpException</code>; on Fastify, also its errors</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/nest/filter.ts#L69"><code>src/nest/filter.ts:69</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/nest/filter.ts#L69"><code>src/nest/filter.ts:69</code></a></td>
 </tr>
 <tr>
 <td>Hono</td>
 <td><code>errorHandler</code>, <code>notFoundHandler</code></td>
 <td><code>HTTPException</code></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/hono/index.ts#L60"><code>src/hono/index.ts:60</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/hono/index.ts#L60"><code>src/hono/index.ts:60</code></a></td>
 </tr>
 <tr>
 <td>Fetch and Next.js</td>
 <td><code>withErrors</code>, <code>errorResponse</code></td>
 <td>None</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/fetch/index.ts#L29"><code>src/fetch/index.ts:29</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/fetch/index.ts#L29"><code>src/fetch/index.ts:29</code></a></td>
 </tr>
 <tr>
 <td>Node.js</td>
 <td><code>withErrors</code>, <code>sendError</code></td>
 <td>None</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/node/index.ts#L18"><code>src/node/index.ts:18</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/node/index.ts#L18"><code>src/node/index.ts:18</code></a></td>
 </tr>
 <tr>
 <td>Koa</td>
 <td><code>errorHandler</code>, <code>notFoundHandler</code></td>
 <td>None</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/koa/index.ts#L48"><code>src/koa/index.ts:48</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/koa/index.ts#L48"><code>src/koa/index.ts:48</code></a></td>
 </tr>
 <tr>
 <td>hapi</td>
 <td><code>errorHandler</code>, <code>httpErrors</code></td>
 <td>Failed validations</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/hapi/index.ts#L116"><code>src/hapi/index.ts:116</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/hapi/index.ts#L116"><code>src/hapi/index.ts:116</code></a></td>
 </tr>
 <tr>
 <td>h3</td>
 <td><code>errorHandler</code>, <code>withErrors</code></td>
 <td><code>H3Error</code> and <code>HTTPError</code></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/h3/index.ts#L109"><code>src/h3/index.ts:109</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/h3/index.ts#L109"><code>src/h3/index.ts:109</code></a></td>
 </tr>
 <tr>
 <td>Elysia</td>
 <td><code>errorHandler</code></td>
 <td>Validation, parsing, cookies, unknown routes, thrown status</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/elysia/index.ts#L131"><code>src/elysia/index.ts:131</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/elysia/index.ts#L131"><code>src/elysia/index.ts:131</code></a></td>
 </tr>
 <tr>
 <td>SvelteKit</td>
 <td><code>withErrors</code></td>
 <td>The <code>error</code> function</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/sveltekit/index.ts#L62"><code>src/sveltekit/index.ts:62</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/sveltekit/index.ts#L62"><code>src/sveltekit/index.ts:62</code></a></td>
 </tr>
 <tr>
 <td>AWS Lambda</td>
 <td><code>withErrors</code></td>
 <td>None; the result takes the shape of the event</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/lambda/index.ts#L63"><code>src/lambda/index.ts:63</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/lambda/index.ts#L63"><code>src/lambda/index.ts:63</code></a></td>
 </tr>
 </tbody>
 </table>
-<h2 id="open-questions">Open questions<a class="headerlink" href="#open-questions" title="Permanent link">&para;</a></h2>
-<ul>
-<li><a href="../../../verification/open-questions/#open">Q-007</a>: <code>onError</code> receives the original value, and <code>remote</code> keeps the address, headers and body of another service (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4"><code>src/types/client.ts:4</code></a>). They can hold personal data or credentials, and nothing removes them. Who is responsible for cleaning them before they are logged?</li>
-<li><a href="../../../verification/open-questions/#open">Q-010</a>: The names reserved by a problem document are written twice (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts#L5"><code>src/core/problem.ts:5</code></a> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/parse.ts#L4"><code>src/client/parse.ts:4</code></a>). Should the server and the client share one list?</li>
-</ul>
 <h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../../../behavior/life-of-an-error/">Life of an error</a></li>
@@ -4098,6 +4071,23 @@
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Previous and next page">
+    
+      <a href="../throw-error/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Previous</span>
+        <span class="site-pager__title">UC-002 throwError()</span>
+      </a>
+    
+    
+      <a href="../map-library-error/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Next</span>
+        <span class="site-pager__title">UC-004 mapLibraryError()</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -4120,22 +4110,6 @@
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Footer">
-      
-        <a href="../throw-error/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Previous</span>
-          <span class="site-pager__title">UC-002 throwError()</span>
-        </a>
-      
-      
-        <a href="../map-library-error/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Next</span>
-          <span class="site-pager__title">UC-004 mapLibraryError()</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">

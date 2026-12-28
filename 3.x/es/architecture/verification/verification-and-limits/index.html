@@ -3709,7 +3709,7 @@
 
 
 <h1 id="verificacion-y-limites">Verificación y límites<a class="headerlink" href="#verificacion-y-limites" title="Permanent link">&para;</a></h1>
-<p>Las pruebas están en <a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/test"><code>test</code></a>. Usan el ejecutor de pruebas de Node.js y se ejecutan contra
+<p>Las pruebas están en <a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/test"><code>test</code></a>. Usan el ejecutor de pruebas de Node.js y se ejecutan contra
 el paquete compilado, no contra el código fuente.</p>
 <h2 id="what-each-group-covers">Qué cubre cada grupo<a class="headerlink" href="#what-each-group-covers" title="Permanent link">&para;</a></h2>
 <table>
@@ -3721,40 +3721,40 @@ el paquete compilado, no contra el código fuente.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs">Núcleo</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/errors.test.mjs">errores</a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/catalog.test.mjs">catálogo</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs">Núcleo</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/errors.test.mjs">errores</a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/catalog.test.mjs">catálogo</a></td>
 <td>Clases, opciones, conversión, reglas de exposición, formatos y cabeceras</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/client.test.mjs">Cliente</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/client.test.mjs">Cliente</a></td>
 <td>Cuerpos que se entienden, límites y cuerpos hostiles</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/test/contract">Contrato</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/test/contract">Contrato</a></td>
 <td>Los mismos casos en todos los adaptadores, por HTTP</td>
 </tr>
 <tr>
-<td>Un fichero por cada adaptador, como <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/express.test.mjs">Express</a></td>
+<td>Un fichero por cada adaptador, como <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/express.test.mjs">Express</a></td>
 <td>Lo que es particular de ese framework</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/validation.test.mjs">Validación</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/prisma.test.mjs">Prisma</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/i18n.test.mjs">traducciones</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/openapi.test.mjs">OpenAPI</a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/testing.test.mjs">pruebas</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/validation.test.mjs">Validación</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/prisma.test.mjs">Prisma</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/i18n.test.mjs">traducciones</a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/openapi.test.mjs">OpenAPI</a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/testing.test.mjs">pruebas</a></td>
 <td>Cada herramienta</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/end-to-end.test.mjs">De extremo a extremo</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/end-to-end.test.mjs">De extremo a extremo</a></td>
 <td>Dos servicios y un cliente, con fetch y axios</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs">Paquete</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs">Paquete</a></td>
 <td>Instala el fichero empaquetado y comprueba <code>import</code>, <code>require</code>, las exportaciones y los tipos</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/bundle.test.mjs">Empaquetado para navegador</a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/bundle.test.mjs">Empaquetado para navegador</a></td>
 <td>La raíz y <code>/client</code> se pueden empaquetar para un navegador sin ningún otro paquete</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/examples.test.mjs">Ejemplos</a></td>
-<td>Los programas de la carpeta <a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/examples"><code>examples</code></a> funcionan</td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/examples.test.mjs">Ejemplos</a></td>
+<td>Los programas de la carpeta <a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/examples"><code>examples</code></a> funcionan</td>
 </tr>
 </tbody>
 </table>
@@ -3771,8 +3771,8 @@ contexto global de JavaScript. Un adaptador que construye una respuesta nueva, c
 tiene cabeceras previas que comprobar.</p>
 <h2 id="other-versions">Otras versiones<a class="headerlink" href="#other-versions" title="Permanent link">&para;</a></h2>
 <p>Las pruebas principales usan las versiones de las dependencias de desarrollo. Una segunda batería,
-<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/compat/run.mjs"><code>npm run test:compat</code></a>, empaqueta el paquete, lo instala en una carpeta
-temporal con <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/compat/versions.json">versiones exactas</a> de los demás y ejecuta allí las
+<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/compat/run.mjs"><code>npm run test:compat</code></a>, empaqueta el paquete, lo instala en una carpeta
+temporal con <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/compat/versions.json">versiones exactas</a> de los demás y ejecuta allí las
 mismas pruebas:</p>
 <table>
 <thead>
@@ -3833,7 +3833,7 @@ mismas pruebas:</p>
 </tr>
 <tr>
 <td>La velocidad</td>
-<td>Una prueba limita el tiempo de un <code>Accept-Language</code> hostil. No hay pruebas de rendimiento</td>
+<td>Una prueba limita el tiempo de un <code>Accept-Language</code> hostil. <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/scripts/benchmark.mjs"><code>scripts/benchmark.mjs</code></a> mide cuánto tarda preparar y leer un error; ninguna prueba fija un límite</td>
 </tr>
 </tbody>
 </table>
@@ -3873,6 +3873,23 @@ mismas pruebas:</p>
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Página anterior y siguiente">
+    
+      <a href="../traceability-matrix/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Anterior</span>
+        <span class="site-pager__title">Matriz de trazabilidad</span>
+      </a>
+    
+    
+      <a href="../open-questions/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Siguiente</span>
+        <span class="site-pager__title">Preguntas abiertas</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -3895,22 +3912,6 @@ mismas pruebas:</p>
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Pie">
-      
-        <a href="../traceability-matrix/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Anterior</span>
-          <span class="site-pager__title">Matriz de trazabilidad</span>
-        </a>
-      
-      
-        <a href="../open-questions/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Siguiente</span>
-          <span class="site-pager__title">Preguntas abiertas</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">

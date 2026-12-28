@@ -8,7 +8,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Lo que el código de http-response-client no responde, y lo que resolvió la versión 3.0.3.">
+        <meta name="description" content="Lo que el código de http-response-client no responde, y lo que resolvieron las versiones 3.0.3 y 3.1.0.">
       
       
         <meta name="author" content="Hector Arrechea">
@@ -3316,6 +3316,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#resolved-3-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resueltas en 3.1.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resolved" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3609,6 +3620,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#resolved-3-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resueltas en 3.1.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resolved" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3655,34 +3677,46 @@
 </thead>
 <tbody>
 <tr>
-<td>Q-003</td>
-<td>Una validación fallida tiene el código <code>VALIDATION</code> en Elysia (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/elysia/index.ts#L77"><code>src/elysia/index.ts:77</code></a>) y <code>VALIDATION_FAILED</code> en <code>validate</code> (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/validation/error.ts#L36"><code>src/validation/error.ts:36</code></a>). <code>LibraryErrorCode</code> solo incluye el segundo (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/i18n.ts#L35"><code>src/types/i18n.ts:35</code></a>), así que unos textos tipados con un catálogo no pueden contener el primero. ¿Deberían ser un solo código?</td>
-<td>translateError, validateRequest</td>
-</tr>
-<tr>
-<td>Q-006</td>
-<td>El flujo A4 de testErrorResponse no tiene ninguna prueba. ¿Debería tenerla?</td>
-<td>testErrorResponse</td>
-</tr>
-<tr>
-<td>Q-007</td>
-<td><code>onError</code> recibe el valor original, y <code>remote</code> conserva la dirección, las cabeceras y el cuerpo de otro servicio (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4"><code>src/types/client.ts:4</code></a>). Pueden contener datos personales o credenciales, y nada los elimina. ¿Quién es responsable de limpiarlos antes de registrarlos?</td>
-<td>answerError, recoverError</td>
-</tr>
-<tr>
 <td>Q-008</td>
 <td>¿Quién confirma los objetivos, las prioridades, los roles y lo que queda fuera del alcance? El código no lo dice.</td>
 <td>Visión y requisitos</td>
 </tr>
+</tbody>
+</table>
+<h2 id="resolved-3-1">Resueltas en 3.1.0<a class="headerlink" href="#resolved-3-1" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Pregunta</th>
+<th>Respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q-003</td>
+<td>Una validación fallida tiene un código en Elysia y otro en <code>validate</code>. ¿Deberían ser un solo código?</td>
+<td>No. Los códigos que se envían no cambian: <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/elysia/index.ts#L77"><code>src/elysia/index.ts:77</code></a> envía <code>VALIDATION</code> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/validation/error.ts#L36"><code>src/validation/error.ts:36</code></a> <code>VALIDATION_FAILED</code>. <code>LibraryErrorCode</code> incluye los dos (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/i18n.ts#L38"><code>src/types/i18n.ts:38</code></a>), así que un catálogo puede tipar un texto para cada uno</td>
+</tr>
+<tr>
+<td>Q-006</td>
+<td>El flujo A4 de testErrorResponse no tiene ninguna prueba. ¿Debería tenerla?</td>
+<td>La tiene (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/testing.test.mjs#L74"><code>test/testing.test.mjs:74</code></a>)</td>
+</tr>
+<tr>
+<td>Q-007</td>
+<td>¿Quién limpia <code>remote</code> y el valor original antes de registrarlos?</td>
+<td>La aplicación. La librería los pasa tal como son (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/handler.ts#L75"><code>src/types/handler.ts:75</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/client.ts#L8"><code>src/types/client.ts:8</code></a>). La <a href="../../../guides/logging/#private-data">guía de registro</a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/examples/logging/redact.mjs"><code>examples/logging/redact.mjs</code></a> muestran un <code>onError</code> que deja fuera las cabeceras y el cuerpo</td>
+</tr>
 <tr>
 <td>Q-009</td>
-<td>¿Hay un límite para el tiempo que puede añadir preparar o leer un error? No se ha encontrado ninguna prueba de rendimiento.</td>
-<td>RNF-008</td>
+<td>¿Hay un límite para el tiempo que puede añadir preparar o leer un error?</td>
+<td>No se fija ningún objetivo. En una ejecución de <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/scripts/benchmark.mjs"><code>scripts/benchmark.mjs</code></a> con Node.js 24.14.0, preparar un error tardó 1,1 µs de mediana y 1,2 µs en el p95, y leerlo 22,0 µs de mediana y 30,9 µs en el p95. Estas cifras son de una ejecución, y variaron hasta unos 2 µs (preparar) y 42 µs (leer) según la carga de la máquina</td>
 </tr>
 <tr>
 <td>Q-010</td>
-<td>Los nombres reservados por un documento de problema están escritos dos veces (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts#L5"><code>src/core/problem.ts:5</code></a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/parse.ts#L4"><code>src/client/parse.ts:4</code></a>). ¿Deberían compartir una lista el servidor y el cliente?</td>
-<td>answerError, recoverError</td>
+<td>¿Deberían compartir una lista de miembros reservados el servidor y el cliente?</td>
+<td>La comparten (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/reserved-members.ts#L5"><code>src/core/reserved-members.ts:5</code></a>)</td>
 </tr>
 </tbody>
 </table>
@@ -3699,22 +3733,22 @@
 <tr>
 <td>Q-001</td>
 <td>¿Debería la descripción de una entrada de catálogo de estado 304 omitir el contenido?</td>
-<td>El contenido está vacío (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/openapi/index.ts#L81"><code>src/openapi/index.ts:81</code></a>)</td>
+<td>El contenido está vacío (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/openapi/index.ts#L81"><code>src/openapi/index.ts:81</code></a>)</td>
 </tr>
 <tr>
 <td>Q-002</td>
 <td>¿Debería tolerarse en <code>errorResponses</code> una función de mensaje que falla, como al crear el error?</td>
-<td>Las dos usan el mensaje por defecto del estado (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/openapi/index.ts#L94"><code>src/openapi/index.ts:94</code></a>)</td>
+<td>Las dos usan el mensaje por defecto del estado (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/openapi/index.ts#L94"><code>src/openapi/index.ts:94</code></a>)</td>
 </tr>
 <tr>
 <td>Q-004</td>
 <td>¿Es intencionado un error 500 para una respuesta con un estado superior a 599?</td>
-<td>Está documentado como intencionado (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/index.ts#L46"><code>src/client/index.ts:46</code></a>) y probado (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/client.test.mjs#L248"><code>test/client.test.mjs:248</code></a>)</td>
+<td>Está documentado como intencionado (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/client/index.ts#L46"><code>src/client/index.ts:46</code></a>) y probado (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/client.test.mjs#L248"><code>test/client.test.mjs:248</code></a>)</td>
 </tr>
 <tr>
 <td>Q-005</td>
 <td>¿Debería decir el README qué errores con un estado desde 500 se exponen?</td>
-<td>Lo dice (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/README.md#L115"><code>README.md:115</code></a>)</td>
+<td>Lo dice (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/README.md#L115"><code>README.md:115</code></a>)</td>
 </tr>
 </tbody>
 </table>
@@ -3735,6 +3769,23 @@
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Página anterior y siguiente">
+    
+      <a href="../verification-and-limits/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Anterior</span>
+        <span class="site-pager__title">Verificación y límites</span>
+      </a>
+    
+    
+      <a href="../../../security/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Siguiente</span>
+        <span class="site-pager__title">Resumen de seguridad</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -3757,22 +3808,6 @@
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Pie">
-      
-        <a href="../verification-and-limits/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Anterior</span>
-          <span class="site-pager__title">Verificación y límites</span>
-        </a>
-      
-      
-        <a href="../../../security/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Siguiente</span>
-          <span class="site-pager__title">Resumen de seguridad</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">

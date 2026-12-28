@@ -3743,6 +3743,9 @@ códigos y los params.</p>
 <li>Un error oculto se busca solo por estado. Su mensaje y sus params nunca llegan a
   tus funciones.</li>
 <li><code>code</code> y los elementos de <code>errors</code> no se traducen.</li>
+<li>Una validación fallida tiene el código <code>VALIDATION_FAILED</code>, y <code>VALIDATION</code> en
+  <a href="../../frameworks/elysia/">Elysia</a>. Un catálogo puede tipar un texto para los
+  dos. <code>VALIDATION</code> está <strong>disponible desde</strong> la 3.1.0.</li>
 <li><code>Vary</code> se añade al valor que ya hubiera, como el de CORS.</li>
 </ul>
 <h2 id="custom">Tu propio traductor<a class="headerlink" href="#custom" title="Permanent link">&para;</a></h2>
@@ -3774,6 +3777,23 @@ conservar los textos originales.</p>
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Página anterior y siguiente">
+    
+      <a href="../databases/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Anterior</span>
+        <span class="site-pager__title">Bases de datos</span>
+      </a>
+    
+    
+      <a href="../forwarding/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Siguiente</span>
+        <span class="site-pager__title">Reenvío entre servicios</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -3796,22 +3816,6 @@ conservar los textos originales.</p>
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Pie">
-      
-        <a href="../databases/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Anterior</span>
-          <span class="site-pager__title">Bases de datos</span>
-        </a>
-      
-      
-        <a href="../forwarding/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Siguiente</span>
-          <span class="site-pager__title">Reenvío entre servicios</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">

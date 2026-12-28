@@ -4034,7 +4034,8 @@ the classic format, <code>detail</code> replaces <code>message</code>. See
 <a href="../../guides/translations/">translations</a>.</p>
 <h3 id="on-error"><code>onError</code><a class="headerlink" href="#on-error" title="Permanent link">&para;</a></h3>
 <p>It receives the original value and <code>{ error, request, requestId }</code>. The response does not wait
-for it, and its failures are ignored.</p>
+for it, and its failures are ignored. The values are not cleaned: see
+<a href="../../guides/logging/#private-data">private data</a>.</p>
 <h3 id="request-id"><code>requestId</code><a class="headerlink" href="#request-id" title="Permanent link">&para;</a></h3>
 <p>The value must be 1 to 200 visible ASCII characters. Any other value, or a function that fails,
 leaves the member out. It is sent for hidden errors too, and it is given to <code>onError</code> and to a
@@ -4058,6 +4059,23 @@ format function. The classic body does not include it.</p>
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Previous and next page">
+    
+      <a href="../errors/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Previous</span>
+        <span class="site-pager__title">Errors</span>
+      </a>
+    
+    
+      <a href="../problem-document/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Next</span>
+        <span class="site-pager__title">Problem document</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -4080,22 +4098,6 @@ format function. The classic body does not include it.</p>
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Footer">
-      
-        <a href="../errors/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Previous</span>
-          <span class="site-pager__title">Errors</span>
-        </a>
-      
-      
-        <a href="../problem-document/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Next</span>
-          <span class="site-pager__title">Problem document</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">

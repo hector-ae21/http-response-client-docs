@@ -8,7 +8,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="What the code of http-response-client does not answer, and what version 3.0.3 resolved.">
+        <meta name="description" content="What the code of http-response-client does not answer, and what versions 3.0.3 and 3.1.0 resolved.">
       
       
         <meta name="author" content="Hector Arrechea">
@@ -3316,6 +3316,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#resolved-3-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resolved in 3.1.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resolved" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3609,6 +3620,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#resolved-3-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resolved in 3.1.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resolved" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3655,34 +3677,46 @@
 </thead>
 <tbody>
 <tr>
-<td>Q-003</td>
-<td>A failed validation has the code <code>VALIDATION</code> in Elysia (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/elysia/index.ts#L77"><code>src/elysia/index.ts:77</code></a>) and <code>VALIDATION_FAILED</code> in <code>validate</code> (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/validation/error.ts#L36"><code>src/validation/error.ts:36</code></a>). <code>LibraryErrorCode</code> lists only the second (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/i18n.ts#L35"><code>src/types/i18n.ts:35</code></a>), so texts typed with a catalog cannot hold the first. Should they be one code?</td>
-<td>translateError, validateRequest</td>
-</tr>
-<tr>
-<td>Q-006</td>
-<td>Flow A4 of testErrorResponse has no test. Should it have one?</td>
-<td>testErrorResponse</td>
-</tr>
-<tr>
-<td>Q-007</td>
-<td><code>onError</code> receives the original value, and <code>remote</code> keeps the address, headers and body of another service (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/types/client.ts#L4"><code>src/types/client.ts:4</code></a>). They can hold personal data or credentials, and nothing removes them. Who is responsible for cleaning them before they are logged?</td>
-<td>answerError, recoverError</td>
-</tr>
-<tr>
 <td>Q-008</td>
 <td>Who confirms the goals, the priorities, the roles and what is out of scope? The code does not say.</td>
 <td>Vision and requirements</td>
 </tr>
+</tbody>
+</table>
+<h2 id="resolved-3-1">Resolved in 3.1.0<a class="headerlink" href="#resolved-3-1" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Question</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q-003</td>
+<td>A failed validation has one code in Elysia and another in <code>validate</code>. Should they be one code?</td>
+<td>No. The codes that are sent do not change: <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/elysia/index.ts#L77"><code>src/elysia/index.ts:77</code></a> sends <code>VALIDATION</code> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/validation/error.ts#L36"><code>src/validation/error.ts:36</code></a> <code>VALIDATION_FAILED</code>. <code>LibraryErrorCode</code> lists both (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/i18n.ts#L38"><code>src/types/i18n.ts:38</code></a>), so a catalog can type a text for each</td>
+</tr>
+<tr>
+<td>Q-006</td>
+<td>Flow A4 of testErrorResponse has no test. Should it have one?</td>
+<td>It has one (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/testing.test.mjs#L74"><code>test/testing.test.mjs:74</code></a>)</td>
+</tr>
+<tr>
+<td>Q-007</td>
+<td>Who cleans <code>remote</code> and the original value before they are logged?</td>
+<td>The application. The library passes them as they are (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/handler.ts#L75"><code>src/types/handler.ts:75</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/types/client.ts#L8"><code>src/types/client.ts:8</code></a>). The <a href="../../../guides/logging/#private-data">logging guide</a> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/examples/logging/redact.mjs"><code>examples/logging/redact.mjs</code></a> show an <code>onError</code> that leaves out headers and body</td>
+</tr>
 <tr>
 <td>Q-009</td>
-<td>Is there a limit for the time that rendering or reading an error may add? No benchmark was found.</td>
-<td>RNF-008</td>
+<td>Is there a limit for the time that rendering or reading an error may add?</td>
+<td>No target is set. In one run of <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/scripts/benchmark.mjs"><code>scripts/benchmark.mjs</code></a> with Node.js 24.14.0, rendering an error took a median of 1.1 µs and a p95 of 1.2 µs, and reading one a median of 22.0 µs and a p95 of 30.9 µs. These figures come from one run, and they varied up to about 2 µs (render) and 42 µs (read) with the load of the machine</td>
 </tr>
 <tr>
 <td>Q-010</td>
-<td>The names reserved by a problem document are written twice (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts#L5"><code>src/core/problem.ts:5</code></a> and <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/parse.ts#L4"><code>src/client/parse.ts:4</code></a>). Should the server and the client share one list?</td>
-<td>answerError, recoverError</td>
+<td>Should the server and the client share one list of reserved members?</td>
+<td>They share it (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/reserved-members.ts#L5"><code>src/core/reserved-members.ts:5</code></a>)</td>
 </tr>
 </tbody>
 </table>
@@ -3699,22 +3733,22 @@
 <tr>
 <td>Q-001</td>
 <td>Should the description of a catalog entry of status 304 leave the content out?</td>
-<td>The content is empty (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/openapi/index.ts#L81"><code>src/openapi/index.ts:81</code></a>)</td>
+<td>The content is empty (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/openapi/index.ts#L81"><code>src/openapi/index.ts:81</code></a>)</td>
 </tr>
 <tr>
 <td>Q-002</td>
 <td>Should a message function that fails be tolerated in <code>errorResponses</code>, as it is when the error is created?</td>
-<td>Both use the default message of the status (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/openapi/index.ts#L94"><code>src/openapi/index.ts:94</code></a>)</td>
+<td>Both use the default message of the status (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/openapi/index.ts#L94"><code>src/openapi/index.ts:94</code></a>)</td>
 </tr>
 <tr>
 <td>Q-004</td>
 <td>Is an error of 500 intended for a response with a status above 599?</td>
-<td>It is documented as intended (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/index.ts#L46"><code>src/client/index.ts:46</code></a>) and tested (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/client.test.mjs#L248"><code>test/client.test.mjs:248</code></a>)</td>
+<td>It is documented as intended (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/client/index.ts#L46"><code>src/client/index.ts:46</code></a>) and tested (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/client.test.mjs#L248"><code>test/client.test.mjs:248</code></a>)</td>
 </tr>
 <tr>
 <td>Q-005</td>
 <td>Should the README say which errors with a status from 500 are exposed?</td>
-<td>It says so (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/README.md#L115"><code>README.md:115</code></a>)</td>
+<td>It says so (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/README.md#L115"><code>README.md:115</code></a>)</td>
 </tr>
 </tbody>
 </table>
@@ -3735,6 +3769,23 @@
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Previous and next page">
+    
+      <a href="../verification-and-limits/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Previous</span>
+        <span class="site-pager__title">Verification and limits</span>
+      </a>
+    
+    
+      <a href="../../../security/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Next</span>
+        <span class="site-pager__title">Security overview</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -3757,22 +3808,6 @@
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Footer">
-      
-        <a href="../verification-and-limits/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Previous</span>
-          <span class="site-pager__title">Verification and limits</span>
-        </a>
-      
-      
-        <a href="../../../security/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Next</span>
-          <span class="site-pager__title">Security overview</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">

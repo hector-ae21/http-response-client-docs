@@ -3665,7 +3665,7 @@
 
 
 <h1 id="especificacion-complementaria">Especificación complementaria<a class="headerlink" href="#especificacion-complementaria" title="Permanent link">&para;</a></h1>
-<p>Las <a href="../use-cases/">especificaciones de casos de uso</a> dicen qué ocurre en cada caso. Esta página reúne lo que se cumple en varios. Todo se ha observado en el código de la versión <code>3.0.3</code>. El código no dice cuánto importa cada requisito, así que no se da ninguna prioridad: consulta <a href="../../verification/open-questions/#open">Q-008</a>.</p>
+<p>Las <a href="../use-cases/">especificaciones de casos de uso</a> dicen qué ocurre en cada caso. Esta página reúne lo que se cumple en varios. Todo se ha observado en el código de la versión <code>3.1.0</code>. El código no dice cuánto importa cada requisito, así que no se da ninguna prioridad: consulta <a href="../../verification/open-questions/#open">Q-008</a>.</p>
 <h2 id="functional">Requisitos funcionales<a class="headerlink" href="#functional" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -3743,49 +3743,49 @@
 <td>RNF-001</td>
 <td>Portabilidad</td>
 <td>Funciona en Node.js 20 o posterior</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/package.json#L68"><code>package.json:68</code></a>; la integración continua ejecuta Node.js 20, 22 y 24 (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/.github/workflows/ci.yml#L16"><code>.github/workflows/ci.yml:16</code></a>)</td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/package.json#L68"><code>package.json:68</code></a>; la integración continua ejecuta Node.js 20, 22 y 24 (<a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/.github/workflows/ci.yml#L16"><code>.github/workflows/ci.yml:16</code></a>)</td>
 </tr>
 <tr>
 <td>RNF-002</td>
 <td>Portabilidad</td>
 <td>La raíz y el cliente funcionan sin módulos de Node.js</td>
-<td>0 importaciones de módulos de Node.js, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs#L686"><code>test/core.test.mjs:686</code></a></td>
+<td>0 importaciones de módulos de Node.js, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs#L686"><code>test/core.test.mjs:686</code></a></td>
 </tr>
 <tr>
 <td>RNF-003</td>
 <td>Mantenibilidad</td>
 <td>No instala ninguna dependencia propia</td>
-<td>0 dependencias en tiempo de ejecución, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs#L420"><code>test/package.test.mjs:420</code></a></td>
+<td>0 dependencias en tiempo de ejecución, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs#L420"><code>test/package.test.mjs:420</code></a></td>
 </tr>
 <tr>
 <td>RNF-004</td>
 <td>Fiabilidad</td>
 <td>Preparar la respuesta de un error nunca lanza otro</td>
-<td>0 excepciones con valores hostiles, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs#L578"><code>test/core.test.mjs:578</code></a></td>
+<td>0 excepciones con valores hostiles, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs#L578"><code>test/core.test.mjs:578</code></a></td>
 </tr>
 <tr>
 <td>RNF-005</td>
 <td>Seguridad</td>
 <td>Un error oculto no revela nada de su valor</td>
-<td>0 apariciones de una marca en todos los casos del contrato, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/contract/run.mjs#L44"><code>test/contract/run.mjs:44</code></a></td>
+<td>0 apariciones de una marca en todos los casos del contrato, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/contract/run.mjs#L44"><code>test/contract/run.mjs:44</code></a></td>
 </tr>
 <tr>
 <td>RNF-006</td>
 <td>Seguridad</td>
 <td>Una respuesta de otro servicio no puede agotar al cliente</td>
-<td>1 MiB leído por defecto, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/client.test.mjs#L205"><code>test/client.test.mjs:205</code></a></td>
+<td>1 MiB leído por defecto, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/client.test.mjs#L205"><code>test/client.test.mjs:205</code></a></td>
 </tr>
 <tr>
 <td>RNF-007</td>
 <td>Compatibilidad</td>
 <td>Funciona con <code>import</code> y con <code>require</code></td>
-<td>2 compilaciones, que cargan <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs#L354"><code>test/package.test.mjs:354</code></a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs#L371"><code>test/package.test.mjs:371</code></a></td>
+<td>2 compilaciones, que cargan <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs#L354"><code>test/package.test.mjs:354</code></a> y <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs#L371"><code>test/package.test.mjs:371</code></a></td>
 </tr>
 <tr>
 <td>RNF-008</td>
 <td>Rendimiento</td>
 <td>Tiempo añadido a una petición</td>
-<td>No se ha encontrado ningún objetivo ni prueba de rendimiento: <a href="../../verification/open-questions/#open">Q-009</a></td>
+<td>Sin objetivo. Una ejecución de <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/scripts/benchmark.mjs"><code>scripts/benchmark.mjs</code></a> con Node.js 24.14.0: preparar, mediana 1,1 µs y p95 1,2 µs; leer, mediana 22,0 µs y p95 30,9 µs. Estas cifras son de una ejecución, y variaron hasta unos 2 µs (preparar) y 42 µs (leer) según la carga de la máquina</td>
 </tr>
 </tbody>
 </table>
@@ -3804,97 +3804,97 @@
 <td>RN-001</td>
 <td>El estado de un error es un entero de 300 a 599. Cualquier otro valor se convierte en 500, y se rechaza en un catálogo.</td>
 <td><a href="../use-cases/declare-error-catalog/">UC-001</a>, <a href="../use-cases/throw-error/">UC-002</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/http-error.ts#L44"><code>src/core/http-error.ts:44</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/http-error.ts#L105"><code>src/core/http-error.ts:105</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/catalog.ts#L18"><code>src/core/catalog.ts:18</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/http-error.ts#L44"><code>src/core/http-error.ts:44</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/http-error.ts#L105"><code>src/core/http-error.ts:105</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/catalog.ts#L18"><code>src/core/catalog.ts:18</code></a></td>
 </tr>
 <tr>
 <td>RN-002</td>
 <td>Un error está expuesto por defecto cuando su estado es inferior a 500.</td>
 <td><a href="../use-cases/throw-error/">UC-002</a>, <a href="../use-cases/answer-error/">UC-003</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/http-error.ts#L110"><code>src/core/http-error.ts:110</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/http-error.ts#L110"><code>src/core/http-error.ts:110</code></a></td>
 </tr>
 <tr>
 <td>RN-003</td>
 <td>Los errores de un catálogo están expuestos sea cual sea su estado, salvo que uno se cree con <code>expose: false</code>.</td>
 <td><a href="../use-cases/declare-error-catalog/">UC-001</a>, <a href="../use-cases/throw-error/">UC-002</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/catalog.ts#L58"><code>src/core/catalog.ts:58</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/catalog.ts#L58"><code>src/core/catalog.ts:58</code></a></td>
 </tr>
 <tr>
 <td>RN-004</td>
 <td>Un error oculto envía el mensaje por defecto de su estado, sin details, params ni extensions. Su código, tipo, título, instancia y cabeceras se envían siempre.</td>
 <td><a href="../use-cases/answer-error/">UC-003</a>, <a href="../use-cases/translate-error/">UC-005</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/problem.ts#L46"><code>src/core/problem.ts:46</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts#L35"><code>src/core/problem.ts:35</code></a></td>
 </tr>
 <tr>
 <td>RN-005</td>
 <td>Un valor que no se reconoce como error HTTP se responde con un 500 oculto. No basta con que tenga una propiedad de estado.</td>
 <td><a href="../use-cases/answer-error/">UC-003</a>, <a href="../use-cases/map-library-error/">UC-004</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/to-http-error.ts#L78"><code>src/core/to-http-error.ts:78</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/to-http-error.ts#L78"><code>src/core/to-http-error.ts:78</code></a></td>
 </tr>
 <tr>
 <td>RN-006</td>
 <td>Un error leído de otro servicio se responde con un 502 oculto, salvo que se reenvíe.</td>
 <td><a href="../use-cases/answer-error/">UC-003</a>, <a href="../use-cases/forward-error/">UC-007</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/to-http-error.ts#L81"><code>src/core/to-http-error.ts:81</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/to-http-error.ts#L81"><code>src/core/to-http-error.ts:81</code></a></td>
 </tr>
 <tr>
 <td>RN-007</td>
 <td>Solo se reenvían los errores 4xx; 401 y 407, únicamente si están en la lista. De las cabeceras recibidas solo se conserva el tiempo de espera.</td>
 <td><a href="../use-cases/forward-error/">UC-007</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/forward.ts#L30"><code>src/core/forward.ts:30</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/forward.ts#L45"><code>src/core/forward.ts:45</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/forward.ts#L30"><code>src/core/forward.ts:30</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/forward.ts#L45"><code>src/core/forward.ts:45</code></a></td>
 </tr>
 <tr>
 <td>RN-008</td>
 <td>No se envían las cabeceras que describen el cuerpo ni las que no son válidas. Una dirección de redirección se codifica.</td>
 <td><a href="../use-cases/answer-error/">UC-003</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/headers.ts#L128"><code>src/core/headers.ts:128</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/headers.ts#L128"><code>src/core/headers.ts:128</code></a></td>
 </tr>
 <tr>
 <td>RN-009</td>
 <td>Una opción que falla nunca impide la respuesta.</td>
 <td><a href="../use-cases/answer-error/">UC-003</a>, <a href="../use-cases/translate-error/">UC-005</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts#L58"><code>src/core/render.ts:58</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts#L72"><code>src/core/render.ts:72</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts#L87"><code>src/core/render.ts:87</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts#L138"><code>src/core/render.ts:138</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts#L223"><code>src/core/render.ts:223</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts#L58"><code>src/core/render.ts:58</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts#L72"><code>src/core/render.ts:72</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts#L87"><code>src/core/render.ts:87</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts#L138"><code>src/core/render.ts:138</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts#L223"><code>src/core/render.ts:223</code></a></td>
 </tr>
 <tr>
 <td>RN-010</td>
 <td>Una respuesta 304 no tiene cuerpo, y se documenta sin contenido.</td>
 <td><a href="../use-cases/answer-error/">UC-003</a>, <a href="../use-cases/describe-error-responses/">UC-009</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/definitions.ts#L15"><code>src/core/definitions.ts:15</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/render.ts#L154"><code>src/core/render.ts:154</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/openapi/index.ts#L85"><code>src/openapi/index.ts:85</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/definitions.ts#L15"><code>src/core/definitions.ts:15</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/render.ts#L154"><code>src/core/render.ts:154</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/openapi/index.ts#L85"><code>src/openapi/index.ts:85</code></a></td>
 </tr>
 <tr>
 <td>RN-011</td>
 <td>Una factoría fija el código y el estado de sus errores, y reconoce un error por su código, su estado y sus params.</td>
 <td><a href="../use-cases/declare-error-catalog/">UC-001</a>, <a href="../use-cases/recover-error/">UC-008</a>, <a href="../use-cases/describe-error-responses/">UC-009</a>, <a href="../use-cases/test-error-response/">UC-010</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/catalog.ts#L46"><code>src/core/catalog.ts:46</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/catalog.ts#L69"><code>src/core/catalog.ts:69</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/catalog.ts#L46"><code>src/core/catalog.ts:46</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/catalog.ts#L69"><code>src/core/catalog.ts:69</code></a></td>
 </tr>
 <tr>
 <td>RN-012</td>
 <td>El cliente toma el estado de la respuesta, nunca de su cuerpo.</td>
 <td><a href="../use-cases/recover-error/">UC-008</a>, <a href="../use-cases/test-error-response/">UC-010</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/index.ts#L28"><code>src/client/index.ts:28</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/client/index.ts#L28"><code>src/client/index.ts:28</code></a></td>
 </tr>
 <tr>
 <td>RN-013</td>
 <td>El cliente lee un cuerpo hasta un límite, 1 MiB por defecto.</td>
 <td><a href="../use-cases/recover-error/">UC-008</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/index.ts#L13"><code>src/client/index.ts:13</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/client/index.ts#L13"><code>src/client/index.ts:13</code></a></td>
 </tr>
 <tr>
 <td>RN-014</td>
 <td>Un error de validación es un 422, o un 400 cuando se pide. Enumera hasta 100 problemas por defecto, con textos de hasta 500 caracteres.</td>
 <td><a href="../use-cases/map-library-error/">UC-004</a>, <a href="../use-cases/validate-request/">UC-006</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/validation/error.ts#L36"><code>src/validation/error.ts:36</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/validation-issue.ts#L4"><code>src/core/validation-issue.ts:4</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/validation/error.ts#L36"><code>src/validation/error.ts:36</code></a>, <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/validation-issue.ts#L4"><code>src/core/validation-issue.ts:4</code></a></td>
 </tr>
 <tr>
 <td>RN-015</td>
 <td>Un identificador de petición tiene de 1 a 200 caracteres ASCII visibles. Cualquier otro se omite.</td>
 <td><a href="../use-cases/answer-error/">UC-003</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/core/request-id.ts#L1"><code>src/core/request-id.ts:1</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/request-id.ts#L1"><code>src/core/request-id.ts:1</code></a></td>
 </tr>
 <tr>
 <td>RN-016</td>
 <td>El cliente descarta los nombres que podrían alterar un prototipo y todo lo que esté anidado a más de 64 niveles.</td>
 <td><a href="../use-cases/recover-error/">UC-008</a></td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/src/client/parse.ts#L15"><code>src/client/parse.ts:15</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/client/parse.ts#L5"><code>src/client/parse.ts:5</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -3915,6 +3915,23 @@
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Página anterior y siguiente">
+    
+      <a href="../use-cases/test-error-response/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Anterior</span>
+        <span class="site-pager__title">UC-010 testErrorResponse()</span>
+      </a>
+    
+    
+      <a href="../../software/components/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Siguiente</span>
+        <span class="site-pager__title">Componentes</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -3937,22 +3954,6 @@
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Pie">
-      
-        <a href="../use-cases/test-error-response/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Anterior</span>
-          <span class="site-pager__title">UC-010 testErrorResponse()</span>
-        </a>
-      
-      
-        <a href="../../software/components/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Siguiente</span>
-          <span class="site-pager__title">Componentes</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">

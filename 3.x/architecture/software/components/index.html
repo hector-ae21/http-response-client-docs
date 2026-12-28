@@ -3687,7 +3687,7 @@
 
 
 <h1 id="components">Components<a class="headerlink" href="#components" title="Permanent link">&para;</a></h1>
-<p>Each folder of <a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src"><code>src</code></a> is one component. All of them except <code>core</code> and <code>types</code>
+<p>Each folder of <a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src"><code>src</code></a> is one component. All of them except <code>core</code> and <code>types</code>
 are also an entry point of the package, with the same name.</p>
 <div aria-label="Scrollable UML component diagram" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Component diagram where every adapter and every tool depends on core, some adapters share the node and fetch components, and testing uses client" height="469" src="../../../assets/diagrams/components.svg" width="864" /></p>
@@ -3708,102 +3708,102 @@ run on it, and <code>testing</code> uses <code>client</code>.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/core"><code>core</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/core"><code>core</code></a></td>
 <td>Error classes, catalog, conversion of thrown values, problem document and rendering</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/client"><code>client</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/client"><code>client</code></a></td>
 <td>Read a response with limits and build its error</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/node"><code>node</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/node"><code>node</code></a></td>
 <td>Wrap a <code>node:http</code> listener, and write a rendered error on a Node.js response</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/fetch"><code>fetch</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/fetch"><code>fetch</code></a></td>
 <td>Wrap a fetch handler, and turn a rendered error into headers of the fetch API</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/express"><code>express</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/express"><code>express</code></a></td>
 <td>Error middleware</td>
 <td><code>node</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/fastify"><code>fastify</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/fastify"><code>fastify</code></a></td>
 <td>Error handler, and conversion of the errors of Fastify</td>
 <td><code>node</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/nest"><code>nest</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/nest"><code>nest</code></a></td>
 <td>Exception filter and module, and conversion of <code>HttpException</code></td>
 <td><code>node</code>, <code>fastify</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/hono"><code>hono</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/hono"><code>hono</code></a></td>
 <td>Error handler, and conversion of <code>HTTPException</code></td>
 <td><code>fetch</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/elysia"><code>elysia</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/elysia"><code>elysia</code></a></td>
 <td>Error hook, and conversion of the errors of Elysia</td>
 <td><code>fetch</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/sveltekit"><code>sveltekit</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/sveltekit"><code>sveltekit</code></a></td>
 <td>Wrapper of <code>+server</code> handlers</td>
 <td><code>fetch</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/h3"><code>h3</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/h3"><code>h3</code></a></td>
 <td>Error handler and wrapper for h3 1 and 2</td>
 <td><code>node</code>, <code>fetch</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/koa"><code>koa</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/koa"><code>koa</code></a></td>
 <td>Error middleware that keeps the <code>error</code> event of Koa</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/hapi"><code>hapi</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/hapi"><code>hapi</code></a></td>
 <td>Plugin, and conversion of failed validations</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/lambda"><code>lambda</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/lambda"><code>lambda</code></a></td>
 <td>Wrapper that answers in the shape of each event</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/validation"><code>validation</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/validation"><code>validation</code></a></td>
 <td>Validate with a Standard Schema, and convert the errors of schema libraries</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/prisma"><code>prisma</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/prisma"><code>prisma</code></a></td>
 <td>Convert the errors of Prisma Client</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/i18n"><code>i18n</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/i18n"><code>i18n</code></a></td>
 <td>Choose a language and look up the texts</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/openapi"><code>openapi</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/openapi"><code>openapi</code></a></td>
 <td>Describe the problem document and the errors of a catalog</td>
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/testing"><code>testing</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/testing"><code>testing</code></a></td>
 <td>Assert that a response is the expected problem</td>
 <td><code>client</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/types"><code>types</code></a></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/types"><code>types</code></a></td>
 <td>Types shared by the others. It has no code at run time</td>
 <td></td>
 </tr>
@@ -3824,15 +3824,15 @@ run on it, and <code>testing</code> uses <code>client</code>.</p>
 </tr>
 <tr>
 <td><code>core</code> and <code>client</code> import no Node.js module</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "uses no Node module in the core"</td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/core.test.mjs"><code>test/core.test.mjs</code></a>, "uses no Node module in the core"</td>
 </tr>
 <tr>
 <td><code>core</code>, <code>client</code>, <code>fetch</code>, <code>hono</code>, <code>elysia</code>, <code>sveltekit</code>, <code>lambda</code>, <code>openapi</code>, <code>testing</code> and <code>validation</code> compile with the types of the web, without those of Node.js</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/tsconfig.browser.json"><code>tsconfig.browser.json</code></a>, run by <code>npm run typecheck</code></td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/tsconfig.browser.json"><code>tsconfig.browser.json</code></a>, run by <code>npm run typecheck</code></td>
 </tr>
 <tr>
 <td>Only <code>nest</code> imports a framework, and its declarations name no other one</td>
-<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.0.3/test/package.test.mjs"><code>test/package.test.mjs</code></a>, "declares no framework types, except those of Nest"</td>
+<td><a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/test/package.test.mjs"><code>test/package.test.mjs</code></a>, "declares no framework types, except those of Nest"</td>
 </tr>
 <tr>
 <td>No component imports an adapter, except <code>nest</code>, which uses <code>fastify</code>, and those that share <code>node</code> or <code>fetch</code></td>
@@ -3851,7 +3851,7 @@ in every framework.</p>
    removing the headers of the response that no longer describe it.</li>
 </ol>
 <p>It describes the few members of the framework that it uses with
-<a href="https://github.com/hector-ae21/http-response-client/tree/v3.0.3/src/types">types of its own</a>. This is why you can install the package without the
+<a href="https://github.com/hector-ae21/http-response-client/tree/v3.1.0/src/types">types of its own</a>. This is why you can install the package without the
 frameworks that you do not use.</p>
 <h2 id="next">Next<a class="headerlink" href="#next" title="Permanent link">&para;</a></h2>
 <ul>
@@ -3875,6 +3875,23 @@ frameworks that you do not use.</p>
 
                 
   
+  
+
+  <nav class="md-footer__inner site-pager" aria-label="Previous and next page">
+    
+      <a href="../../requirements/supplementary-specification/" class="md-footer__link md-footer__link--prev site-pager__card">
+        <span class="site-pager__direction">Previous</span>
+        <span class="site-pager__title">Supplementary specification</span>
+      </a>
+    
+    
+      <a href="../domain-model/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+        <span class="site-pager__direction">Next</span>
+        <span class="site-pager__title">Domain model</span>
+      </a>
+    
+  </nav>
+
 
               </article>
             </div>
@@ -3897,22 +3914,6 @@ frameworks that you do not use.</p>
 
 
 <footer class="md-footer">
-  
-    <nav class="md-footer__inner md-grid site-pager" aria-label="Footer">
-      
-        <a href="../../requirements/supplementary-specification/" class="md-footer__link md-footer__link--prev site-pager__card">
-          <span class="site-pager__direction">Previous</span>
-          <span class="site-pager__title">Supplementary specification</span>
-        </a>
-      
-      
-        <a href="../domain-model/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
-          <span class="site-pager__direction">Next</span>
-          <span class="site-pager__title">Domain model</span>
-        </a>
-      
-    </nav>
-  
   <div class="site-foot">
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">
