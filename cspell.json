@@ -18,6 +18,7 @@
         "docs/en/guides/translations.md",
         "mkdocs.yml",
         "overrides/partials/strings.html",
+        "overrides/404.html",
         "cspell.json"
       ],
       "language": "es,en,en-GB",

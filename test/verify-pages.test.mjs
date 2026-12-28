@@ -7,12 +7,13 @@ const pages = {
   '/docs/3.x/reference/': 'Reference',
   '/docs/latest/': '../3.x/',
   '/docs/': 'latest/',
-  '/docs/versions.json': JSON.stringify([{ version: '3.x', title: '3.x (3.0.0)' }]),
+  '/docs/versions.json': JSON.stringify([{ version: '3.x', title: '3.x (3.0.0)', aliases: ['latest'] }]),
+  '/docs/3.x/404.html': 'error page',
 };
 const request = (content) => async (url) => ({
   ok: url.pathname in content,
   status: url.pathname in content ? 200 : 404,
-  text: async () => content[url.pathname],
+  text: async () => content[url.pathname] ?? 'error page',
 });
 const input = { baseUrl: 'https://docs.invalid/docs', version: '3.x', title: '3.x (3.0.0)', attempts: 1 };
 
