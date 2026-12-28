@@ -414,6 +414,13 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/translations/"/>
     </url>
     <url>
+        <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/troubleshooting/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.x/guides/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.xes/guides/troubleshooting/"/>
+    </url>
+    <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/guides/validation/</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
@@ -916,6 +923,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/translations/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/translations/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/troubleshooting/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/http-response-client-docs/3.xguides/troubleshooting/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/http-response-client-docs/3.x/es/guides/validation/</loc>

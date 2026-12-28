@@ -697,6 +697,8 @@
       
         
       
+        
+      
     
     
     
@@ -1011,6 +1013,36 @@
     
   
     Pruebas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Solución de problemas
   
 
     
@@ -3681,7 +3713,7 @@
 está en <a href="../recovery-on-the-client/">Recuperación en el cliente</a>.</p>
 <h2 id="from-throw-to-response">Del throw a la respuesta<a class="headerlink" href="#from-throw-to-response" title="Permanent link">&para;</a></h2>
 <div aria-label="Diagrama de secuencia UML desplazable de la respuesta" class="site-diagram" role="region" tabindex="0">
-<p><img alt="Diagrama de secuencia en el que una ruta lanza un valor, el adaptador se lo da a core, que llama a las opciones y devuelve un error preparado que el adaptador escribe" src="../../../../assets/diagrams/server-response-es.svg" /></p>
+<p><img alt="Diagrama de secuencia: una ruta lanza un valor, el adaptador lo da a core y escribe el error preparado que recibe" height="586" src="../../../../assets/diagrams/server-response-es.svg" width="754" /></p>
 </div>
 <p><a href="../../../../assets/diagrams/sources/server-response-es.puml">Abrir el código PlantUML</a></p>
 <table>
@@ -3729,7 +3761,7 @@ está en <a href="../recovery-on-the-client/">Recuperación en el cliente</a>.</
 <p>Un 304 no tiene cuerpo, así que se salta el paso 6.</p>
 <h2 id="hidden-or-exposed">Oculto o expuesto<a class="headerlink" href="#hidden-or-exposed" title="Permanent link">&para;</a></h2>
 <div aria-label="Diagrama de actividad UML desplazable de la decisión" class="site-diagram" role="region" tabindex="0">
-<p><img alt="Diagrama de actividad que primero encuentra el error de un valor lanzado, después lo sustituye por un 502 si viene de otro servicio y al final decide si se envía su mensaje" src="../../../../assets/diagrams/exposure-decision-es.svg" /></p>
+<p><img alt="Diagrama de actividad: encuentra el error de un valor, lo sustituye por un 502 si viene de otro servicio y decide si se envía su mensaje" height="1022" src="../../../../assets/diagrams/exposure-decision-es.svg" width="371" /></p>
 </div>
 <p><a href="../../../../assets/diagrams/sources/exposure-decision-es.puml">Abrir el código PlantUML</a></p>
 <p>Primero, el paquete encuentra el error. Decide la primera fila que se cumple:</p>

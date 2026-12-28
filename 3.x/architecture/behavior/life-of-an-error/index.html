@@ -697,6 +697,8 @@
       
         
       
+        
+      
     
     
     
@@ -1011,6 +1013,36 @@
     
   
     Testing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
   
 
     
@@ -3681,7 +3713,7 @@
 <a href="../recovery-on-the-client/">Recovery on the client</a>.</p>
 <h2 id="from-throw-to-response">From throw to response<a class="headerlink" href="#from-throw-to-response" title="Permanent link">&para;</a></h2>
 <div aria-label="Scrollable UML sequence diagram of the answer" class="site-diagram" role="region" tabindex="0">
-<p><img alt="Sequence diagram where a route throws a value, the adapter gives it to the rendering of core, which calls the options and returns a rendered error that the adapter writes" src="../../../assets/diagrams/server-response.svg" /></p>
+<p><img alt="Sequence diagram: a route throws a value, the adapter gives it to core and writes the rendered error it gets back" height="586" src="../../../assets/diagrams/server-response.svg" width="713" /></p>
 </div>
 <p><a href="../../../assets/diagrams/sources/server-response.puml">Open the PlantUML source</a></p>
 <table>
@@ -3729,7 +3761,7 @@
 <p>A 304 has no body, so step 6 is skipped for it.</p>
 <h2 id="hidden-or-exposed">Hidden or exposed<a class="headerlink" href="#hidden-or-exposed" title="Permanent link">&para;</a></h2>
 <div aria-label="Scrollable UML activity diagram of the decision" class="site-diagram" role="region" tabindex="0">
-<p><img alt="Activity diagram that first finds the error of a thrown value, then replaces it with a 502 if it comes from another service, and then decides whether its message is sent" src="../../../assets/diagrams/exposure-decision.svg" /></p>
+<p><img alt="Activity diagram: find the error of a thrown value, replace it with a 502 if it comes from another service, and decide if its message is sent" height="1022" src="../../../assets/diagrams/exposure-decision.svg" width="369" /></p>
 </div>
 <p><a href="../../../assets/diagrams/sources/exposure-decision.puml">Open the PlantUML source</a></p>
 <p>First the package finds the error. The first row that applies decides:</p>
