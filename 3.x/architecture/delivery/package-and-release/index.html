@@ -3225,8 +3225,6 @@
       
         
       
-        
-      
     
     
     
@@ -3325,36 +3323,6 @@
     
   
     Verification and limits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../verification/open-questions/" class="md-nav__link">
-        
-  
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Open questions
   
 
     
@@ -3774,10 +3742,47 @@ each one exports.</p>
   always adds, such as the license. It does not contain the source or the tests.</li>
 </ul>
 <h2 id="how-a-version-is-published">How a version is published<a class="headerlink" href="#how-a-version-is-published" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML component diagram of the release" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Component diagram from a pull request, through its checks and the build of main, to the publication on npm and the Git tag" height="667" src="../../../assets/diagrams/release-pipeline.svg" width="573" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml release-pipeline
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>top to bottom direction
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>rectangle &quot;Pull request&quot; as PR
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>component &quot;ci.yml: test\nverify on Node.js 20, 22 and 24&quot; as Test
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>component &quot;ci.yml: compat\nother framework versions&quot; as Compat
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>component &quot;ci-cd.yml: build\nverify, compare with npm, pack&quot; as Build
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>component &quot;ci-cd.yml: publish\nidentity token, no checkout&quot; as Publish
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>component &quot;ci-cd.yml: tag\nmay write to the repository&quot; as Tag
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>cloud &quot;npm\nwith provenance&quot; as Npm
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>rectangle &quot;Git tag v3.x.y\nand GitHub release&quot; as GitTag
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>rectangle &quot;Nothing is published&quot; as Skip
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>PR --&gt; Test
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>PR --&gt; Compat
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Test --&gt; Build : merged into main
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Compat --&gt; Build
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>Build --&gt; Publish : new version
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>Build --&gt; Skip : version already on npm
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Publish --&gt; Npm
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>Publish --&gt; Tag
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Tag --&gt; GitTag
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../assets/diagrams/sources/release-pipeline.puml">Open the PlantUML source</a></p>
+</div>
+</div>
+</div>
 <table>
 <thead>
 <tr>

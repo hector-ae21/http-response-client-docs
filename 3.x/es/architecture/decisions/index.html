@@ -3122,8 +3122,6 @@
       
         
       
-        
-      
     
     
     
@@ -3222,36 +3220,6 @@
     
   
     Verificación y límites
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../verification/open-questions/" class="md-nav__link">
-        
-  
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Preguntas abiertas
   
 
     
@@ -3663,7 +3631,8 @@ propio tipo de contenido y espacio para más miembros.</p>
 <p><strong>Consecuencias.</strong></p>
 <ul>
 <li>Un solo cliente lee los errores de todos los adaptadores.</li>
-<li>Los miembros añadidos tienen nombres reservados: <code>extensions</code> no puede sustituirlos.</li>
+<li>Los miembros añadidos tienen nombres reservados, en una sola lista que comparten el servidor
+  y el cliente: <code>extensions</code> no puede sustituirlos.</li>
 <li>Una API que ya ha publicado otra estructura tiene que definir la opción <code>format</code>.</li>
 </ul>
 <p><strong>Evidencia.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts"><code>src/core/problem.ts</code></a>;

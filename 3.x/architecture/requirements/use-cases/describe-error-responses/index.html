@@ -3238,8 +3238,6 @@
       
         
       
-        
-      
     
     
     
@@ -3338,36 +3336,6 @@
     
   
     Verification and limits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../verification/open-questions/" class="md-nav__link">
-        
-  
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Open questions
   
 
     
@@ -3777,10 +3745,66 @@
 </tbody>
 </table>
 <h2 id="specification-diagram">Specification diagram<a class="headerlink" href="#specification-diagram" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML state diagram of describeErrorResponses" class="site-diagram" role="region" tabindex="0">
 <p><img alt="State diagram of describeErrorResponses(): from the first turn to each result, with its 5 alternative flows" height="847" src="../../../../assets/diagrams/uc-describe-error-responses.svg" width="614" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml uc-describe-error-responses
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>skinparam ArrowThickness 1
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>skinparam linetype polyline
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>hide empty description
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>skinparam nodesep 60
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>skinparam ranksep 45
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>top to bottom direction
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>state &quot;UC-009 describeErrorResponses()&quot; as describeErrorResponses {
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>  state &quot;API developer&#39;s turn&quot; as ApiDeveloperTurn
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>  state version &lt;&lt;choice&gt;&gt;
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>  state &quot;Older schema&quot; as OlderSchema
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>  state &quot;Catalog entry&quot; as CatalogEntry
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>  state body &lt;&lt;choice&gt;&gt;
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>  state &quot;Empty content&quot; as EmptyContent
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>  state message &lt;&lt;choice&gt;&gt;
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  state &quot;Default message&quot; as DefaultMessage
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  state &quot;Response added&quot; as ResponseAdded
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  state validation &lt;&lt;choice&gt;&gt;
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>  state &quot;Validation response&quot; as ValidationResponse
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>  state &quot;Responses ready&quot; as ResponsesReady
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>  [*] -down[bold]-&gt; ApiDeveloperTurn
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>  ApiDeveloperTurn -down[bold]-&gt; version : give the catalog
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>  version -down[bold]-&gt; CatalogEntry : [OpenAPI 3.1]
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>  version -right-&gt; OlderSchema : [OpenAPI 3.0] A4
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>  OlderSchema -down-&gt; CatalogEntry
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>  CatalogEntry -down[bold]-&gt; body : for each code
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>  body -down[bold]-&gt; message : [status with a body]
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>  body -down-&gt; EmptyContent : [status 304] A5
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>  EmptyContent -down-&gt; ResponseAdded
+</span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a>  message -down[bold]-&gt; ResponseAdded : [text available]
+</span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a>  message -left-&gt; DefaultMessage : [no example params] A1\n[function fails] A3
+</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35" href="#__codelineno-0-35"></a>  DefaultMessage -down-&gt; ResponseAdded
+</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36" href="#__codelineno-0-36"></a>  ResponseAdded -down[bold]-&gt; validation
+</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37" href="#__codelineno-0-37"></a>  validation -down[bold]-&gt; ResponsesReady : [not requested]
+</span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38" href="#__codelineno-0-38"></a>  validation -left-&gt; ValidationResponse : [requested] A2
+</span><span id="__span-0-39"><a id="__codelineno-0-39" name="__codelineno-0-39" href="#__codelineno-0-39"></a>  ValidationResponse -down-&gt; ResponsesReady
+</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40" href="#__codelineno-0-40"></a>  ResponsesReady -down[bold]-&gt; [*]
+</span><span id="__span-0-41"><a id="__codelineno-0-41" name="__codelineno-0-41" href="#__codelineno-0-41"></a>}
+</span><span id="__span-0-42"><a id="__codelineno-0-42" name="__codelineno-0-42" href="#__codelineno-0-42"></a>
+</span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43" href="#__codelineno-0-43"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/uc-describe-error-responses.puml">Open the PlantUML source</a></p>
+</div>
+</div>
+</div>
 <p>The thick line is the main flow. A dashed line ends in a failure or leads to one.</p>
 <h2 id="main-flow">Main flow<a class="headerlink" href="#main-flow" title="Permanent link">&para;</a></h2>
 <table>

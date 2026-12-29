@@ -3280,8 +3280,6 @@
       
         
       
-        
-      
     
     
     
@@ -3380,36 +3378,6 @@
     
   
     Verificación y límites
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../verification/open-questions/" class="md-nav__link">
-        
-  
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Preguntas abiertas
   
 
     
@@ -3887,10 +3855,61 @@
 </table>
 <p><a href="../../requirements/use-cases/throw-error/">Especificación</a></p>
 <h2 id="uc-003">UC-003 <code>answerError()</code><a class="headerlink" href="#uc-003" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de secuencia UML de answerError, desplazable" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Diagrama de secuencia: renderWith convierte el valor, construye el documento de problema, informa al operador y devuelve la respuesta" height="691" src="../../../../assets/diagrams/realization-answer-error-es.svg" width="1118" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml realization-answer-error-es
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>hide footbox
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>skinparam responseMessageBelowArrow true
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>actor &quot;Consumidor de la API&quot; as caller
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>participant &quot;Adaptador&quot; as adapter
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>participant &quot;renderWith&quot; as render
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>participant &quot;toHttpError&quot; as convert
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>participant &quot;toProblem&quot; as problem
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>actor &quot;Operador&quot; as operator
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>caller -&gt; adapter : petición que falla
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>alt A7 respuesta o redirección del framework
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>  adapter --&gt; caller : queda para el framework
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>else A6 la respuesta ya ha empezado
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>  adapter -&gt; operator : onError(value, report)
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  adapter --&gt; caller : conexión cortada
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>else un valor que responder, o un 404 de A8
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  adapter -&gt; render : renderWith(value, options, context)
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>  render -&gt; render : aplicar map y la conversión del framework
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>  opt ningún mapeador ni conversión dio un error
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>    render -&gt; convert : toHttpError(value)
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>    convert --&gt; render : HttpError, 500 oculto (A1) o 502 oculto (A2)
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>  end
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>  opt A4 falla una opción
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>    render -&gt; render : 500 oculto con el fallo como causa
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>  end
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>  opt un estado con cuerpo, no 304 (A5)
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>    render -&gt; problem : toProblem(error, expose)
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>    problem --&gt; render : ProblemDocument, solo los miembros públicos (A3)
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>  end
+</span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a>  render -&gt; operator : onError(value, report)
+</span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a>  render --&gt; adapter : RenderedError
+</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35" href="#__codelineno-0-35"></a>  adapter --&gt; caller : estado, cabeceras y cuerpo
+</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36" href="#__codelineno-0-36"></a>end
+</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37" href="#__codelineno-0-37"></a>
+</span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38" href="#__codelineno-0-38"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/realization-answer-error-es.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <p>El diagrama usa el adaptador de Node.js. Los demás solo difieren en el primer mensaje y en el último.</p>
 <table>
 <thead>
@@ -4006,10 +4025,56 @@
 </table>
 <p><a href="../../requirements/use-cases/translate-error/">Especificación</a></p>
 <h2 id="uc-006">UC-006 <code>validateRequest()</code><a class="headerlink" href="#uc-006" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-2" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-2" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de secuencia UML de validateRequest, desplazable" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Diagrama de secuencia en el que validate ejecuta un esquema y devuelve el valor tipado o lanza el error que enumera los problemas" height="616" src="../../../../assets/diagrams/realization-validate-request-es.svg" width="924" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>@startuml realization-validate-request-es
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>!include _theme.iuml
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>hide footbox
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>skinparam responseMessageBelowArrow true
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>actor &quot;Desarrollador de la API&quot; as developer
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>participant &quot;validate&quot; as validate
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>participant &quot;Esquema&quot; as schema
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>participant &quot;validationError&quot; as error
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>alt problemas hallados sin esquema (A5)
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>  developer -&gt; error : validationError(issues, options)
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>  error --&gt; developer : HttpError 422 o 400
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>else datos y un esquema
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>  developer -&gt; validate : validate(schema, value, options)
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>  validate -&gt; schema : validate(value)
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>  alt válido
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>    schema --&gt; validate : valor
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>    validate --&gt; developer : valor tipado
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>  else A1 problemas
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>    schema --&gt; validate : problemas
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>    validate -&gt; error : validationError(issues, options)
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>    error -&gt; error : conservar los primeros, 100 por defecto (A3)
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>    error --&gt; validate : HttpError con su miembro errors
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>    validate --&gt; developer : lanza HttpError
+</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>  else A2 esquema asíncrono en validateSync
+</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>    validate --&gt; developer : lanza TypeError
+</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>  else A4 el esquema falla
+</span><span id="__span-1-29"><a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>    schema --&gt; developer : lanza su propio fallo
+</span><span id="__span-1-30"><a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>  end
+</span><span id="__span-1-31"><a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a>end
+</span><span id="__span-1-32"><a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>
+</span><span id="__span-1-33"><a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/realization-validate-request-es.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <table>
 <thead>
 <tr>
@@ -4048,10 +4113,46 @@
 </table>
 <p><a href="../../requirements/use-cases/validate-request/">Especificación</a></p>
 <h2 id="uc-007">UC-007 <code>forwardError()</code><a class="headerlink" href="#uc-007" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-3" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-3" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de secuencia UML de forwardError, desplazable" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Diagrama de secuencia en el que forward convierte un error que no puede pasar y devuelve una copia limpia de uno que sí puede" height="367" src="../../../../assets/diagrams/realization-forward-error-es.svg" width="678" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>@startuml realization-forward-error-es
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>!include _theme.iuml
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>hide footbox
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>skinparam responseMessageBelowArrow true
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>actor &quot;Desarrollador de la API&quot; as developer
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>participant &quot;forward&quot; as forward
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>participant &quot;toHttpError&quot; as convert
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>participant &quot;createError&quot; as create
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>developer -&gt; forward : forward(error, only)
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>alt A1 no vino de otro servicio
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>  forward -&gt; convert : toHttpError(error)
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>  convert --&gt; developer : error de esta aplicación, o 500 oculto
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>else A2 no es 4xx, A3 credenciales propias, A4 fuera de la lista
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>  forward -&gt; convert : toHttpError(error)
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>  convert --&gt; developer : 502 oculto
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a>else puede pasar
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>  forward -&gt; create : createError(status, miembros públicos, retryAfter)
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>  create --&gt; developer : copia limpia
+</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>end
+</span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a>
+</span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/realization-forward-error-es.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <table>
 <thead>
 <tr>
@@ -4080,10 +4181,54 @@
 </table>
 <p><a href="../../requirements/use-cases/forward-error/">Especificación</a></p>
 <h2 id="uc-008">UC-008 <code>recoverError()</code><a class="headerlink" href="#uc-008" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-4" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-4" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de secuencia UML de recoverError, desplazable" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Diagrama de secuencia en el que ensureOk devuelve una respuesta inferior a 400, o lee su cuerpo, crea el error de su estado y lo lanza" height="542" src="../../../../assets/diagrams/realization-recover-error-es.svg" width="1117" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>@startuml realization-recover-error-es
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>!include _theme.iuml
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>hide footbox
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>skinparam responseMessageBelowArrow true
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>actor &quot;Desarrollador del cliente&quot; as client
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>participant &quot;ensureOk&quot; as ensure
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>participant &quot;readBody&quot; as body
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>participant &quot;readErrorBody&quot; as parse
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>participant &quot;createError&quot; as create
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>participant &quot;validationIssues&quot; as issues
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>client -&gt; ensure : ensureOk(response)
+</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a>alt A1 estado inferior a 400
+</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a>  ensure --&gt; client : la misma respuesta, sin leer
+</span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>else 400 o superior
+</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a>  ensure -&gt; body : readBody(response, limit)
+</span><span id="__span-3-18"><a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a>  body --&gt; ensure : cuerpo, cortado (A2) o ausente (A3)
+</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a>  ensure -&gt; parse : readErrorBody(body, contentType)
+</span><span id="__span-3-20"><a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a>  parse --&gt; ensure : miembros conocidos, ninguno si la estructura es desconocida (A3)
+</span><span id="__span-3-21"><a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a>  ensure -&gt; create : createError(status, miembros)
+</span><span id="__span-3-22"><a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a>  create --&gt; ensure : HttpError, 500 por encima de 599 (A5)
+</span><span id="__span-3-23"><a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a>  ensure -&gt; ensure : guardar la respuesta en remote
+</span><span id="__span-3-24"><a id="__codelineno-3-24" name="__codelineno-3-24" href="#__codelineno-3-24"></a>  ensure --&gt; client : lanza HttpError
+</span><span id="__span-3-25"><a id="__codelineno-3-25" name="__codelineno-3-25" href="#__codelineno-3-25"></a>  opt A4 el error enumera problemas
+</span><span id="__span-3-26"><a id="__codelineno-3-26" name="__codelineno-3-26" href="#__codelineno-3-26"></a>    client -&gt; issues : validationIssues(error)
+</span><span id="__span-3-27"><a id="__codelineno-3-27" name="__codelineno-3-27" href="#__codelineno-3-27"></a>    issues --&gt; client : problemas bien formados
+</span><span id="__span-3-28"><a id="__codelineno-3-28" name="__codelineno-3-28" href="#__codelineno-3-28"></a>  end
+</span><span id="__span-3-29"><a id="__codelineno-3-29" name="__codelineno-3-29" href="#__codelineno-3-29"></a>end
+</span><span id="__span-3-30"><a id="__codelineno-3-30" name="__codelineno-3-30" href="#__codelineno-3-30"></a>
+</span><span id="__span-3-31"><a id="__codelineno-3-31" name="__codelineno-3-31" href="#__codelineno-3-31"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/realization-recover-error-es.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <table>
 <thead>
 <tr>

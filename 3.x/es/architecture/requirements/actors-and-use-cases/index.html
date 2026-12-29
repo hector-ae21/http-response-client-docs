@@ -3192,8 +3192,6 @@
       
         
       
-        
-      
     
     
     
@@ -3292,36 +3290,6 @@
     
   
     Verificación y límites
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../verification/open-questions/" class="md-nav__link">
-        
-  
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Preguntas abiertas
   
 
     
@@ -3643,7 +3611,7 @@
 
 
 <h1 id="actores-y-casos-de-uso">Actores y casos de uso<a class="headerlink" href="#actores-y-casos-de-uso" title="Permanent link">&para;</a></h1>
-<p>Un rol no es una persona. En un equipo pequeño, una sola persona puede tenerlos todos. Los roles se dedujeron de las funciones públicas del paquete.</p>
+<p>Un rol no es una persona. En un equipo pequeño, una sola persona puede tenerlos todos.</p>
 <h2 id="actors">Actores<a class="headerlink" href="#actors" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -3677,10 +3645,60 @@
 </tbody>
 </table>
 <h2 id="diagram">Diagrama<a class="headerlink" href="#diagram" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de casos de uso UML desplazable" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Diagrama de casos de uso: ocho del desarrollador de la API, uno del desarrollador del cliente, y el consumidor y el operador en la respuesta" height="702" src="../../../../assets/diagrams/use-cases-es.svg" width="816" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml use-cases-es
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>left to right direction
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>actor &quot;Desarrollador\nde la API&quot; as Developer
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>actor &quot;Desarrollador\ndel cliente&quot; as Client
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>actor &quot;Consumidor\nde la API&quot; as Caller
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>actor &quot;Operador&quot; as Operator
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>rectangle &quot;http-response-client&quot; {
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>  usecase &quot;UC-001\ndeclareErrorCatalog()&quot; as declareErrorCatalog
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>  usecase &quot;UC-002\nthrowError()&quot; as throwError
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>  usecase &quot;UC-003\nanswerError()&quot; as answerError
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>  usecase &quot;UC-004\nmapLibraryError()&quot; as mapLibraryError
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>  usecase &quot;UC-005\ntranslateError()&quot; as translateError
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>  usecase &quot;UC-006\nvalidateRequest()&quot; as validateRequest
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>  usecase &quot;UC-007\nforwardError()&quot; as forwardError
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  usecase &quot;UC-008\nrecoverError()&quot; as recoverError
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  usecase &quot;UC-009\ndescribeErrorResponses()&quot; as describeErrorResponses
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  usecase &quot;UC-010\ntestErrorResponse()&quot; as testErrorResponse
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>}
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Developer --&gt; declareErrorCatalog
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Developer --&gt; throwError
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>Developer --&gt; mapLibraryError
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>Developer --&gt; translateError
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>Developer --&gt; validateRequest
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>Developer --&gt; forwardError
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>Developer --&gt; describeErrorResponses
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>Developer --&gt; testErrorResponse
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>recoverError &lt;-- Client
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>answerError &lt;-- Caller
+</span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a>answerError &lt;-- Operator
+</span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a>mapLibraryError ..&gt; answerError : &lt;&lt;extend&gt;&gt;
+</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35" href="#__codelineno-0-35"></a>translateError ..&gt; answerError : &lt;&lt;extend&gt;&gt;
+</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36" href="#__codelineno-0-36"></a>testErrorResponse ..&gt; recoverError : &lt;&lt;include&gt;&gt;
+</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37" href="#__codelineno-0-37"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/use-cases-es.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <p>El consumidor de la API inicia UC-003 con una petición, y el operador recibe su informe. Tres
 relaciones conectan los casos de uso:</p>
 <ul>

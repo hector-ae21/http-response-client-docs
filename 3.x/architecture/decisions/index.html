@@ -3122,8 +3122,6 @@
       
         
       
-        
-      
     
     
     
@@ -3222,36 +3220,6 @@
     
   
     Verification and limits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../verification/open-questions/" class="md-nav__link">
-        
-  
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Open questions
   
 
     
@@ -3663,7 +3631,8 @@ a format of your own are options.</p>
 <p><strong>Consequences.</strong></p>
 <ul>
 <li>One client reads the errors of every adapter.</li>
-<li>The added members have reserved names: <code>extensions</code> cannot replace them.</li>
+<li>The added members have reserved names, in one list that the server and the client share:
+  <code>extensions</code> cannot replace them.</li>
 <li>An API with another published shape has to set the <code>format</code> option.</li>
 </ul>
 <p><strong>Evidence.</strong> <a href="https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts"><code>src/core/problem.ts</code></a>;

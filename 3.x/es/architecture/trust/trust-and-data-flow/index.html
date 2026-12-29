@@ -3236,8 +3236,6 @@
       
         
       
-        
-      
     
     
     
@@ -3336,36 +3334,6 @@
     
   
     Verificación y límites
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../verification/open-questions/" class="md-nav__link">
-        
-  
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Preguntas abiertas
   
 
     
@@ -3731,10 +3699,43 @@
 
 
 <h1 id="confianza-y-flujo-de-datos">Confianza y flujo de datos<a class="headerlink" href="#confianza-y-flujo-de-datos" title="Permanent link">&para;</a></h1>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de flujo de datos desplazable" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Diagrama de flujo de datos con el consumidor y otro servicio fuera de la zona de confianza, que contiene la biblioteca, tu código y tu registro" height="435" src="../../../../assets/diagrams/trust-and-data-flow-es.svg" width="805" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml trust-and-data-flow-es
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>top to bottom direction
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>actor &quot;Consumidor de la API\nno es de confianza&quot; as Caller
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>package &quot;De confianza                                                                                        &quot; {
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  component &quot;http-response-client&quot; as Library
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>  component &quot;Tu código\ny tus opciones&quot; as Code
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  database &quot;Tu registro&quot; as Log
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>}
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>cloud &quot;Otro servicio\nno es de confianza&quot; as Upstream
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>Caller --&gt; Library : petición, a través\nde tu framework
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>Library --&gt; Caller : parte pública\ndel error
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>Library --&gt; Code : petición y HttpError\ncon remote
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>Code --&gt; Library : cualquier valor lanzado,\nrespuesta de fetch
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Library --&gt; Log : onError: valor original,\npila y causa
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Code --&gt; Upstream : petición
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>Upstream --&gt; Code : respuesta
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/trust-and-data-flow-es.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <p>La zona de confianza es tu servicio: tu código, las opciones que das, la biblioteca y tu registro.
 El consumidor de la API está fuera, igual que cualquier otro servicio al que llame el tuyo. La
 biblioteca se ejecuta dentro de tu proceso y no tiene una frontera propia.</p>
