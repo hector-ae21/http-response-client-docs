@@ -47,6 +47,9 @@ theme:
         icon: material/weather-sunny
         name: Use light mode
 
+hooks:
+  - hooks/diagram_switch.py
+
 plugins:
   - privacy
   - search
@@ -122,7 +125,6 @@ plugins:
             "Trust and delivery": "Confianza y entrega"
             "Decisions and verification": "Decisiones y verificación"
             "Traceability matrix": "Matriz de trazabilidad"
-            "Open questions": "Preguntas abiertas"
             "Vision and scope": "Visión y alcance"
             "Actors and use cases": "Actores y casos de uso"
             "Components": "Componentes"
@@ -289,7 +291,6 @@ nav:
           - Decisions: architecture/decisions/index.md
           - Traceability matrix: architecture/verification/traceability-matrix.md
           - Verification and limits: architecture/verification/verification-and-limits.md
-          - Open questions: architecture/verification/open-questions.md
   - Security:
       - Security overview: security/index.md
   - Releases:

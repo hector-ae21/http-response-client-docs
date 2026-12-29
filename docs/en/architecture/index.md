@@ -44,7 +44,6 @@ You do not need them to use the package. To start, read
 | [Decisions](decisions/index.md) | Record what was decided, what follows and the evidence. |
 | [Traceability matrix](verification/traceability-matrix.md) | Connect each use case with its code and its tests. |
 | [Verification and limits](verification/verification-and-limits.md) | Say which tests cover what, and what no test covers. |
-| [Open questions](verification/open-questions.md) | List what the code does not answer. |
 
 ## Properties that hold everywhere { #properties-that-hold-everywhere }
 

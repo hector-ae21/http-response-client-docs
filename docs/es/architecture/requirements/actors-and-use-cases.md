@@ -5,7 +5,7 @@ description: "Los cuatro roles en torno a http-response-client y los diez casos 
 
 # Actores y casos de uso
 
-Un rol no es una persona. En un equipo pequeño, una sola persona puede tenerlos todos. Los roles se dedujeron de las funciones públicas del paquete.
+Un rol no es una persona. En un equipo pequeño, una sola persona puede tenerlos todos.
 
 ## Actores { #actors }
 

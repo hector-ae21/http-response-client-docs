@@ -30,7 +30,8 @@ a format of your own are options.
 **Consequences.**
 
 - One client reads the errors of every adapter.
-- The added members have reserved names: `extensions` cannot replace them.
+- The added members have reserved names, in one list that the server and the client share:
+  `extensions` cannot replace them.
 - An API with another published shape has to set the `format` option.
 
 **Evidence.** [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts);

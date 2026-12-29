@@ -5,7 +5,7 @@ description: "The four roles around http-response-client and the ten use cases t
 
 # Actors and use cases
 
-A role is not a person. In a small team, one person can have all of them. The roles were deduced from the public functions of the package.
+A role is not a person. In a small team, one person can have all of them.
 
 ## Actors { #actors }
 

@@ -15,9 +15,9 @@ Estas páginas dicen qué hace el paquete para las personas y los programas que 
 | [Especificaciones de casos de uso](use-cases/index.md) | Qué ocurre en cada caso de uso, paso a paso |
 | [Especificación complementaria](supplementary-specification.md) | Qué requisitos y reglas se cumplen en varios de ellos |
 
-## De dónde vienen los requisitos { #where-they-come-from }
+## Versión descrita { #version }
 
-Se recuperaron de la versión publicada `3.1.0`: su código, sus pruebas y su README. El comportamiento se ha observado. Los objetivos y los roles se dedujeron de él, y el código no los confirma: consulta [Q-008](../verification/open-questions.md#open).
+Describen la versión publicada `3.1.0`.
 
 ## Nombres e identificadores { #names }
 
@@ -27,5 +27,4 @@ Se recuperaron de la versión publicada `3.1.0`: su código, sus pruebas y su RE
 | `A1` | Un flujo alternativo de un caso de uso |
 | `RF-001`, `RNF-001` | Un requisito funcional y un requisito de calidad |
 | `RN-001` | Una regla de negocio |
-| `Q-003` | Una pregunta abierta |
 | `client/ensureOk` | La exportación `ensureOk` de `http-response-client/client`. Un nombre sin ruta es una exportación de la raíz |

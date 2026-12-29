@@ -33,4 +33,3 @@ Two use cases extend `answerError()`, because they change an answer that exists 
 | Main flow | What the actor and the library do when nothing goes another way |
 | Alternative flows | Each other condition, the step where it appears and how it ends |
 | Business rules | The rules that the use case has to respect |
-| Open questions | What the code does not answer |

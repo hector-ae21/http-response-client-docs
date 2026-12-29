@@ -5,7 +5,7 @@ description: "The requirements, quality attributes and business rules of http-re
 
 # Supplementary specification
 
-The [use-case specifications](use-cases/index.md) say what happens in each case. This page collects what holds in several of them. Everything here was observed in the code of version `3.1.0`. The code does not say how important each requirement is, so no priority is given: see [Q-008](../verification/open-questions.md#open).
+The [use-case specifications](use-cases/index.md) say what happens in each case. This page collects what holds in several of them. It describes version `3.1.0`.
 
 ## Functional requirements { #functional }
 
