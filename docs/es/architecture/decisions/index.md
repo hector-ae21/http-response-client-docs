@@ -30,7 +30,8 @@ propio tipo de contenido y espacio para más miembros.
 **Consecuencias.**
 
 - Un solo cliente lee los errores de todos los adaptadores.
-- Los miembros añadidos tienen nombres reservados: `extensions` no puede sustituirlos.
+- Los miembros añadidos tienen nombres reservados, en una sola lista que comparten el servidor
+  y el cliente: `extensions` no puede sustituirlos.
 - Una API que ya ha publicado otra estructura tiene que definir la opción `format`.
 
 **Evidencia.** [`src/core/problem.ts`](https://github.com/hector-ae21/http-response-client/blob/v3.1.0/src/core/problem.ts);

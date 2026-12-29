@@ -33,4 +33,3 @@ Dos casos de uso extienden `answerError()`, porque cambian una respuesta que exi
 | Flujo principal | Lo que hacen el actor y la biblioteca cuando nada va por otro camino |
 | Flujos alternativos | Cada otra condición, el paso en el que aparece y cómo termina |
 | Reglas de negocio | Las reglas que el caso de uso tiene que respetar |
-| Preguntas abiertas | Lo que el código no responde |

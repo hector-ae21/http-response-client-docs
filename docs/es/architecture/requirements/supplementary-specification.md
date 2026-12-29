@@ -5,7 +5,7 @@ description: "Los requisitos, los atributos de calidad y las reglas de negocio d
 
 # Especificación complementaria
 
-Las [especificaciones de casos de uso](use-cases/index.md) dicen qué ocurre en cada caso. Esta página reúne lo que se cumple en varios. Todo se ha observado en el código de la versión `3.1.0`. El código no dice cuánto importa cada requisito, así que no se da ninguna prioridad: consulta [Q-008](../verification/open-questions.md#open).
+Las [especificaciones de casos de uso](use-cases/index.md) dicen qué ocurre en cada caso. Esta página reúne lo que se cumple en varios. Describe la versión `3.1.0`.
 
 ## Requisitos funcionales { #functional }
 

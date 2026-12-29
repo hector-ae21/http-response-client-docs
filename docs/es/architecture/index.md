@@ -44,7 +44,6 @@ No las necesitas para usar el paquete. Para empezar, lee
 | [Decisiones](decisions/index.md) | Registrar qué se decidió, qué consecuencias tiene y la evidencia. |
 | [Matriz de trazabilidad](verification/traceability-matrix.md) | Relacionar cada caso de uso con su código y sus pruebas. |
 | [Verificación y límites](verification/verification-and-limits.md) | Decir qué pruebas cubren qué, y qué no cubre ninguna. |
-| [Preguntas abiertas](verification/open-questions.md) | Enumerar lo que el código no responde. |
 
 ## Propiedades que se cumplen siempre { #properties-that-hold-everywhere }
 
