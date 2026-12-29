@@ -7,11 +7,10 @@ repo_url: https://github.com/hector-ae21/http-response-client-docs
 edit_uri: edit/v3.x/docs/
 copyright: Copyright &copy; 2026 Hector Arrechea
 strict: true
-exclude_docs: |
-  /docs.json
 
 theme:
   name: material
+  variant: classic
   custom_dir: overrides
   language: en
   logo: assets/brand/http-response-client-mark.png
@@ -28,8 +27,6 @@ theme:
     - navigation.top
     - navigation.tracking
     - search.highlight
-    - search.share
-    - search.suggest
     - toc.follow
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -47,100 +44,18 @@ theme:
         icon: material/weather-sunny
         name: Use light mode
 
-hooks:
-  - hooks/diagram_switch.py
-
 plugins:
-  - privacy
+  - privacy:
+      assets_exclude:
+        - cdn.plyr.io/*
+        - imasdk.googleapis.com/*
+        - pagead2.googlesyndication.com/*
+        - player.vimeo.com/*
+        - s0.2mdn.net/*
+        - unpkg.com/ace-builds*
+        - unpkg.com/glightbox*
+        - unpkg.com/pyodide*
   - search
-  - i18n:
-      docs_structure: folder
-      languages:
-        - locale: en
-          default: true
-          name: English
-          build: true
-        - locale: es
-          name: Español
-          build: true
-          site_description: Errores HTTP tipados y seguros para cualquier framework de Node.js
-          nav_translations:
-            "Home": "Inicio"
-            "Get started": "Primeros pasos"
-            "Get started overview": "Introducción"
-            "Install": "Instalación"
-            "First error": "Primer error"
-            "First client": "Primer cliente"
-            "Guides": "Guías"
-            "Guides overview": "Introducción a las guías"
-            "Error catalog": "Catálogo de errores"
-            "Validation": "Validación"
-            "Databases": "Bases de datos"
-            "Translations": "Traducciones"
-            "Forwarding between services": "Reenvío entre servicios"
-            "Logging": "Registro de errores"
-            "Response formats": "Formatos de respuesta"
-            "OpenAPI": "OpenAPI"
-            "Testing": "Pruebas"
-            "Troubleshooting": "Solución de problemas"
-            "Frameworks": "Frameworks"
-            "Frameworks overview": "Introducción a los frameworks"
-            "Express": "Express"
-            "Fastify": "Fastify"
-            "NestJS": "NestJS"
-            "Hono": "Hono"
-            "Next.js and fetch": "Next.js y fetch"
-            "Node.js http": "http de Node.js"
-            "Koa": "Koa"
-            "hapi": "hapi"
-            "h3": "h3"
-            "Elysia": "Elysia"
-            "SvelteKit": "SvelteKit"
-            "AWS Lambda": "AWS Lambda"
-            "Reference": "Referencia"
-            "Reference overview": "Introducción a la referencia"
-            "Errors": "Errores"
-            "Options": "Opciones"
-            "Problem document": "Documento de problema"
-            "Create and convert": "Crear y convertir"
-            "Client": "Cliente"
-            "Exposing rules": "Reglas de exposición"
-            "Entry points": "Puntos de entrada"
-            "Examples": "Ejemplos"
-            "Examples overview": "Introducción a los ejemplos"
-            "Shared catalog": "Catálogo compartido"
-            "Gateway": "Pasarela"
-            "Validation and OpenAPI": "Validación y OpenAPI"
-            "Architecture": "Arquitectura"
-            "Architecture overview": "Introducción a la arquitectura"
-            "Requirements": "Requisitos"
-            "Requirements overview": "Introducción a los requisitos"
-            "Glossary": "Glosario"
-            "Use-case specifications": "Especificaciones de casos de uso"
-            "Specification catalog": "Catálogo de especificaciones"
-            "Supplementary specification": "Especificación complementaria"
-            "Software structure": "Estructura del software"
-            "Use-case realizations": "Realizaciones de casos de uso"
-            "Behavior": "Comportamiento"
-            "Trust and delivery": "Confianza y entrega"
-            "Decisions and verification": "Decisiones y verificación"
-            "Traceability matrix": "Matriz de trazabilidad"
-            "Vision and scope": "Visión y alcance"
-            "Actors and use cases": "Actores y casos de uso"
-            "Components": "Componentes"
-            "Domain model": "Modelo de dominio"
-            "Life of an error": "Vida de un error"
-            "Recovery on the client": "Recuperación en el cliente"
-            "Trust and data flow": "Confianza y flujo de datos"
-            "Package and release": "Paquete y publicación"
-            "Decisions": "Decisiones"
-            "Verification and limits": "Verificación y límites"
-            "Security": "Seguridad"
-            "Security overview": "Resumen de seguridad"
-            "Releases": "Versiones"
-            "Releases overview": "Introducción a las versiones"
-            "Upgrade from 2.x to 3.0": "Actualizar de 2.x a 3.0"
-            "Compatibility": "Compatibilidad"
 
 markdown_extensions:
   - abbr
@@ -153,8 +68,8 @@ markdown_extensions:
       permalink: true
   - pymdownx.details
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
@@ -176,6 +91,89 @@ extra_javascript:
   - assets/javascripts/navigation.js
 
 extra:
+  languages:
+    - locale: en
+      name: English
+    - locale: es
+      name: Español
+      site_description: Errores HTTP tipados y seguros para cualquier framework de Node.js
+      nav_translations:
+        "Home": "Inicio"
+        "Get started": "Primeros pasos"
+        "Get started overview": "Introducción"
+        "Install": "Instalación"
+        "First error": "Primer error"
+        "First client": "Primer cliente"
+        "Guides": "Guías"
+        "Guides overview": "Introducción a las guías"
+        "Error catalog": "Catálogo de errores"
+        "Validation": "Validación"
+        "Databases": "Bases de datos"
+        "Translations": "Traducciones"
+        "Forwarding between services": "Reenvío entre servicios"
+        "Logging": "Registro de errores"
+        "Response formats": "Formatos de respuesta"
+        "OpenAPI": "OpenAPI"
+        "Testing": "Pruebas"
+        "Troubleshooting": "Solución de problemas"
+        "Frameworks": "Frameworks"
+        "Frameworks overview": "Introducción a los frameworks"
+        "Express": "Express"
+        "Fastify": "Fastify"
+        "NestJS": "NestJS"
+        "Hono": "Hono"
+        "Next.js and fetch": "Next.js y fetch"
+        "Node.js http": "http de Node.js"
+        "Koa": "Koa"
+        "hapi": "hapi"
+        "h3": "h3"
+        "Elysia": "Elysia"
+        "SvelteKit": "SvelteKit"
+        "AWS Lambda": "AWS Lambda"
+        "Reference": "Referencia"
+        "Reference overview": "Introducción a la referencia"
+        "Errors": "Errores"
+        "Options": "Opciones"
+        "Problem document": "Documento de problema"
+        "Create and convert": "Crear y convertir"
+        "Client": "Cliente"
+        "Exposing rules": "Reglas de exposición"
+        "Entry points": "Puntos de entrada"
+        "Examples": "Ejemplos"
+        "Examples overview": "Introducción a los ejemplos"
+        "Shared catalog": "Catálogo compartido"
+        "Gateway": "Pasarela"
+        "Validation and OpenAPI": "Validación y OpenAPI"
+        "Architecture": "Arquitectura"
+        "Architecture overview": "Introducción a la arquitectura"
+        "Requirements": "Requisitos"
+        "Requirements overview": "Introducción a los requisitos"
+        "Glossary": "Glosario"
+        "Use-case specifications": "Especificaciones de casos de uso"
+        "Specification catalog": "Catálogo de especificaciones"
+        "Supplementary specification": "Especificación complementaria"
+        "Software structure": "Estructura del software"
+        "Use-case realizations": "Realizaciones de casos de uso"
+        "Behavior": "Comportamiento"
+        "Trust and delivery": "Confianza y entrega"
+        "Decisions and verification": "Decisiones y verificación"
+        "Traceability matrix": "Matriz de trazabilidad"
+        "Vision and scope": "Visión y alcance"
+        "Actors and use cases": "Actores y casos de uso"
+        "Components": "Componentes"
+        "Domain model": "Modelo de dominio"
+        "Life of an error": "Vida de un error"
+        "Recovery on the client": "Recuperación en el cliente"
+        "Trust and data flow": "Confianza y flujo de datos"
+        "Package and release": "Paquete y publicación"
+        "Decisions": "Decisiones"
+        "Verification and limits": "Verificación y límites"
+        "Security": "Seguridad"
+        "Security overview": "Resumen de seguridad"
+        "Releases": "Versiones"
+        "Releases overview": "Introducción a las versiones"
+        "Upgrade from 2.x to 3.0": "Actualizar de 2.x a 3.0"
+        "Compatibility": "Compatibilidad"
   documentation_root: https://hector-ae21.github.io/http-response-client-docs/
   author:
     name: Hector Arrechea
